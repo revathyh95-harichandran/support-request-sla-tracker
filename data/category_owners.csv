@@ -1,0 +1,7 @@
+category,owner_email,backup_email
+Price check,pricing.desk@contoso.example,team.lead@contoso.example
+Order change,order.desk@contoso.example,team.lead@contoso.example
+Missing documents,docs.desk@contoso.example,team.lead@contoso.example
+Billing,billing.desk@contoso.example,team.lead@contoso.example
+Delivery status,logistics.desk@contoso.example,team.lead@contoso.example
+Other,team.lead@contoso.example,team.lead@contoso.example

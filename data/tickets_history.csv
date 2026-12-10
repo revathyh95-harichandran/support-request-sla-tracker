@@ -1,0 +1,501 @@
+ticket_id,created_at,requester,channel,subject,category,priority,owner,status,due_at,first_response_at,closed_at,breached,reminded
+TKT-0001,2026-09-01T09:51,elif.novak@brightline.example,email,Where is my order SO-42527?,Delivery status,High,logistics.desk@contoso.example,Closed,2026-09-01T13:51,2026-09-01T11:48,2026-09-01T12:27,No,No
+TKT-0002,2026-09-01T14:34,yuki.larsen@rheintal.example,email,Packing list missing,Missing documents,High,docs.desk@contoso.example,Closed,2026-09-02T10:34,2026-09-02T09:40,2026-09-02T11:47,Yes,Yes
+TKT-0003,2026-09-01T15:32,ines.larsen@oakfield.example,email,Has SO-49808 shipped?,Delivery status,High,logistics.desk@contoso.example,Closed,2026-09-02T11:32,2026-09-01T16:32,2026-09-02T09:02,No,No
+TKT-0004,2026-09-01T18:42,elif.becker@vantoor.example,email,Invoice SO-40571,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-02T17:00,2026-09-03T09:28,2026-09-03T14:03,Yes,Yes
+TKT-0005,2026-09-01T19:28,sofia.brandt@brightline.example,email,When will SO-41204 come?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-02T17:00,2026-09-03T10:28,2026-09-03T14:55,Yes,Yes
+TKT-0006,2026-09-01T20:56,noah.fischer@brightline.example,form,Prcie request pallet wrap 23my,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-02T17:00,2026-09-02T11:43,2026-09-02T14:56,No,No
+TKT-0007,2026-09-02T08:30,anna.becker@halvorsen.example,email,Price request cable gland PG9,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-02T17:00,2026-09-02T14:38,2026-09-02T15:59,No,No
+TKT-0008,2026-09-02T09:02,lea.becker@lindqvist.example,form,Amend PO SO-46895,Order change,High,order.desk@contoso.example,Closed,2026-09-02T13:02,2026-09-02T12:11,2026-09-02T13:08,Yes,Yes
+TKT-0009,2026-09-02T09:07,daniel.kowalski@halvorsen.example,email,Thank you,Other,Low,team.lead@contoso.example,Closed,2026-09-07T09:07,2026-09-03T14:49,2026-09-08T11:43,Yes,No
+TKT-0010,2026-09-02T09:12,clara.rossi@kessler.example,form,Order SO-49156 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-03T09:12,2026-09-02T16:00,2026-09-03T09:52,Yes,Yes
+TKT-0011,2026-09-02T12:55,tobias.weber@kessler.example,email,Order SO-40471 - quantity,Order change,Medium,order.desk@contoso.example,Closed,2026-09-03T12:55,2026-09-02T15:37,2026-09-03T09:10,No,No
+TKT-0012,2026-09-02T16:52,lea.larsen@sundstrom.example,email,Order SO-40672 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-03T16:52,2026-09-03T12:34,2026-09-03T13:08,No,No
+TKT-0013,2026-09-02T19:00,anna.yilmaz@nordwerk.example,form,Payment confirmation,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-03T17:00,2026-09-03T09:17,2026-09-03T10:22,No,No
+TKT-0014,2026-09-02T22:59,lea.larsen@kessler.example,email,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-03T17:00,2026-09-03T11:30,2026-09-03T14:14,No,No
+TKT-0015,2026-09-03T04:59,elif.larsen@kessler.example,email,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-03T17:00,2026-09-03T09:49,2026-09-03T10:48,No,No
+TKT-0016,2026-09-03T09:04,marta.brandt@meridian.example,email,Proof of delivery for SO-46214,Missing documents,Low,docs.desk@contoso.example,Closed,2026-09-08T09:04,2026-09-03T11:40,2026-09-03T12:32,No,No
+TKT-0017,2026-09-03T12:44,anna.larsen@oakfield.example,form,Packing list missing,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-09-04T12:44,2026-09-03T16:50,2026-09-04T10:29,No,No
+TKT-0018,2026-09-03T16:48,noah.becker@rheintal.example,email,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-04T16:48,2026-09-04T11:35,2026-09-04T12:16,No,No
+TKT-0019,2026-09-03T21:29,yuki.novak@meridian.example,form,Overcharged on SO-46887,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-04T17:00,2026-09-04T09:22,2026-09-04T10:44,No,No
+TKT-0020,2026-09-04T04:50,mehmet.moreau@halvorsen.example,email,Cost of sensor module S-40,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-04T17:00,2026-09-04T11:26,2026-09-04T11:54,No,No
+TKT-0021,2026-09-04T07:03,tobias.moreau@halvorsen.example,form,Thank you,Other,Low,team.lead@contoso.example,Closed,2026-09-08T17:00,2026-09-04T10:25,2026-09-04T15:12,No,No
+TKT-0022,2026-09-04T07:14,lea.fischer@brightline.example,email,Invoice SO-44506,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-04T17:00,2026-09-04T13:19,2026-09-07T12:18,Yes,No
+TKT-0023,2026-09-04T07:27,yuki.fischer@vantoor.example,email,Payment confirmation,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-04T17:00,2026-09-04T15:58,2026-09-07T10:12,Yes,Yes
+TKT-0024,2026-09-04T08:22,ines.hansen@brightline.example,form,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-04T17:00,2026-09-04T09:28,2026-09-04T12:49,No,No
+TKT-0025,2026-09-04T09:44,daniel.kowalski@paloma.example,email,Where is my order SO-46049?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-07T09:44,2026-09-04T15:45,2026-09-07T09:29,No,Yes
+TKT-0026,2026-09-04T10:36,sofia.yilmaz@kessler.example,email,Order SO-42852 - quantity,Order change,High,order.desk@contoso.example,Closed,2026-09-04T14:36,2026-09-04T12:58,2026-09-04T14:28,No,No
+TKT-0027,2026-09-04T11:31,lukas.larsen@brightline.example,form,Cost of bearing 6204-2RS,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-07T11:31,2026-09-04T12:36,2026-09-07T09:49,No,No
+TKT-0028,2026-09-04T16:57,daniel.becker@oakfield.example,email,Has SO-47404 shipped?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-09-09T16:57,2026-09-08T16:19,2026-09-10T10:57,Yes,No
+TKT-0029,2026-09-04T19:29,lukas.moreau@kessler.example,form,ETA for SO-45980,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-07T17:00,2026-09-07T15:28,2026-09-07T16:55,No,Yes
+TKT-0030,2026-09-07T07:27,ines.larsen@rheintal.example,form,Datasheet request,Missing documents,High,docs.desk@contoso.example,Closed,2026-09-07T13:00,2026-09-07T09:36,2026-09-07T11:19,No,No
+TKT-0031,2026-09-07T08:36,mehmet.moreau@sundstrom.example,form,Credit note request,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-07T17:00,2026-09-07T15:09,2026-09-07T16:26,No,Yes
+TKT-0032,2026-09-07T08:51,lea.fischer@halvorsen.example,email,Price request control relay CR-24,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-07T17:00,2026-09-07T10:35,2026-09-07T12:41,No,No
+TKT-0033,2026-09-08T07:46,marta.brandt@oakfield.example,form,Order SO-41999 - quantity,Order change,Medium,order.desk@contoso.example,Closed,2026-09-08T17:00,2026-09-08T10:38,2026-09-08T12:43,No,No
+TKT-0034,2026-09-08T08:18,tobias.larsen@nordwerk.example,email,Re: offer SO-40797,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-08T17:00,2026-09-08T13:19,2026-09-08T15:48,No,No
+TKT-0035,2026-09-08T09:52,yuki.novak@avalon.example,email,Has SO-44216 shipped?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-09T09:52,2026-09-10T13:46,2026-09-10T14:24,Yes,Yes
+TKT-0036,2026-09-08T11:08,yuki.kowalski@halvorsen.example,email,Credit note request,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-09T11:08,2026-09-09T09:09,2026-09-09T13:02,Yes,Yes
+TKT-0037,2026-09-08T13:34,sofia.yilmaz@meridian.example,email,Discount for larger volume?,Price check,Low,pricing.desk@contoso.example,Closed,2026-09-11T13:34,2026-09-09T13:54,2026-09-10T10:13,No,No
+TKT-0038,2026-09-08T13:37,tobias.novak@avalon.example,form,Order SO-45224 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-09T13:37,2026-09-09T16:58,2026-09-10T09:46,Yes,Yes
+TKT-0039,2026-09-08T13:53,lukas.larsen@rheintal.example,form,Holiday closing,Other,Low,team.lead@contoso.example,Closed,2026-09-11T13:53,2026-09-09T10:57,2026-09-09T15:46,No,No
+TKT-0040,2026-09-08T14:02,marta.becker@lindqvist.example,email,Invoice SO-44009,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-09T14:02,2026-09-09T09:40,2026-09-09T11:12,No,No
+TKT-0041,2026-09-08T14:56,tobias.larsen@lindqvist.example,email,New delivery address for SO-42572,Order change,Low,order.desk@contoso.example,Closed,2026-09-11T14:56,2026-09-10T12:44,2026-09-11T13:37,No,No
+TKT-0042,2026-09-08T16:33,sofia.novak@oakfield.example,email,Change order SO-47372,Order change,Low,order.desk@contoso.example,Closed,2026-09-11T16:33,2026-09-09T11:39,2026-09-09T14:19,No,No
+TKT-0043,2026-09-09T08:18,ines.novak@paloma.example,email,Proof of delivery for SO-44454,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-09-09T17:00,2026-09-09T10:19,2026-09-09T12:41,No,No
+TKT-0044,2026-09-09T10:35,jonas.moreau@rheintal.example,form,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-10T10:35,2026-09-09T14:22,2026-09-09T14:39,No,No
+TKT-0045,2026-09-09T13:00,ravi.schulz@paloma.example,email,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-10T13:00,2026-09-10T11:14,2026-09-11T09:35,Yes,Yes
+TKT-0046,2026-09-09T13:43,lukas.rossi@oakfield.example,form,Proof of delivery for SO-49766,Missing documents,High,docs.desk@contoso.example,Closed,2026-09-10T09:43,2026-09-09T14:14,2026-09-09T14:39,No,No
+TKT-0047,2026-09-09T14:54,piotr.novak@brightline.example,email,Datasheet request,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-09-10T14:54,2026-09-10T13:17,2026-09-10T14:02,No,Yes
+TKT-0048,2026-09-09T15:53,clara.weber@halvorsen.example,email,Tracking number SO-47460,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-10T15:53,2026-09-10T13:40,2026-09-10T14:30,No,No
+TKT-0049,2026-09-09T18:37,piotr.hansen@sundstrom.example,form,Where is my order SO-43533?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-10T17:00,2026-09-10T09:48,2026-09-10T11:37,No,No
+TKT-0050,2026-09-10T09:27,marta.larsen@sundstrom.example,email,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-11T09:27,2026-09-10T12:15,2026-09-11T13:40,Yes,No
+TKT-0051,2026-09-10T10:57,piotr.fischer@brightline.example,email,Re: offer SO-45739,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-11T10:57,2026-09-10T11:50,2026-09-10T12:47,No,No
+TKT-0052,2026-09-10T11:38,tobias.rossi@meridian.example,email,Pricing for next year,Price check,High,pricing.desk@contoso.example,Closed,2026-09-10T15:38,2026-09-10T12:43,2026-09-10T15:26,No,No
+TKT-0053,2026-09-10T12:24,lukas.novak@avalon.example,form,Add item to SO-48542,Order change,Medium,order.desk@contoso.example,Closed,2026-09-11T12:24,2026-09-11T11:07,2026-09-11T16:13,Yes,Yes
+TKT-0054,2026-09-10T13:33,elif.weber@vantoor.example,email,Cost of bearing 6204-2RS,Price check,High,pricing.desk@contoso.example,Closed,2026-09-11T09:33,2026-09-10T14:17,2026-09-10T14:51,No,No
+TKT-0055,2026-09-10T15:03,tobias.fischer@nordwerk.example,email,Delivery note SO-43681,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-09-11T15:03,2026-09-10T16:53,2026-09-11T14:09,No,No
+TKT-0056,2026-09-10T15:20,ravi.schulz@brightline.example,email,Amend PO SO-40894,Order change,Medium,order.desk@contoso.example,Closed,2026-09-11T15:20,2026-09-11T12:02,2026-09-11T14:48,No,No
+TKT-0057,2026-09-10T15:45,tobias.hansen@vantoor.example,email,Add item to SO-49682,Order change,Medium,order.desk@contoso.example,Closed,2026-09-11T15:45,2026-09-11T11:38,2026-09-14T15:19,Yes,No
+TKT-0058,2026-09-10T16:34,clara.hansen@oakfield.example,email,Cost of bearing 6204-2RS,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-11T16:34,2026-09-11T09:21,2026-09-11T11:04,No,No
+TKT-0059,2026-09-11T08:14,piotr.yilmaz@kessler.example,email,When will SO-44543 come?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-09-15T17:00,2026-09-11T15:52,2026-09-14T16:27,No,No
+TKT-0060,2026-09-11T08:46,piotr.novak@nordwerk.example,email,New delivery address for SO-49643,Order change,Medium,order.desk@contoso.example,Closed,2026-09-11T17:00,2026-09-11T09:37,2026-09-11T12:06,No,No
+TKT-0061,2026-09-11T10:25,daniel.rossi@brightline.example,email,Tracking number SO-41753,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-09-16T10:25,2026-09-11T14:45,2026-09-14T10:10,No,No
+TKT-0062,2026-09-11T10:47,yuki.larsen@nordwerk.example,form,Invoice SO-49068,Billing,High,billing.desk@contoso.example,Closed,2026-09-11T14:47,2026-09-11T11:36,2026-09-11T11:49,No,No
+TKT-0063,2026-09-11T11:27,jonas.larsen@meridian.example,form,Tracking number SO-42165,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-14T11:27,2026-09-11T12:31,2026-09-11T14:17,No,No
+TKT-0064,2026-09-11T12:40,anna.yilmaz@rheintal.example,email,When will SO-48026 come?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-09-16T12:40,2026-09-14T09:59,2026-09-17T15:30,Yes,No
+TKT-0065,2026-09-11T12:45,mehmet.weber@vantoor.example,form,Cancel line 2 of SO-41998,Order change,Medium,order.desk@contoso.example,Closed,2026-09-14T12:45,2026-09-11T15:49,2026-09-14T16:20,Yes,No
+TKT-0066,2026-09-11T12:47,clara.novak@kessler.example,email,Certificate missing SO-44262,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-09-14T12:47,2026-09-11T13:46,2026-09-11T15:43,No,No
+TKT-0067,2026-09-11T14:34,noah.novak@paloma.example,email,Holiday closing,Other,Medium,team.lead@contoso.example,Closed,2026-09-14T14:34,2026-09-11T14:59,2026-09-14T09:30,No,No
+TKT-0068,2026-09-11T16:31,clara.moreau@avalon.example,email,Thank you,Other,Low,team.lead@contoso.example,Closed,2026-09-16T16:31,2026-09-14T13:51,2026-09-15T10:36,No,No
+TKT-0069,2026-09-11T20:38,ravi.hansen@brightline.example,form,Billing address,Billing,Low,billing.desk@contoso.example,Closed,2026-09-16T17:00,2026-09-17T09:00,2026-09-17T15:05,Yes,Yes
+TKT-0070,2026-09-12T08:16,anna.moreau@brightline.example,email,Credit note request,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-14T17:00,2026-09-14T12:12,2026-09-14T13:47,No,No
+TKT-0071,2026-09-12T09:54,noah.schulz@oakfield.example,email,Add item to SO-45038,Order change,Medium,order.desk@contoso.example,Closed,2026-09-14T17:00,2026-09-14T14:26,2026-09-14T14:50,No,No
+TKT-0072,2026-09-13T17:35,marta.hansen@paloma.example,email,Tracking number SO-43844,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-14T17:00,2026-09-14T13:56,2026-09-15T12:09,Yes,No
+TKT-0073,2026-09-14T07:42,lukas.larsen@sundstrom.example,email,Proof of delivery for SO-44369,Missing documents,High,docs.desk@contoso.example,Closed,2026-09-14T13:00,2026-09-14T10:49,2026-09-14T11:50,No,No
+TKT-0074,2026-09-14T08:29,marta.hansen@meridian.example,email,Cancel line 2 of SO-46438,Order change,Low,order.desk@contoso.example,Closed,2026-09-16T17:00,2026-09-14T14:14,2026-09-15T09:36,No,No
+TKT-0075,2026-09-14T11:37,ines.brandt@meridian.example,email,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-15T11:37,2026-09-14T16:38,2026-09-15T15:10,Yes,No
+TKT-0076,2026-09-14T13:32,ines.hansen@sundstrom.example,email,Tracking number SO-49934,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-15T13:32,2026-09-14T15:10,2026-09-15T09:07,No,No
+TKT-0077,2026-09-14T13:59,mehmet.hansen@brightline.example,email,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-15T13:59,2026-09-14T16:27,2026-09-15T09:50,No,No
+TKT-0078,2026-09-14T17:43,lukas.weber@oakfield.example,form,Amend PO SO-41262,Order change,Low,order.desk@contoso.example,Closed,2026-09-17T17:00,2026-09-16T16:40,2026-09-21T09:00,Yes,No
+TKT-0079,2026-09-14T18:21,anna.rossi@avalon.example,email,ETA for SO-48116,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-15T17:00,2026-09-15T14:23,2026-09-15T16:07,No,No
+TKT-0080,2026-09-15T01:39,elif.moreau@avalon.example,email,Order SO-45257 - quantity,Order change,Low,order.desk@contoso.example,Closed,2026-09-17T17:00,2026-09-17T11:27,2026-09-17T13:09,No,Yes
+TKT-0081,2026-09-15T07:48,lukas.becker@meridian.example,form,Order SO-47483 - quantity,Order change,High,order.desk@contoso.example,Closed,2026-09-15T13:00,2026-09-15T09:45,2026-09-15T10:39,No,No
+TKT-0082,2026-09-15T08:33,piotr.weber@brightline.example,form,When will SO-43010 come?,Delivery status,High,logistics.desk@contoso.example,Closed,2026-09-15T13:00,2026-09-15T09:15,2026-09-15T12:58,No,No
+TKT-0083,2026-09-15T08:44,clara.kowalski@vantoor.example,email,Order SO-42826 not arrived,Delivery status,High,logistics.desk@contoso.example,Closed,2026-09-15T13:00,2026-09-15T12:00,2026-09-15T12:21,No,Yes
+TKT-0084,2026-09-15T12:07,noah.kowalski@brightline.example,email,Cost of sensor module S-40,Price check,Low,pricing.desk@contoso.example,Closed,2026-09-18T12:07,2026-09-17T15:46,2026-09-18T10:54,No,Yes
+TKT-0085,2026-09-15T12:51,ravi.moreau@nordwerk.example,email,Order SO-42440 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-16T12:51,2026-09-21T11:08,2026-09-21T12:23,Yes,Yes
+TKT-0086,2026-09-15T15:35,lukas.larsen@lindqvist.example,email,Overcharged on SO-45657,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-16T15:35,2026-09-16T11:27,2026-09-17T09:23,Yes,No
+TKT-0087,2026-09-15T17:28,sofia.schulz@vantoor.example,email,Packing list missing,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-09-16T17:00,2026-09-16T10:52,2026-09-16T12:33,No,No
+TKT-0088,2026-09-16T07:42,jonas.larsen@halvorsen.example,email,Re: offer SO-46877,Price check,High,pricing.desk@contoso.example,Closed,2026-09-16T13:00,2026-09-16T12:03,2026-09-16T12:55,No,Yes
+TKT-0089,2026-09-16T10:48,mehmet.brandt@meridian.example,email,Tracking number SO-44096,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-17T10:48,2026-09-16T16:56,2026-09-17T09:25,No,Yes
+TKT-0090,2026-09-16T11:20,anna.becker@rheintal.example,form,New delivery address for SO-48032,Order change,Medium,order.desk@contoso.example,Closed,2026-09-17T11:20,2026-09-17T09:38,2026-09-17T13:44,Yes,Yes
+TKT-0091,2026-09-16T11:51,jonas.larsen@paloma.example,email,Price request sensor module S-40,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-17T11:51,2026-09-17T10:26,2026-09-17T11:29,No,Yes
+TKT-0092,2026-09-16T13:30,anna.becker@halvorsen.example,form,Amend PO SO-40796,Order change,Medium,order.desk@contoso.example,Closed,2026-09-17T13:30,2026-09-16T15:59,2026-09-17T09:47,No,No
+TKT-0093,2026-09-16T21:24,jonas.brandt@rheintal.example,email,Change order SO-46224,Order change,Medium,order.desk@contoso.example,Closed,2026-09-17T17:00,2026-09-17T10:18,2026-09-17T12:08,No,No
+TKT-0094,2026-09-17T07:54,marta.moreau@nordwerk.example,form,Overcharged on SO-41376,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-17T17:00,2026-09-17T12:17,2026-09-17T13:26,No,No
+TKT-0095,2026-09-17T09:02,mehmet.larsen@brightline.example,email,Discount for larger volume?,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-18T09:02,2026-09-17T11:29,2026-09-17T14:51,No,No
+TKT-0096,2026-09-17T12:34,yuki.brandt@halvorsen.example,email,Overcharged on SO-46627,Billing,High,billing.desk@contoso.example,Closed,2026-09-17T16:34,2026-09-17T15:53,2026-09-18T09:36,Yes,Yes
+TKT-0097,2026-09-17T20:00,piotr.moreau@avalon.example,email,Quote needed,Price check,Low,pricing.desk@contoso.example,Closed,2026-09-22T17:00,2026-09-18T12:35,2026-09-18T15:45,No,No
+TKT-0098,2026-09-17T20:35,ines.kowalski@sundstrom.example,email,Overcharged on SO-43476,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-18T17:00,2026-09-18T15:13,2026-09-18T16:56,No,Yes
+TKT-0099,2026-09-17T21:27,tobias.rossi@halvorsen.example,form,New contact person,Other,Low,team.lead@contoso.example,Closed,2026-09-22T17:00,2026-09-21T16:04,2026-09-22T11:14,No,No
+TKT-0100,2026-09-18T09:17,noah.kowalski@meridian.example,email,Odrer SO-41430 - quantity,Order change,Medium,order.desk@contoso.example,Closed,2026-09-21T09:17,2026-09-18T10:32,2026-09-18T11:30,No,No
+TKT-0101,2026-09-18T09:36,noah.weber@vantoor.example,form,Certificate missing SO-40906,Missing documents,Low,docs.desk@contoso.example,Closed,2026-09-23T09:36,2026-09-21T09:56,2026-09-21T11:21,No,No
+TKT-0102,2026-09-18T09:56,piotr.moreau@lindqvist.example,email,New delivery address for SO-48900,Order change,Medium,order.desk@contoso.example,Closed,2026-09-21T09:56,2026-09-18T11:06,2026-09-18T12:30,No,No
+TKT-0103,2026-09-18T10:50,mehmet.moreau@lindqvist.example,email,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-21T10:50,2026-09-18T13:57,2026-09-18T16:11,No,No
+TKT-0104,2026-09-18T11:52,elif.becker@kessler.example,form,Discount for larger volume?,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-21T11:52,2026-09-18T12:51,2026-09-18T13:32,No,No
+TKT-0105,2026-09-18T11:57,ines.fischer@lindqvist.example,email,Cost of cable gland PG9,Price check,High,pricing.desk@contoso.example,Closed,2026-09-18T15:57,2026-09-18T13:02,2026-09-18T13:11,No,No
+TKT-0106,2026-09-18T14:21,noah.rossi@paloma.example,form,Change order SO-45131,Order change,Medium,order.desk@contoso.example,Closed,2026-09-21T14:21,2026-09-21T12:07,2026-09-21T13:15,No,No
+TKT-0107,2026-09-18T16:44,clara.novak@vantoor.example,form,Payment confirmation,Billing,Low,billing.desk@contoso.example,Closed,2026-09-23T16:44,2026-09-21T11:14,2026-09-21T13:47,No,No
+TKT-0108,2026-09-18T17:12,lea.rossi@halvorsen.example,email,Datasheet request,Missing documents,High,docs.desk@contoso.example,Closed,2026-09-21T13:00,2026-09-21T12:14,2026-09-21T12:35,No,Yes
+TKT-0109,2026-09-18T17:25,anna.schulz@paloma.example,email,Meeting next month,Other,Medium,team.lead@contoso.example,Closed,2026-09-21T17:00,2026-09-21T10:35,2026-09-21T12:06,No,No
+TKT-0110,2026-09-19T09:11,lukas.hansen@kessler.example,email,Proof of delivery for SO-42641,Missing documents,High,docs.desk@contoso.example,Closed,2026-09-21T13:00,2026-09-21T12:12,2026-09-21T12:31,No,Yes
+TKT-0111,2026-09-19T15:04,ravi.weber@kessler.example,email,Price request M8 hex bolts,Price check,Low,pricing.desk@contoso.example,Closed,2026-09-23T17:00,2026-09-21T13:21,2026-09-21T16:00,No,No
+TKT-0112,2026-09-21T07:09,daniel.schulz@nordwerk.example,email,Invoice SO-48755,Billing,High,billing.desk@contoso.example,Closed,2026-09-21T13:00,2026-09-21T10:26,2026-09-21T11:32,No,No
+TKT-0113,2026-09-21T11:59,sofia.becker@paloma.example,form,Invoice SO-41641,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-22T11:59,2026-09-22T10:26,2026-09-22T12:20,Yes,Yes
+TKT-0114,2026-09-21T13:49,marta.hansen@avalon.example,form,New contact person,Other,Medium,team.lead@contoso.example,Closed,2026-09-22T13:49,2026-09-22T11:52,2026-09-22T13:31,No,Yes
+TKT-0115,2026-09-21T14:18,noah.moreau@paloma.example,form,Billing address,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-22T14:18,2026-09-21T14:50,2026-09-22T09:06,No,No
+TKT-0116,2026-09-21T15:07,lukas.schulz@rheintal.example,email,Order SO-42216 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-22T15:07,2026-09-21T16:10,2026-09-22T10:13,No,No
+TKT-0117,2026-09-21T15:30,noah.larsen@vantoor.example,email,Proof of delivery for SO-49755,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-09-22T15:30,2026-09-22T09:58,2026-09-22T10:32,No,No
+TKT-0118,2026-09-21T16:49,sofia.brandt@lindqvist.example,form,Order SO-43365 not arrived,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-09-24T16:49,2026-09-24T11:48,2026-09-25T12:59,Yes,Yes
+TKT-0119,2026-09-22T05:39,tobias.kowalski@nordwerk.example,email,New delivery address for SO-49345,Order change,Medium,order.desk@contoso.example,Closed,2026-09-22T17:00,2026-09-22T11:36,2026-09-22T13:59,No,No
+TKT-0120,2026-09-22T06:12,mehmet.brandt@sundstrom.example,email,Docs for SO-41392,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-09-22T17:00,2026-09-22T10:21,2026-09-22T12:06,No,No
+TKT-0121,2026-09-22T10:31,ines.larsen@vantoor.example,form,Cancel line 2 of SO-47046,Order change,Medium,order.desk@contoso.example,Closed,2026-09-23T10:31,2026-09-23T12:02,2026-09-23T13:51,Yes,Yes
+TKT-0122,2026-09-22T11:59,lukas.brandt@avalon.example,email,Quote needed,Price check,High,pricing.desk@contoso.example,Closed,2026-09-22T15:59,2026-09-22T13:32,2026-09-22T14:37,No,No
+TKT-0123,2026-09-22T12:52,daniel.brandt@rheintal.example,form,Invoice SO-41596,Billing,Low,billing.desk@contoso.example,Closed,2026-09-25T12:52,2026-09-24T10:51,2026-09-25T12:42,No,No
+TKT-0124,2026-09-22T19:58,piotr.hansen@sundstrom.example,form,Credit note request,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-23T17:00,2026-09-23T14:12,2026-09-23T14:38,No,No
+TKT-0125,2026-09-23T08:37,anna.rossi@rheintal.example,email,Packing list missing,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-09-23T17:00,2026-09-23T15:36,2026-09-24T10:54,Yes,Yes
+TKT-0126,2026-09-23T11:46,daniel.yilmaz@rheintal.example,form,Order SO-47157 - quantity,Order change,High,order.desk@contoso.example,Closed,2026-09-23T15:46,2026-09-23T13:16,2026-09-23T13:51,No,No
+TKT-0127,2026-09-23T11:53,lea.moreau@avalon.example,email,Docs for SO-43267,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-09-24T11:53,2026-09-23T13:10,2026-09-23T14:23,No,No
+TKT-0128,2026-09-23T12:05,marta.schulz@paloma.example,email,Has SO-49692 shipped?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-09-28T12:05,2026-09-25T15:04,2026-09-25T15:50,No,Yes
+TKT-0129,2026-09-23T14:02,ines.rossi@brightline.example,form,Packing list missing,Missing documents,Low,docs.desk@contoso.example,Closed,2026-09-28T14:02,2026-09-24T11:44,2026-09-25T14:46,No,No
+TKT-0130,2026-09-23T14:45,clara.larsen@halvorsen.example,email,When will SO-47607 come?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-24T14:45,2026-09-23T16:49,2026-09-24T12:18,No,No
+TKT-0131,2026-09-23T18:54,marta.hansen@rheintal.example,form,Invoice SO-48625,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-24T17:00,2026-09-24T11:28,2026-09-24T14:31,No,No
+TKT-0132,2026-09-24T01:21,clara.hansen@kessler.example,form,Holiday closing,Other,Medium,team.lead@contoso.example,Closed,2026-09-24T17:00,2026-09-24T10:07,2026-09-24T10:44,No,No
+TKT-0133,2026-09-24T15:31,elif.hansen@rheintal.example,email,Change order SO-42470,Order change,Medium,order.desk@contoso.example,Closed,2026-09-25T15:31,2026-09-24T16:33,2026-09-25T12:54,No,No
+TKT-0134,2026-09-24T16:04,lukas.moreau@rheintal.example,form,Tracking number SO-40726,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-25T16:04,2026-09-25T10:21,2026-09-25T11:07,No,No
+TKT-0135,2026-09-24T17:36,piotr.weber@avalon.example,form,Overcharged on SO-44381,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-25T17:00,2026-09-25T11:58,2026-09-25T16:57,No,No
+TKT-0136,2026-09-25T12:43,tobias.brandt@vantoor.example,form,Cancel line 2 of SO-41610,Order change,Medium,order.desk@contoso.example,Closed,2026-09-28T12:43,2026-09-25T14:20,2026-09-28T11:47,No,No
+TKT-0137,2026-09-25T13:34,piotr.larsen@paloma.example,email,Order SO-44107 - quantity,Order change,Medium,order.desk@contoso.example,Closed,2026-09-28T13:34,2026-09-29T10:07,2026-09-29T10:27,Yes,Yes
+TKT-0138,2026-09-25T15:06,yuki.yilmaz@halvorsen.example,form,Invoice SO-44166,Billing,Medium,billing.desk@contoso.example,Closed,2026-09-28T15:06,2026-09-25T15:55,2026-09-25T16:54,No,No
+TKT-0139,2026-09-28T08:18,anna.brandt@kessler.example,email,When will SO-41605 come?,Delivery status,High,logistics.desk@contoso.example,Closed,2026-09-28T13:00,2026-09-28T11:55,2026-09-28T12:46,No,No
+TKT-0140,2026-09-28T12:43,anna.moreau@lindqvist.example,email,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-29T12:43,2026-09-28T16:01,2026-09-29T10:21,No,No
+TKT-0141,2026-09-28T14:06,sofia.larsen@lindqvist.example,form,Packing list missing,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-09-29T14:06,2026-09-28T15:46,2026-09-29T10:12,No,No
+TKT-0142,2026-09-28T14:09,lukas.schulz@vantoor.example,form,Cost of hydraulic hose DN12,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-29T14:09,2026-09-29T12:53,2026-09-29T14:10,Yes,Yes
+TKT-0143,2026-09-28T17:17,lea.larsen@paloma.example,email,Cancel line 2 of SO-41523,Order change,Medium,order.desk@contoso.example,Closed,2026-09-29T17:00,2026-09-29T15:10,2026-09-29T16:24,No,Yes
+TKT-0144,2026-09-28T23:18,yuki.larsen@paloma.example,form,Cancel line 2 of SO-44089,Order change,High,order.desk@contoso.example,Closed,2026-09-29T13:00,2026-09-29T12:24,2026-09-29T13:15,Yes,Yes
+TKT-0145,2026-09-29T06:37,noah.yilmaz@kessler.example,email,Has SO-43769 shipped?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-29T17:00,2026-09-29T12:02,2026-09-29T12:34,No,No
+TKT-0146,2026-09-29T08:52,yuki.larsen@kessler.example,email,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-29T17:00,2026-09-29T10:26,2026-09-29T10:58,No,No
+TKT-0147,2026-09-29T09:20,piotr.becker@brightline.example,email,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-30T09:20,2026-09-29T11:14,2026-09-29T15:46,No,No
+TKT-0148,2026-09-29T09:27,ravi.rossi@oakfield.example,email,Delievry note SO-45634,Missing documents,High,docs.desk@contoso.example,Closed,2026-09-29T13:27,2026-09-29T11:18,2026-09-29T11:41,No,No
+TKT-0149,2026-09-29T15:01,noah.becker@kessler.example,email,ETA for SO-41615,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-09-30T15:01,2026-09-30T10:21,2026-09-30T11:28,No,No
+TKT-0150,2026-09-29T15:16,mehmet.moreau@nordwerk.example,email,Re: offer SO-40173,Price check,Medium,pricing.desk@contoso.example,Closed,2026-09-30T15:16,2026-09-30T10:11,2026-09-30T12:13,No,No
+TKT-0151,2026-09-29T23:08,noah.fischer@brightline.example,email,Docs for SO-47517,Missing documents,Low,docs.desk@contoso.example,Closed,2026-10-02T17:00,2026-10-02T11:09,2026-10-05T10:18,Yes,Yes
+TKT-0152,2026-09-30T08:27,daniel.moreau@paloma.example,email,Order SO-41396 - quantity,Order change,Medium,order.desk@contoso.example,Closed,2026-09-30T17:00,2026-09-30T09:25,2026-09-30T10:55,No,No
+TKT-0153,2026-09-30T09:55,mehmet.larsen@rheintal.example,form,Invoice SO-48189,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-01T09:55,2026-09-30T12:22,2026-09-30T15:24,No,No
+TKT-0154,2026-09-30T11:05,lukas.becker@rheintal.example,form,Add item to SO-45905,Order change,Medium,order.desk@contoso.example,Closed,2026-10-01T11:05,2026-09-30T15:07,2026-09-30T16:37,No,No
+TKT-0155,2026-09-30T11:08,elif.fischer@paloma.example,email,Order SO-48369 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-01T11:08,2026-09-30T15:58,2026-09-30T16:30,No,No
+TKT-0156,2026-09-30T13:14,ines.fischer@halvorsen.example,form,When will SO-44485 come?,Delivery status,High,logistics.desk@contoso.example,Closed,2026-10-01T09:14,2026-09-30T14:38,2026-09-30T15:28,No,No
+TKT-0157,2026-09-30T21:32,ines.hansen@lindqvist.example,form,Wrong prcie on invoice,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-01T17:00,2026-10-02T11:31,2026-10-02T13:23,Yes,Yes
+TKT-0158,2026-10-01T06:05,piotr.brandt@oakfield.example,form,Cancel line 2 of SO-41294,Order change,Low,order.desk@contoso.example,Closed,2026-10-05T17:00,2026-10-06T12:07,2026-10-08T09:52,Yes,Yes
+TKT-0159,2026-10-01T07:16,marta.weber@oakfield.example,email,Tracking number SO-45456,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-01T17:00,2026-10-01T15:21,2026-10-02T09:16,Yes,Yes
+TKT-0160,2026-10-01T07:25,ines.moreau@paloma.example,email,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-01T17:00,2026-10-01T13:40,2026-10-02T14:56,Yes,No
+TKT-0161,2026-10-01T10:03,sofia.hansen@paloma.example,email,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-02T10:03,2026-10-01T16:22,2026-10-02T12:02,Yes,Yes
+TKT-0162,2026-10-01T13:54,tobias.kowalski@meridian.example,email,Cancel line 2 of SO-45981,Order change,High,order.desk@contoso.example,Closed,2026-10-02T09:54,2026-10-01T15:47,2026-10-02T10:27,Yes,No
+TKT-0163,2026-10-01T14:14,clara.kowalski@lindqvist.example,form,New contact person,Other,Medium,team.lead@contoso.example,Closed,2026-10-02T14:14,2026-10-01T15:26,2026-10-02T10:27,No,No
+TKT-0164,2026-10-01T15:18,anna.moreau@meridian.example,email,Billing address,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-02T15:18,2026-10-02T09:51,2026-10-02T15:21,Yes,No
+TKT-0165,2026-10-01T16:24,daniel.moreau@lindqvist.example,email,New contact person,Other,Medium,team.lead@contoso.example,Closed,2026-10-02T16:24,2026-10-02T14:28,2026-10-02T16:33,Yes,Yes
+TKT-0166,2026-10-01T17:08,piotr.schulz@brightline.example,email,Discount for larger volume?,Price check,High,pricing.desk@contoso.example,Closed,2026-10-02T13:00,2026-10-02T12:07,2026-10-02T12:39,No,Yes
+TKT-0167,2026-10-01T17:51,piotr.yilmaz@lindqvist.example,form,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-02T17:00,2026-10-02T12:49,2026-10-02T13:30,No,No
+TKT-0168,2026-10-02T00:24,mehmet.hansen@oakfield.example,email,Delivery note SO-42875,Missing documents,Low,docs.desk@contoso.example,Closed,2026-10-06T17:00,2026-10-02T11:55,2026-10-02T13:39,No,No
+TKT-0169,2026-10-02T03:03,anna.hansen@oakfield.example,form,Where is my order SO-45097?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-02T17:00,2026-10-02T12:26,2026-10-02T13:26,No,No
+TKT-0170,2026-10-02T03:44,yuki.hansen@meridian.example,email,Order SO-43728 not arrived,Delivery status,High,logistics.desk@contoso.example,Closed,2026-10-02T13:00,2026-10-02T12:17,2026-10-02T12:39,No,Yes
+TKT-0171,2026-10-02T05:57,sofia.rossi@rheintal.example,email,Amend PO SO-48899,Order change,Medium,order.desk@contoso.example,Closed,2026-10-02T17:00,2026-10-02T09:37,2026-10-02T10:31,No,No
+TKT-0172,2026-10-02T08:20,sofia.brandt@nordwerk.example,form,Docs for SO-41560,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-02T17:00,2026-10-02T15:00,2026-10-05T11:30,Yes,Yes
+TKT-0173,2026-10-02T09:05,yuki.weber@brightline.example,email,Payment confirmation,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-05T09:05,2026-10-02T13:05,2026-10-02T14:15,No,No
+TKT-0174,2026-10-02T12:42,mehmet.novak@rheintal.example,form,Cancel line 2 of SO-40202,Order change,Medium,order.desk@contoso.example,Closed,2026-10-05T12:42,2026-10-02T14:21,2026-10-02T16:18,No,No
+TKT-0175,2026-10-02T15:43,lukas.novak@nordwerk.example,email,Order SO-49595 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-05T15:43,2026-10-05T12:01,2026-10-05T13:25,No,No
+TKT-0176,2026-10-02T16:19,mehmet.hansen@vantoor.example,email,When will SO-42631 come?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-10-07T16:19,2026-10-05T16:05,2026-10-06T13:56,No,No
+TKT-0177,2026-10-02T16:22,marta.yilmaz@paloma.example,email,Tracking number SO-48175,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-10-07T16:22,2026-10-05T10:38,2026-10-05T13:07,No,No
+TKT-0178,2026-10-02T16:43,clara.fischer@lindqvist.example,email,Proof of delivery for SO-42762,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-05T16:43,2026-10-05T13:38,2026-10-05T14:54,No,No
+TKT-0179,2026-10-02T19:59,lea.kowalski@rheintal.example,email,Price request sensor module S-40,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-05T17:00,2026-10-05T16:48,2026-10-06T09:50,Yes,Yes
+TKT-0180,2026-10-03T10:00,jonas.schulz@nordwerk.example,form,Where is my order SO-40308?,Delivery status,High,logistics.desk@contoso.example,Closed,2026-10-05T13:00,2026-10-05T10:30,2026-10-05T11:37,No,No
+TKT-0181,2026-10-05T06:51,lea.brandt@vantoor.example,email,Cancel line 2 of SO-49396,Order change,Medium,order.desk@contoso.example,Closed,2026-10-05T17:00,2026-10-05T11:49,2026-10-05T13:05,No,No
+TKT-0182,2026-10-05T09:32,ravi.fischer@meridian.example,email,Re: offer SO-40815,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-06T09:32,2026-10-05T10:41,2026-10-05T13:02,No,No
+TKT-0183,2026-10-05T12:26,lukas.kowalski@meridian.example,email,Cost of pallet wrap 23my,Price check,High,pricing.desk@contoso.example,Closed,2026-10-05T16:26,2026-10-05T15:31,2026-10-05T16:19,No,Yes
+TKT-0184,2026-10-05T16:16,sofia.moreau@paloma.example,form,Add item to SO-43115,Order change,Medium,order.desk@contoso.example,Closed,2026-10-06T16:16,2026-10-06T12:35,2026-10-06T13:26,No,No
+TKT-0185,2026-10-05T22:40,tobias.hansen@lindqvist.example,form,Add item to SO-44374,Order change,High,order.desk@contoso.example,Closed,2026-10-06T13:00,2026-10-06T14:49,2026-10-06T15:36,Yes,Yes
+TKT-0186,2026-10-06T07:09,piotr.kowalski@halvorsen.example,email,Overcharged on SO-41075,Billing,High,billing.desk@contoso.example,Closed,2026-10-06T13:00,2026-10-06T09:43,2026-10-06T09:58,No,No
+TKT-0187,2026-10-06T08:37,lea.fischer@oakfield.example,email,Overcharged on SO-46594,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-06T17:00,2026-10-06T10:20,2026-10-06T11:21,No,No
+TKT-0188,2026-10-06T11:21,sofia.schulz@meridian.example,form,Cost of hydraulic hose DN12,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-07T11:21,2026-10-06T12:25,2026-10-06T13:30,No,No
+TKT-0189,2026-10-06T12:04,tobias.becker@meridian.example,email,Cost of gasket kit GK-7,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-07T12:04,2026-10-07T09:26,2026-10-07T12:22,Yes,No
+TKT-0190,2026-10-06T12:58,yuki.larsen@halvorsen.example,form,Billing address,Billing,High,billing.desk@contoso.example,Closed,2026-10-06T16:58,2026-10-06T13:27,2026-10-06T14:27,No,No
+TKT-0191,2026-10-06T14:50,daniel.fischer@meridian.example,form,Docs for SO-46981,Missing documents,Low,docs.desk@contoso.example,Closed,2026-10-09T14:50,2026-10-07T10:34,2026-10-08T10:52,No,No
+TKT-0192,2026-10-06T14:56,noah.novak@vantoor.example,email,When will SO-46434 come?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-07T14:56,2026-10-07T16:52,2026-10-08T09:58,Yes,Yes
+TKT-0193,2026-10-06T15:44,lea.moreau@meridian.example,form,Meeting next month,Other,Medium,team.lead@contoso.example,Closed,2026-10-07T15:44,2026-10-07T15:27,2026-10-07T16:51,Yes,Yes
+TKT-0194,2026-10-06T16:00,lukas.fischer@vantoor.example,form,Cost of cable gland PG9,Price check,Low,pricing.desk@contoso.example,Closed,2026-10-09T16:00,2026-10-09T10:31,2026-10-12T10:53,Yes,Yes
+TKT-0195,2026-10-06T16:21,daniel.kowalski@vantoor.example,form,Add item to SO-45169,Order change,Medium,order.desk@contoso.example,Closed,2026-10-07T16:21,2026-10-07T14:24,2026-10-08T09:40,Yes,Yes
+TKT-0196,2026-10-07T08:10,ravi.kowalski@oakfield.example,form,Where is my order SO-47233?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-07T17:00,2026-10-07T13:46,2026-10-07T14:20,No,No
+TKT-0197,2026-10-07T08:20,lukas.larsen@brightline.example,form,Amend PO SO-42258,Order change,Medium,order.desk@contoso.example,Closed,2026-10-07T17:00,2026-10-07T10:31,2026-10-08T09:41,Yes,No
+TKT-0198,2026-10-07T09:04,anna.moreau@rheintal.example,email,Re: offer SO-46793,Price check,Low,pricing.desk@contoso.example,Closed,2026-10-12T09:04,2026-11-05T16:33,2026-11-06T11:02,Yes,Yes
+TKT-0199,2026-10-07T09:26,sofia.rossi@meridian.example,email,When will SO-42131 come?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-08T09:26,2026-10-07T16:12,2026-10-08T09:27,Yes,Yes
+TKT-0200,2026-10-07T09:45,anna.hansen@rheintal.example,email,Packing list missing,Missing documents,High,docs.desk@contoso.example,Closed,2026-10-07T13:45,2026-10-07T10:16,2026-10-07T10:45,No,No
+TKT-0201,2026-10-07T11:08,yuki.rossi@vantoor.example,email,Order SO-41363 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-08T11:08,2026-10-08T10:03,2026-10-08T10:59,No,Yes
+TKT-0202,2026-10-07T11:44,marta.rossi@meridian.example,email,Re: offer SO-45927,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-08T11:44,2026-10-07T15:56,2026-10-07T16:42,No,No
+TKT-0203,2026-10-07T11:49,piotr.brandt@meridian.example,email,Packing list missing,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-08T11:49,2026-10-07T14:16,2026-10-07T15:02,No,No
+TKT-0204,2026-10-07T15:12,marta.fischer@brightline.example,email,Thank you,Other,Medium,team.lead@contoso.example,Closed,2026-10-08T15:12,2026-10-07T16:41,2026-10-08T09:17,No,No
+TKT-0205,2026-10-07T15:14,jonas.fischer@vantoor.example,email,Invoice SO-46484,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-08T15:14,2026-10-08T10:18,2026-10-08T13:19,No,No
+TKT-0206,2026-10-08T09:11,lukas.yilmaz@halvorsen.example,email,Order SO-41976 - quantity,Order change,Medium,order.desk@contoso.example,Closed,2026-10-09T09:11,2026-10-08T10:05,2026-10-08T11:09,No,No
+TKT-0207,2026-10-08T10:17,lukas.weber@rheintal.example,form,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-09T10:17,2026-10-08T11:12,2026-10-08T16:48,No,No
+TKT-0208,2026-10-08T15:48,mehmet.brandt@avalon.example,email,Cancel line 2 of SO-45820,Order change,Medium,order.desk@contoso.example,Closed,2026-10-09T15:48,2026-10-09T13:56,2026-10-09T14:17,No,Yes
+TKT-0209,2026-10-09T07:08,daniel.brandt@vantoor.example,email,Add item to SO-49861,Order change,Medium,order.desk@contoso.example,Closed,2026-10-09T17:00,2026-10-09T10:41,2026-10-09T12:38,No,No
+TKT-0210,2026-10-09T09:54,sofia.moreau@brightline.example,email,Cost of control relay CR-24,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-12T09:54,2026-10-09T11:12,2026-10-09T13:11,No,No
+TKT-0211,2026-10-09T10:00,lea.moreau@meridian.example,email,Cost of pallet wrap 23my,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-12T10:00,2026-10-09T11:38,2026-10-09T13:21,No,No
+TKT-0212,2026-10-09T11:48,yuki.larsen@rheintal.example,email,When will SO-46999 come?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-12T11:48,2026-10-09T13:22,2026-10-09T13:48,No,No
+TKT-0213,2026-10-09T15:09,tobias.novak@meridian.example,email,Price request M8 hex bolts,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-12T15:09,2026-10-09T15:48,2026-10-12T11:51,No,No
+TKT-0214,2026-10-09T15:15,daniel.yilmaz@oakfield.example,email,Datasheet request,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-12T15:15,2026-10-12T10:04,2026-10-12T10:36,No,No
+TKT-0215,2026-10-09T15:32,ines.yilmaz@brightline.example,email,Re: offer SO-45115,Price check,High,pricing.desk@contoso.example,Closed,2026-10-12T11:32,2026-10-12T10:09,2026-10-12T11:15,No,No
+TKT-0216,2026-10-09T16:38,tobias.kowalski@vantoor.example,form,Payment confirmation,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-12T16:38,2026-10-12T10:31,2026-10-12T11:11,No,No
+TKT-0217,2026-10-09T16:44,lea.hansen@meridian.example,email,Pricing for next year,Price check,Low,pricing.desk@contoso.example,Closed,2026-10-14T16:44,2026-10-13T11:49,2026-10-13T15:26,No,No
+TKT-0218,2026-10-09T16:53,ravi.moreau@oakfield.example,form,New contact person,Other,Medium,team.lead@contoso.example,Closed,2026-10-12T16:53,2026-10-12T10:12,2026-10-12T11:37,No,No
+TKT-0219,2026-10-09T20:53,anna.becker@paloma.example,email,Order SO-44979 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-12T17:00,2026-10-12T15:13,2026-10-13T10:47,Yes,Yes
+TKT-0220,2026-10-10T14:14,sofia.moreau@meridian.example,email,ETA for SO-45549,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-12T17:00,2026-10-12T14:12,2026-10-12T14:51,No,No
+TKT-0221,2026-10-11T08:55,noah.hansen@meridian.example,form,Quote needed,Price check,High,pricing.desk@contoso.example,Closed,2026-10-12T13:00,2026-10-12T12:17,2026-10-12T12:33,No,Yes
+TKT-0222,2026-10-11T09:09,jonas.hansen@avalon.example,form,Datasheet request,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-12T17:00,2026-10-15T14:15,2026-10-16T10:02,Yes,Yes
+TKT-0223,2026-10-12T10:17,marta.brandt@oakfield.example,email,Wrong price on invoice,Billing,High,billing.desk@contoso.example,Closed,2026-10-12T14:17,2026-10-12T10:39,2026-10-12T11:23,No,No
+TKT-0224,2026-10-13T11:51,ravi.schulz@oakfield.example,email,Proof of delivery for SO-45119,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-14T11:51,2026-10-13T12:50,2026-10-13T14:22,No,No
+TKT-0225,2026-10-13T13:42,lukas.novak@paloma.example,form,Overcharged on SO-45946,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-14T13:42,2026-10-13T16:37,2026-10-14T09:24,No,No
+TKT-0226,2026-10-13T14:03,yuki.becker@brightline.example,form,Invoice SO-42821,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-14T14:03,2026-10-13T15:10,2026-10-13T16:43,No,No
+TKT-0227,2026-10-13T14:56,marta.rossi@oakfield.example,form,Re: offer SO-41567,Price check,High,pricing.desk@contoso.example,Closed,2026-10-14T10:56,2026-10-13T16:20,2026-10-13T16:40,No,No
+TKT-0228,2026-10-13T15:26,anna.hansen@brightline.example,form,Order SO-42532 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-14T15:26,2026-10-14T10:07,2026-10-14T12:07,No,No
+TKT-0229,2026-10-13T15:30,mehmet.moreau@vantoor.example,form,Order SO-43062 - quantity,Order change,Medium,order.desk@contoso.example,Closed,2026-10-14T15:30,2026-10-14T10:32,2026-10-14T11:42,No,No
+TKT-0230,2026-10-13T16:17,lukas.kowalski@lindqvist.example,email,Re: offer SO-49975,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-14T16:17,2026-10-14T09:09,2026-10-14T11:52,No,No
+TKT-0231,2026-10-14T07:29,lea.weber@lindqvist.example,form,Payment confirmation,Billing,Low,billing.desk@contoso.example,Closed,2026-10-16T17:00,2026-10-14T13:30,2026-10-14T16:10,No,No
+TKT-0232,2026-10-14T08:34,clara.novak@rheintal.example,email,Change odrer SO-49674,Order change,Low,order.desk@contoso.example,Closed,2026-10-16T17:00,2026-10-14T12:50,2026-10-15T11:12,No,No
+TKT-0233,2026-10-14T09:13,anna.hansen@meridian.example,form,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-15T09:13,2026-10-14T10:48,2026-10-14T11:44,No,No
+TKT-0234,2026-10-14T09:18,elif.novak@halvorsen.example,email,Re: offer SO-40977,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-15T09:18,2026-10-14T13:07,2026-10-14T13:42,No,No
+TKT-0235,2026-10-14T10:31,clara.weber@lindqvist.example,email,Holiday closing,Other,Low,team.lead@contoso.example,Closed,2026-10-19T10:31,2026-10-15T13:19,2026-10-16T10:57,No,No
+TKT-0236,2026-10-14T18:30,lukas.yilmaz@rheintal.example,form,Datasheet request,Missing documents,Low,docs.desk@contoso.example,Closed,2026-10-19T17:00,2026-10-19T12:27,2026-10-19T14:42,No,Yes
+TKT-0237,2026-10-14T20:55,elif.fischer@paloma.example,form,Discount for larger volume?,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-15T17:00,2026-10-15T10:47,2026-10-15T11:41,No,No
+TKT-0238,2026-10-15T05:16,lukas.yilmaz@lindqvist.example,form,Discount for larger volume?,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-15T17:00,2026-10-15T15:15,2026-10-16T10:55,Yes,Yes
+TKT-0239,2026-10-15T14:51,daniel.fischer@rheintal.example,email,Where is my order SO-41843?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-10-20T14:51,2026-10-19T09:06,2026-10-22T16:37,Yes,No
+TKT-0240,2026-10-15T17:56,lea.larsen@vantoor.example,email,Where is my order SO-40152?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-16T17:00,2026-10-16T15:19,2026-10-19T10:11,Yes,Yes
+TKT-0241,2026-10-15T21:08,marta.weber@sundstrom.example,form,Docs for SO-40981,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-16T17:00,2026-10-16T12:40,2026-10-16T14:26,No,No
+TKT-0242,2026-10-16T04:48,sofia.brandt@brightline.example,email,Order SO-42717 not arrived,Delivery status,High,logistics.desk@contoso.example,Closed,2026-10-16T13:00,2026-10-16T09:21,2026-10-16T09:42,No,No
+TKT-0243,2026-10-16T05:18,noah.moreau@brightline.example,email,Pricing for next year,Price check,High,pricing.desk@contoso.example,Closed,2026-10-16T13:00,2026-10-16T10:21,2026-10-16T11:44,No,No
+TKT-0244,2026-10-16T12:00,tobias.moreau@lindqvist.example,form,Price request hydraulic hose DN12,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-19T12:00,2026-10-16T16:27,2026-10-19T09:54,No,No
+TKT-0245,2026-10-16T12:19,piotr.rossi@meridian.example,email,Thank you,Other,Medium,team.lead@contoso.example,Closed,2026-10-19T12:19,2026-10-19T10:37,2026-10-19T12:04,No,Yes
+TKT-0246,2026-10-16T12:38,ines.moreau@paloma.example,form,Payment confirmation,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-19T12:38,2026-10-16T16:19,2026-10-19T13:33,Yes,No
+TKT-0247,2026-10-16T12:56,yuki.kowalski@lindqvist.example,email,Order SO-42893 - quantity,Order change,High,order.desk@contoso.example,Closed,2026-10-16T16:56,2026-10-16T14:01,2026-10-16T15:48,No,No
+TKT-0248,2026-10-16T15:18,ines.larsen@meridian.example,email,Invoice SO-44631,Billing,High,billing.desk@contoso.example,Closed,2026-10-19T11:18,2026-10-16T16:48,2026-10-19T10:29,No,No
+TKT-0249,2026-10-16T16:50,elif.moreau@halvorsen.example,email,Thank you,Other,Medium,team.lead@contoso.example,Closed,2026-10-19T16:50,2026-10-19T11:51,2026-10-19T12:33,No,No
+TKT-0250,2026-10-16T21:12,elif.brandt@sundstrom.example,email,Tracking number SO-43541,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-19T17:00,2026-10-19T15:14,2026-10-19T16:19,No,Yes
+TKT-0251,2026-10-18T10:19,marta.becker@oakfield.example,form,Price request sensor module S-40,Price check,Low,pricing.desk@contoso.example,Closed,2026-10-21T17:00,2026-10-20T09:18,2026-10-21T13:11,No,No
+TKT-0252,2026-10-18T14:59,anna.yilmaz@lindqvist.example,email,Meeting next month,Other,Low,team.lead@contoso.example,Closed,2026-10-21T17:00,2026-10-20T14:31,2026-10-21T12:44,No,No
+TKT-0253,2026-10-19T05:33,anna.moreau@kessler.example,email,Has SO-47115 shipped?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-19T17:00,2026-10-19T13:23,2026-10-20T09:12,Yes,No
+TKT-0254,2026-10-19T10:28,ravi.yilmaz@sundstrom.example,email,Trakcing number SO-40893,Delivery status,High,logistics.desk@contoso.example,Closed,2026-10-19T14:28,2026-10-19T13:19,2026-10-19T16:03,Yes,No
+TKT-0255,2026-10-19T10:31,sofia.yilmaz@oakfield.example,email,Discount for larger volume?,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-20T10:31,2026-10-19T13:31,2026-10-19T14:02,No,No
+TKT-0256,2026-10-19T10:51,noah.yilmaz@nordwerk.example,form,Invoice SO-47069,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-20T10:51,2026-10-19T13:30,2026-10-19T15:53,No,No
+TKT-0257,2026-10-19T11:32,mehmet.hansen@vantoor.example,email,Docs for SO-47777,Missing documents,High,docs.desk@contoso.example,Closed,2026-10-19T15:32,2026-10-19T12:31,2026-10-19T13:42,No,No
+TKT-0258,2026-10-19T13:03,jonas.kowalski@halvorsen.example,email,Add item to SO-43700,Order change,Medium,order.desk@contoso.example,Closed,2026-10-20T13:03,2026-10-19T15:43,2026-10-19T16:39,No,No
+TKT-0259,2026-10-19T13:36,piotr.yilmaz@avalon.example,email,Amend PO SO-44901,Order change,Medium,order.desk@contoso.example,Closed,2026-10-20T13:36,2026-10-19T14:51,2026-10-19T15:57,No,No
+TKT-0260,2026-10-19T14:57,sofia.yilmaz@sundstrom.example,email,When will SO-44920 come?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-10-22T14:57,2026-10-21T12:56,2026-10-21T15:39,No,No
+TKT-0261,2026-10-20T09:13,noah.larsen@nordwerk.example,email,Order SO-44927 - quantity,Order change,Medium,order.desk@contoso.example,Closed,2026-10-21T09:13,2026-10-20T15:23,2026-10-20T16:14,No,Yes
+TKT-0262,2026-10-20T09:38,tobias.schulz@meridian.example,email,Cost of cable gland PG9,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-21T09:38,2026-10-20T13:39,2026-10-20T14:02,No,No
+TKT-0263,2026-10-20T10:06,anna.weber@nordwerk.example,form,Packing list missing,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-21T10:06,2026-10-20T10:55,2026-10-20T12:34,No,No
+TKT-0264,2026-10-20T10:11,noah.novak@halvorsen.example,email,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-21T10:11,2026-10-20T10:56,2026-10-20T16:55,No,No
+TKT-0265,2026-10-20T10:11,noah.larsen@brightline.example,email,Payment confirmation,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-21T10:11,2026-10-20T14:54,2026-10-21T16:08,Yes,No
+TKT-0266,2026-10-20T12:09,tobias.novak@avalon.example,email,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-21T12:09,2026-10-20T14:36,2026-10-20T16:25,No,No
+TKT-0267,2026-10-20T16:47,clara.weber@halvorsen.example,email,Order SO-49509 not arrived,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-10-23T16:47,2026-10-23T11:57,2026-10-26T09:24,Yes,Yes
+TKT-0268,2026-10-21T05:00,tobias.yilmaz@meridian.example,email,Quote needed,Price check,High,pricing.desk@contoso.example,Closed,2026-10-21T13:00,2026-10-21T09:34,2026-10-21T10:35,No,No
+TKT-0269,2026-10-21T09:07,noah.moreau@paloma.example,form,Add item to SO-48850,Order change,Medium,order.desk@contoso.example,Closed,2026-10-22T09:07,2026-10-23T12:26,2026-10-26T10:36,Yes,Yes
+TKT-0270,2026-10-21T12:15,daniel.becker@kessler.example,email,Proof of delivery for SO-42414,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-22T12:15,2026-10-21T14:06,2026-10-22T09:20,No,No
+TKT-0271,2026-10-21T17:45,ravi.fischer@lindqvist.example,email,Packing list missing,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-22T17:00,2026-10-22T11:44,2026-10-23T09:26,Yes,No
+TKT-0272,2026-10-21T17:49,noah.schulz@vantoor.example,email,Order SO-44591 not arrived,Delivery status,High,logistics.desk@contoso.example,Closed,2026-10-22T13:00,2026-10-22T10:02,2026-10-22T11:03,No,No
+TKT-0273,2026-10-21T17:49,jonas.yilmaz@nordwerk.example,form,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-22T17:00,2026-10-22T09:58,2026-10-22T11:48,No,No
+TKT-0274,2026-10-22T07:14,lukas.novak@oakfield.example,form,Add item to SO-45207,Order change,High,order.desk@contoso.example,Closed,2026-10-22T13:00,2026-10-22T09:21,2026-10-22T09:41,No,No
+TKT-0275,2026-10-22T07:54,yuki.rossi@vantoor.example,email,Credit note request,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-22T17:00,2026-10-22T12:35,2026-10-22T15:43,No,No
+TKT-0276,2026-10-22T11:02,piotr.rossi@nordwerk.example,email,ETA for SO-45236,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-23T11:02,2026-10-22T12:59,2026-10-22T13:50,No,No
+TKT-0277,2026-10-22T11:06,noah.weber@meridian.example,email,Cost of sensor module S-40,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-23T11:06,2026-10-22T12:34,2026-10-22T14:36,No,No
+TKT-0278,2026-10-22T13:25,mehmet.yilmaz@rheintal.example,form,Cancel line 2 of SO-42815,Order change,High,order.desk@contoso.example,Closed,2026-10-23T09:25,2026-10-22T16:43,2026-10-23T09:00,No,Yes
+TKT-0279,2026-10-22T14:11,elif.weber@meridian.example,email,New deilvery address for SO-43389,Order change,Medium,order.desk@contoso.example,Closed,2026-10-23T14:11,2026-10-23T13:24,2026-10-23T16:30,Yes,Yes
+TKT-0280,2026-10-22T14:53,ines.weber@avalon.example,email,Price request gasket kit GK-7,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-23T14:53,2026-10-23T13:03,2026-10-26T12:58,Yes,Yes
+TKT-0281,2026-10-22T15:26,clara.fischer@meridian.example,email,Add item to SO-40693,Order change,Medium,order.desk@contoso.example,Closed,2026-10-23T15:26,2026-10-22T16:15,2026-10-23T09:12,No,No
+TKT-0282,2026-10-22T16:51,mehmet.brandt@sundstrom.example,email,Datasheet request,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-23T16:51,2026-10-23T14:58,2026-10-23T16:41,No,Yes
+TKT-0283,2026-10-22T22:10,lea.kowalski@meridian.example,email,New delivery address for SO-48456,Order change,High,order.desk@contoso.example,Closed,2026-10-23T13:00,2026-10-23T09:34,2026-10-23T10:27,No,No
+TKT-0284,2026-10-23T04:47,tobias.fischer@rheintal.example,email,Datasheet request,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-23T17:00,2026-10-23T11:17,2026-10-23T11:56,No,No
+TKT-0285,2026-10-23T09:19,lea.schulz@meridian.example,email,Docs for SO-48745,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-26T09:19,2026-10-23T14:27,2026-10-23T15:08,No,No
+TKT-0286,2026-10-23T09:41,mehmet.kowalski@sundstrom.example,email,Order SO-49626 not arrived,Delivery status,High,logistics.desk@contoso.example,Closed,2026-10-23T13:41,2026-10-23T11:02,2026-10-23T11:52,No,No
+TKT-0287,2026-10-23T10:09,marta.brandt@nordwerk.example,email,Where is my order SO-49469?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-26T10:09,2026-10-23T12:27,2026-10-23T15:03,No,No
+TKT-0288,2026-10-23T12:48,yuki.weber@kessler.example,email,Order SO-41419 - quantity,Other,Medium,team.lead@contoso.example,Closed,2026-10-26T12:48,2026-10-28T10:32,2026-10-28T12:11,Yes,Yes
+TKT-0289,2026-10-23T13:50,ravi.schulz@kessler.example,email,Amend PO SO-40305,Order change,Medium,order.desk@contoso.example,Closed,2026-10-26T13:50,2026-10-26T11:28,2026-10-26T13:19,No,No
+TKT-0290,2026-10-23T16:04,ravi.larsen@avalon.example,email,Order SO-42126 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-26T16:04,2026-10-26T12:37,2026-10-26T13:12,No,No
+TKT-0291,2026-10-23T18:03,clara.schulz@lindqvist.example,form,When will SO-42224 come?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-26T17:00,2026-10-26T13:59,2026-10-26T15:23,No,No
+TKT-0292,2026-10-23T20:19,mehmet.hansen@oakfield.example,email,Tracking number SO-45201,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-26T17:00,2026-10-26T10:08,2026-10-26T12:53,No,No
+TKT-0293,2026-10-25T14:12,marta.yilmaz@meridian.example,form,Proof of delivery for SO-49363,Missing documents,High,docs.desk@contoso.example,Closed,2026-10-26T13:00,2026-10-26T12:01,2026-10-26T12:31,No,Yes
+TKT-0294,2026-10-26T07:16,sofia.schulz@lindqvist.example,email,Overcharged on SO-40852,Billing,High,billing.desk@contoso.example,Closed,2026-10-26T13:00,2026-10-26T10:59,2026-10-26T12:11,No,No
+TKT-0295,2026-10-26T08:45,piotr.brandt@lindqvist.example,email,Certificate missing SO-40538,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-26T17:00,2026-10-26T13:48,2026-10-26T15:14,No,No
+TKT-0296,2026-10-26T12:24,tobias.schulz@oakfield.example,email,Datasheet request,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-27T12:24,2026-10-27T11:13,2026-10-27T13:53,Yes,Yes
+TKT-0297,2026-10-26T14:25,ravi.kowalski@avalon.example,email,Thank you,Other,Low,team.lead@contoso.example,Closed,2026-10-29T14:25,2026-10-26T16:15,2026-10-27T09:30,No,No
+TKT-0298,2026-10-26T14:41,jonas.kowalski@rheintal.example,form,Cancel line 2 of SO-47353,Order change,Medium,order.desk@contoso.example,Closed,2026-10-27T14:41,2026-10-28T14:35,2026-10-29T09:30,Yes,Yes
+TKT-0299,2026-10-26T19:46,elif.rossi@meridian.example,email,Cost of pallet wrap 23my,Price check,High,pricing.desk@contoso.example,Closed,2026-10-27T13:00,2026-10-27T12:08,2026-10-27T13:28,Yes,Yes
+TKT-0300,2026-10-26T23:49,clara.schulz@avalon.example,email,Payment confirmation,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-27T17:00,2026-10-27T10:29,2026-10-27T12:54,No,No
+TKT-0301,2026-10-27T01:54,jonas.hansen@lindqvist.example,form,Price request gasket kit GK-7,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-27T17:00,2026-10-27T11:27,2026-10-27T14:02,No,No
+TKT-0302,2026-10-27T07:58,clara.kowalski@nordwerk.example,email,ETA for SO-46325,Delivery status,High,logistics.desk@contoso.example,Closed,2026-10-27T13:00,2026-10-27T12:43,2026-10-27T13:14,Yes,Yes
+TKT-0303,2026-10-27T08:04,anna.larsen@meridian.example,email,Discount for larger volume?,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-27T17:00,2026-10-27T12:13,2026-10-27T14:59,No,No
+TKT-0304,2026-10-27T09:14,clara.larsen@nordwerk.example,email,Payment confirmation,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-28T09:14,2026-10-27T10:30,2026-10-27T11:29,No,No
+TKT-0305,2026-10-27T10:37,tobias.larsen@vantoor.example,form,Order SO-41940 - quantity,Order change,Medium,order.desk@contoso.example,Closed,2026-10-28T10:37,2026-10-27T11:21,2026-10-27T11:57,No,No
+TKT-0306,2026-10-27T11:52,noah.weber@meridian.example,form,Delivery note SO-44237,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-28T11:52,2026-10-27T13:53,2026-10-27T15:18,No,No
+TKT-0307,2026-10-27T12:05,ravi.novak@kessler.example,email,Credit note request,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-28T12:05,2026-10-27T16:15,2026-10-27T16:38,No,No
+TKT-0308,2026-10-27T12:36,ravi.fischer@vantoor.example,email,Quote needed,Price check,Low,pricing.desk@contoso.example,Closed,2026-10-30T12:36,2026-11-06T10:25,2026-11-09T10:37,Yes,Yes
+TKT-0309,2026-10-27T13:20,mehmet.kowalski@nordwerk.example,email,Cost of pallet wrap 23my,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-28T13:20,2026-10-27T15:10,2026-10-27T16:27,No,No
+TKT-0310,2026-10-27T15:01,mehmet.hansen@brightline.example,form,Meeting next month,Other,Medium,team.lead@contoso.example,Closed,2026-10-28T15:01,2026-10-28T09:59,2026-10-28T10:21,No,No
+TKT-0311,2026-10-27T15:01,sofia.schulz@lindqvist.example,email,Order SO-40371 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-28T15:01,2026-10-28T13:50,2026-10-28T15:02,Yes,Yes
+TKT-0312,2026-10-27T15:20,mehmet.yilmaz@avalon.example,email,Has SO-40331 shipped?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-10-30T15:20,2026-10-29T15:06,2026-10-30T09:03,No,No
+TKT-0313,2026-10-27T17:38,mehmet.hansen@meridian.example,email,Order SO-48612 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-28T17:00,2026-11-02T12:18,2026-11-02T12:45,Yes,Yes
+TKT-0314,2026-10-27T23:33,lukas.becker@paloma.example,email,Certificate missing SO-47381,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-10-28T17:00,2026-10-28T12:51,2026-10-28T15:34,No,No
+TKT-0315,2026-10-28T09:15,elif.fischer@sundstrom.example,email,Cost of control relay CR-24,Price check,Low,pricing.desk@contoso.example,Closed,2026-11-02T09:15,2026-10-30T12:50,2026-11-02T14:50,Yes,Yes
+TKT-0316,2026-10-28T09:41,anna.kowalski@vantoor.example,email,Credit note request,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-29T09:41,2026-10-28T15:47,2026-10-28T16:54,No,Yes
+TKT-0317,2026-10-28T11:25,marta.novak@kessler.example,email,Add item to SO-47054,Order change,Medium,order.desk@contoso.example,Closed,2026-10-29T11:25,2026-10-29T09:09,2026-10-29T11:53,Yes,No
+TKT-0318,2026-10-28T13:24,sofia.fischer@lindqvist.example,email,ETA for SO-45364,Delivery status,High,logistics.desk@contoso.example,Closed,2026-10-29T09:24,2026-10-28T13:49,2026-10-28T13:53,No,No
+TKT-0319,2026-10-29T10:41,lea.schulz@kessler.example,form,Payment confirmation,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-30T10:41,2026-10-29T11:49,2026-10-29T14:20,No,No
+TKT-0320,2026-10-29T10:52,jonas.schulz@halvorsen.example,form,Tracking number SO-44371,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-30T10:52,2026-10-29T16:56,2026-10-30T16:53,Yes,Yes
+TKT-0321,2026-10-29T14:23,piotr.kowalski@halvorsen.example,email,Add item to SO-45925,Order change,High,order.desk@contoso.example,Closed,2026-10-30T10:23,2026-10-29T15:55,2026-10-29T16:05,No,No
+TKT-0322,2026-10-29T14:35,clara.yilmaz@avalon.example,email,Cancel line 2 of SO-41256,Order change,Medium,order.desk@contoso.example,Closed,2026-10-30T14:35,2026-10-30T13:00,2026-10-30T15:35,Yes,Yes
+TKT-0323,2026-10-29T14:57,ravi.yilmaz@meridian.example,email,Thank you,Other,Medium,team.lead@contoso.example,Closed,2026-10-30T14:57,2026-10-29T15:46,2026-10-30T11:37,No,No
+TKT-0324,2026-10-29T17:02,daniel.novak@kessler.example,form,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-10-30T17:00,2026-10-30T10:48,2026-10-30T13:03,No,No
+TKT-0325,2026-10-29T20:39,jonas.hansen@rheintal.example,form,Tracking number SO-44259,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-10-30T17:00,2026-10-30T10:33,2026-10-30T12:03,No,No
+TKT-0326,2026-10-30T08:11,anna.kowalski@halvorsen.example,form,Credit note request,Billing,Medium,billing.desk@contoso.example,Closed,2026-10-30T17:00,2026-10-30T14:45,2026-10-30T15:36,No,No
+TKT-0327,2026-10-30T09:46,ravi.yilmaz@sundstrom.example,email,When will SO-42784 come?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-02T09:46,2026-10-30T13:05,2026-10-30T15:36,No,No
+TKT-0328,2026-10-30T09:59,elif.brandt@sundstrom.example,email,Tracking number SO-41545,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-11-04T09:59,2026-10-30T12:40,2026-11-02T14:36,No,No
+TKT-0329,2026-10-30T11:46,ines.fischer@brightline.example,email,Cancel line 2 of SO-47532,Order change,Medium,order.desk@contoso.example,Closed,2026-11-02T11:46,2026-11-02T10:29,2026-11-02T12:07,Yes,Yes
+TKT-0330,2026-10-30T11:58,ravi.larsen@lindqvist.example,form,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-02T11:58,2026-10-30T13:21,2026-10-30T14:26,No,No
+TKT-0331,2026-10-30T14:07,marta.becker@vantoor.example,form,Docs for SO-48154,Missing documents,Low,docs.desk@contoso.example,Closed,2026-11-04T14:07,2026-11-04T10:17,2026-11-05T10:06,Yes,Yes
+TKT-0332,2026-11-02T09:02,jonas.hansen@oakfield.example,email,Add item to SO-45276,Order change,Medium,order.desk@contoso.example,Closed,2026-11-03T09:02,2026-11-02T09:58,2026-11-02T10:49,No,No
+TKT-0333,2026-11-02T12:10,daniel.hansen@vantoor.example,email,Add item to SO-47808,Order change,Medium,order.desk@contoso.example,Closed,2026-11-03T12:10,2026-11-03T10:50,2026-11-03T14:29,Yes,Yes
+TKT-0334,2026-11-02T12:46,piotr.becker@vantoor.example,email,ETA for SO-46810,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-03T12:46,2026-11-03T10:39,2026-11-03T13:37,Yes,No
+TKT-0335,2026-11-02T12:55,lea.yilmaz@oakfield.example,email,Order SO-41604 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-03T12:55,2026-11-03T11:16,2026-11-03T12:28,No,Yes
+TKT-0336,2026-11-02T15:28,mehmet.brandt@nordwerk.example,email,Pricing for next year,Price check,High,pricing.desk@contoso.example,Closed,2026-11-03T11:28,2026-11-03T10:28,2026-11-03T12:18,Yes,Yes
+TKT-0337,2026-11-02T17:02,lea.weber@avalon.example,email,Payment confirmation,Billing,Low,billing.desk@contoso.example,Closed,2026-11-05T17:00,2026-11-03T11:16,2026-11-03T14:05,No,No
+TKT-0338,2026-11-03T07:39,tobias.becker@halvorsen.example,email,Change order SO-42742,Order change,Medium,order.desk@contoso.example,Closed,2026-11-03T17:00,2026-11-03T15:08,2026-11-03T16:01,No,Yes
+TKT-0339,2026-11-03T08:18,daniel.brandt@oakfield.example,email,Pricing for next year,Price check,High,pricing.desk@contoso.example,Closed,2026-11-03T13:00,2026-11-03T11:02,2026-11-03T11:37,No,No
+TKT-0340,2026-11-03T08:45,noah.schulz@halvorsen.example,email,Change order SO-46028,Order change,High,order.desk@contoso.example,Closed,2026-11-03T13:00,2026-11-03T09:46,2026-11-03T10:45,No,No
+TKT-0341,2026-11-03T08:47,tobias.moreau@nordwerk.example,email,Cost of gasket kit GK-7,Price check,High,pricing.desk@contoso.example,Closed,2026-11-03T13:00,2026-11-03T14:57,2026-11-03T15:45,Yes,Yes
+TKT-0342,2026-11-03T10:13,mehmet.novak@brightline.example,email,Discount for larger volume?,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-04T10:13,2026-11-03T11:38,2026-11-03T13:02,No,No
+TKT-0343,2026-11-03T10:25,lukas.weber@rheintal.example,form,Where is my order SO-47700?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-11-06T10:25,2026-11-03T14:34,2026-11-04T15:23,No,No
+TKT-0344,2026-11-03T11:09,marta.brandt@halvorsen.example,form,Price request control relay CR-24,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-04T11:09,2026-11-03T13:20,2026-11-04T14:18,Yes,No
+TKT-0345,2026-11-03T13:07,lukas.schulz@kessler.example,email,Tracking number SO-44785,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-04T13:07,2026-11-04T12:04,2026-11-04T14:21,Yes,Yes
+TKT-0346,2026-11-03T15:09,yuki.yilmaz@paloma.example,email,Price request sensor module S-40,Price check,High,pricing.desk@contoso.example,Closed,2026-11-04T11:09,2026-11-03T16:40,2026-11-04T09:28,No,No
+TKT-0347,2026-11-04T01:15,sofia.schulz@paloma.example,form,Has SO-46430 shipped?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-04T17:00,2026-11-04T15:17,2026-11-04T16:51,No,Yes
+TKT-0348,2026-11-04T03:33,sofia.fischer@kessler.example,email,Tracking number SO-45362,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-04T17:00,2026-11-04T09:25,2026-11-04T10:32,No,No
+TKT-0349,2026-11-04T08:43,clara.moreau@paloma.example,email,Daatsheet request,Missing documents,Low,docs.desk@contoso.example,Closed,2026-11-06T17:00,2026-11-05T11:34,2026-11-05T14:42,No,No
+TKT-0350,2026-11-04T08:49,elif.moreau@oakfield.example,email,Packing list missing,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-11-04T17:00,2026-11-04T12:23,2026-11-04T15:34,No,No
+TKT-0351,2026-11-04T09:42,piotr.weber@nordwerk.example,email,Payment confirmation,Billing,Medium,billing.desk@contoso.example,Closed,2026-11-05T09:42,2026-11-04T14:42,2026-11-05T10:49,Yes,No
+TKT-0352,2026-11-04T11:15,sofia.kowalski@halvorsen.example,email,Certificate missing SO-45228,Missing documents,Low,docs.desk@contoso.example,Closed,2026-11-09T11:15,2026-11-04T13:50,2026-11-09T10:07,No,No
+TKT-0353,2026-11-04T11:35,piotr.larsen@lindqvist.example,email,Change oredr SO-44609,Order change,Medium,order.desk@contoso.example,Closed,2026-11-05T11:35,2026-11-04T15:53,2026-11-04T16:19,No,No
+TKT-0354,2026-11-04T13:06,clara.novak@avalon.example,form,Re: offer SO-42430,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-05T13:06,2026-11-04T15:30,2026-11-05T09:11,No,No
+TKT-0355,2026-11-04T13:10,elif.rossi@vantoor.example,form,ETA for SO-43178,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-05T13:10,2026-11-04T14:57,2026-11-05T09:00,No,No
+TKT-0356,2026-11-05T07:46,mehmet.fischer@nordwerk.example,email,Delivery note SO-47875,Missing documents,High,docs.desk@contoso.example,Closed,2026-11-05T13:00,2026-11-05T09:34,2026-11-05T09:42,No,No
+TKT-0357,2026-11-05T08:57,noah.weber@avalon.example,email,Where is my order SO-44279?,Delivery status,High,logistics.desk@contoso.example,Closed,2026-11-05T13:00,2026-11-05T10:30,2026-11-05T12:34,No,No
+TKT-0358,2026-11-05T09:25,piotr.yilmaz@nordwerk.example,email,Overcharged on SO-49954,Billing,Medium,billing.desk@contoso.example,Closed,2026-11-06T09:25,2026-11-05T09:58,2026-11-05T13:06,No,No
+TKT-0359,2026-11-05T10:23,lea.moreau@rheintal.example,email,Invoice SO-45072,Billing,Medium,billing.desk@contoso.example,Closed,2026-11-06T10:23,2026-11-05T16:36,2026-11-06T10:44,Yes,Yes
+TKT-0360,2026-11-05T11:02,clara.larsen@rheintal.example,email,Meeting next month,Other,Medium,team.lead@contoso.example,Closed,2026-11-06T11:02,2026-11-06T09:05,2026-11-06T15:03,Yes,Yes
+TKT-0361,2026-11-05T11:02,anna.larsen@sundstrom.example,email,Invoice SO-45258,Billing,Low,billing.desk@contoso.example,Closed,2026-11-10T11:02,2026-11-06T11:32,2026-11-09T10:49,No,No
+TKT-0362,2026-11-05T11:03,elif.kowalski@oakfield.example,email,Re: offer SO-48281,Price check,High,pricing.desk@contoso.example,Closed,2026-11-05T15:03,2026-11-05T11:33,2026-11-05T12:27,No,No
+TKT-0363,2026-11-05T11:06,lea.becker@sundstrom.example,email,Order SO-44921 - quantity,Order change,Low,order.desk@contoso.example,Closed,2026-11-10T11:06,2026-11-06T13:56,2026-11-09T11:08,No,No
+TKT-0364,2026-11-06T07:29,marta.yilmaz@paloma.example,form,Price request gasket kit GK-7,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-06T17:00,2026-11-06T09:59,2026-11-06T11:52,No,No
+TKT-0365,2026-11-06T15:50,mehmet.kowalski@lindqvist.example,email,Certificate missing SO-42934,Missing documents,Low,docs.desk@contoso.example,Closed,2026-11-11T15:50,2026-11-09T09:02,2026-11-09T11:34,No,No
+TKT-0366,2026-11-06T17:52,noah.brandt@kessler.example,email,Add item to SO-41462,Order change,Medium,order.desk@contoso.example,Closed,2026-11-09T17:00,2026-11-09T09:43,2026-11-09T11:57,No,No
+TKT-0367,2026-11-06T20:26,yuki.rossi@avalon.example,email,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-09T17:00,2026-11-09T15:18,2026-11-10T09:10,Yes,Yes
+TKT-0368,2026-11-06T20:39,sofia.kowalski@brightline.example,form,Meeting next month,Other,Low,team.lead@contoso.example,Closed,2026-11-11T17:00,2026-11-09T11:36,2026-11-10T09:22,No,No
+TKT-0369,2026-11-06T22:25,jonas.hansen@rheintal.example,email,Has SO-44444 shipped?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-09T17:00,2026-11-09T11:36,2026-11-09T14:18,No,No
+TKT-0370,2026-11-08T15:59,marta.rossi@nordwerk.example,email,Amend PO SO-41119,Order change,Medium,order.desk@contoso.example,Closed,2026-11-09T17:00,2026-11-09T10:31,2026-11-09T11:54,No,No
+TKT-0371,2026-11-09T11:12,lea.rossi@brightline.example,email,When will SO-49439 come?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-11-12T11:12,2026-11-09T15:11,2026-11-10T10:28,No,No
+TKT-0372,2026-11-09T11:48,mehmet.kowalski@nordwerk.example,email,Cancel line 2 of SO-43706,Order change,Medium,order.desk@contoso.example,Closed,2026-11-10T11:48,2026-11-09T13:03,2026-11-10T09:01,No,No
+TKT-0373,2026-11-09T11:53,clara.schulz@lindqvist.example,email,Cacnel line 2 of SO-42750,Order change,Medium,order.desk@contoso.example,Closed,2026-11-10T11:53,2026-11-09T15:26,2026-11-10T10:09,No,No
+TKT-0374,2026-11-09T12:02,clara.rossi@kessler.example,form,Meeting next month,Other,Medium,team.lead@contoso.example,Closed,2026-11-10T12:02,2026-11-09T14:30,2026-11-09T16:05,No,No
+TKT-0375,2026-11-09T12:16,anna.weber@halvorsen.example,email,Has SO-40225 shipped?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-11-12T12:16,2026-11-11T15:27,2026-11-16T09:22,Yes,Yes
+TKT-0376,2026-11-09T12:32,daniel.kowalski@lindqvist.example,email,Wrong price on invoice,Billing,Medium,billing.desk@contoso.example,Closed,2026-11-10T12:32,2026-11-09T13:57,2026-11-09T15:35,No,No
+TKT-0377,2026-11-09T14:31,tobias.schulz@paloma.example,email,Tracking number SO-40584,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-10T14:31,2026-11-09T16:30,2026-11-10T09:24,No,No
+TKT-0378,2026-11-09T14:39,yuki.schulz@vantoor.example,form,Has SO-40129 shipped?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-10T14:39,2026-11-10T12:00,2026-11-10T15:15,Yes,No
+TKT-0379,2026-11-09T15:22,yuki.brandt@oakfield.example,form,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-10T15:22,2026-11-10T10:15,2026-11-10T10:52,No,No
+TKT-0380,2026-11-09T17:34,yuki.fischer@lindqvist.example,email,Where is my order SO-41235?,Delivery status,High,logistics.desk@contoso.example,Closed,2026-11-10T13:00,2026-11-10T10:36,2026-11-10T12:37,No,No
+TKT-0381,2026-11-10T07:00,lea.hansen@lindqvist.example,email,Amend PO SO-40986,Order change,High,order.desk@contoso.example,Closed,2026-11-10T13:00,2026-11-10T14:41,2026-11-10T15:07,Yes,Yes
+TKT-0382,2026-11-10T08:30,noah.yilmaz@oakfield.example,email,Where is my order SO-45339?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-10T17:00,2026-11-11T11:45,2026-11-11T12:28,Yes,Yes
+TKT-0383,2026-11-10T09:13,marta.kowalski@rheintal.example,form,Where is my order SO-43475?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-11-13T09:13,2026-11-12T10:14,2026-11-12T14:19,No,No
+TKT-0384,2026-11-10T09:40,ines.yilmaz@avalon.example,email,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-11T09:40,2026-11-10T11:34,2026-11-10T12:21,No,No
+TKT-0385,2026-11-10T10:44,tobias.rossi@halvorsen.example,email,Docs for SO-48041,Missing documents,Low,docs.desk@contoso.example,Closed,2026-11-13T10:44,2026-11-13T13:47,2026-11-16T16:40,Yes,Yes
+TKT-0386,2026-11-10T12:05,yuki.schulz@vantoor.example,email,Change order SO-47552,Order change,Medium,order.desk@contoso.example,Closed,2026-11-11T12:05,2026-11-11T10:33,2026-11-11T11:29,No,Yes
+TKT-0387,2026-11-10T14:12,piotr.brandt@paloma.example,email,Delivery note SO-42263,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-11-11T14:12,2026-11-10T15:11,2026-11-10T16:28,No,No
+TKT-0388,2026-11-10T15:29,daniel.novak@paloma.example,form,Cancel line 2 of SO-46920,Order change,Low,order.desk@contoso.example,Closed,2026-11-13T15:29,2026-11-11T10:28,2026-11-11T14:49,No,No
+TKT-0389,2026-11-10T23:20,elif.weber@rheintal.example,form,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-11T17:00,2026-11-11T15:15,2026-11-11T15:43,No,Yes
+TKT-0390,2026-11-11T06:35,lea.kowalski@meridian.example,email,Cancel line 2 of SO-46132,Order change,High,order.desk@contoso.example,Closed,2026-11-11T13:00,2026-11-11T12:01,2026-11-11T13:51,Yes,Yes
+TKT-0391,2026-11-11T09:10,yuki.becker@paloma.example,email,Order SO-41220 - quantity,Order change,Medium,order.desk@contoso.example,Closed,2026-11-12T09:10,2026-11-11T15:17,2026-11-12T11:07,Yes,Yes
+TKT-0392,2026-11-11T10:39,ravi.becker@rheintal.example,email,Overcharged on SO-44295,Billing,High,billing.desk@contoso.example,Closed,2026-11-11T14:39,2026-11-11T11:41,2026-11-11T12:10,No,No
+TKT-0393,2026-11-11T11:59,lukas.schulz@sundstrom.example,email,Overcharged on SO-46271,Billing,Medium,billing.desk@contoso.example,Closed,2026-11-12T11:59,2026-11-12T10:05,2026-11-12T11:32,No,Yes
+TKT-0394,2026-11-11T12:23,yuki.yilmaz@rheintal.example,email,Datasheet request,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-11-12T12:23,2026-11-11T14:16,2026-11-11T15:58,No,No
+TKT-0395,2026-11-11T13:36,tobias.larsen@halvorsen.example,email,Cost of bearing 6204-2RS,Price check,High,pricing.desk@contoso.example,Closed,2026-11-12T09:36,2026-11-11T14:08,2026-11-11T14:30,No,No
+TKT-0396,2026-11-11T13:51,mehmet.schulz@avalon.example,email,Add item to SO-42676,Order change,Medium,order.desk@contoso.example,Closed,2026-11-12T13:51,2026-11-12T12:16,2026-11-12T12:48,No,Yes
+TKT-0397,2026-11-11T16:51,yuki.fischer@lindqvist.example,email,Canecl line 2 of SO-49717,Order change,Low,order.desk@contoso.example,Closed,2026-11-16T16:51,2026-11-12T12:08,2026-11-13T13:15,No,No
+TKT-0398,2026-11-11T18:22,lea.kowalski@vantoor.example,email,New delivery address for SO-45785,Order change,High,order.desk@contoso.example,Closed,2026-11-12T13:00,2026-11-12T10:08,2026-11-12T13:03,Yes,No
+TKT-0399,2026-11-11T18:50,marta.brandt@avalon.example,form,Delivery note SO-44571,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-11-12T17:00,2026-11-12T11:39,2026-11-12T13:17,No,No
+TKT-0400,2026-11-12T08:55,elif.weber@nordwerk.example,email,Datasheet request,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-11-12T17:00,2026-11-12T15:25,2026-11-12T16:38,No,Yes
+TKT-0401,2026-11-12T13:51,piotr.brandt@rheintal.example,email,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-13T13:51,2026-11-12T16:29,2026-11-13T09:13,No,No
+TKT-0402,2026-11-12T13:56,elif.weber@oakfield.example,email,Cost of hydraulic hose DN12,Price check,High,pricing.desk@contoso.example,Closed,2026-11-13T09:56,2026-11-12T14:37,2026-11-12T15:13,No,No
+TKT-0403,2026-11-12T14:39,elif.moreau@meridian.example,email,Overcharged on SO-41234,Billing,Medium,billing.desk@contoso.example,Closed,2026-11-13T14:39,2026-11-13T09:43,2026-11-13T10:49,No,No
+TKT-0404,2026-11-12T16:50,clara.larsen@rheintal.example,email,Discount for larger volume?,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-13T16:50,2026-11-13T10:23,2026-11-13T13:41,No,No
+TKT-0405,2026-11-12T16:54,marta.kowalski@brightline.example,form,Wrong price on invoice,Billing,Low,billing.desk@contoso.example,Closed,2026-11-17T16:54,2026-11-16T10:02,2026-11-16T12:47,No,No
+TKT-0406,2026-11-12T17:20,lea.yilmaz@rheintal.example,email,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-13T17:00,2026-11-13T12:10,2026-11-13T13:41,No,No
+TKT-0407,2026-11-12T18:28,piotr.fischer@brightline.example,email,Amend PO SO-43683,Order change,High,order.desk@contoso.example,Closed,2026-11-13T13:00,2026-11-13T11:41,2026-11-13T13:46,Yes,No
+TKT-0408,2026-11-12T18:46,sofia.hansen@nordwerk.example,email,When will SO-44521 come?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-13T17:00,2026-11-13T11:04,2026-11-13T13:09,No,No
+TKT-0409,2026-11-13T01:16,mehmet.weber@lindqvist.example,email,New delivery address for SO-49266,Order change,Medium,order.desk@contoso.example,Closed,2026-11-13T17:00,2026-11-13T09:23,2026-11-13T10:38,No,No
+TKT-0410,2026-11-13T08:16,sofia.hansen@paloma.example,email,Credit note request,Billing,Medium,billing.desk@contoso.example,Closed,2026-11-13T17:00,2026-11-13T11:26,2026-11-13T12:10,No,No
+TKT-0411,2026-11-13T10:30,ravi.kowalski@oakfield.example,email,Wrong price on invoice,Billing,Low,billing.desk@contoso.example,Closed,2026-11-18T10:30,2026-11-17T13:02,2026-11-18T13:21,Yes,Yes
+TKT-0412,2026-11-13T11:49,mehmet.fischer@paloma.example,email,New delivery address for SO-42832,Order change,Medium,order.desk@contoso.example,Closed,2026-11-16T11:49,2026-11-13T12:56,2026-11-13T14:58,No,No
+TKT-0413,2026-11-13T11:54,tobias.kowalski@lindqvist.example,email,Meeting next month,Other,Medium,team.lead@contoso.example,Closed,2026-11-16T11:54,2026-11-16T11:06,2026-11-16T16:01,Yes,Yes
+TKT-0414,2026-11-13T11:58,clara.novak@brightline.example,email,ETA for SO-44694,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-16T11:58,2026-11-13T14:43,2026-11-13T15:02,No,No
+TKT-0415,2026-11-13T12:14,yuki.schulz@nordwerk.example,email,Delivery note SO-45354,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-11-16T12:14,2026-11-13T13:00,2026-11-13T15:00,No,No
+TKT-0416,2026-11-13T13:15,sofia.brandt@lindqvist.example,form,Has SO-41160 shipped?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-16T13:15,2026-11-13T16:09,2026-11-13T16:48,No,No
+TKT-0417,2026-11-13T14:20,yuki.schulz@halvorsen.example,email,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-16T14:20,2026-11-16T12:44,2026-11-16T15:20,Yes,Yes
+TKT-0418,2026-11-13T14:51,clara.moreau@oakfield.example,email,Thank you,Other,Medium,team.lead@contoso.example,Closed,2026-11-16T14:51,2026-11-13T16:19,2026-11-16T10:06,No,No
+TKT-0419,2026-11-13T15:20,clara.rossi@brightline.example,email,Overcharged on SO-43290,Billing,Medium,billing.desk@contoso.example,Closed,2026-11-16T15:20,2026-11-13T16:02,2026-11-16T09:18,No,No
+TKT-0420,2026-11-13T17:31,daniel.fischer@nordwerk.example,email,Price request M8 hex bolts,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-16T17:00,2026-11-16T11:49,2026-11-16T16:51,No,No
+TKT-0421,2026-11-16T11:49,clara.fischer@kessler.example,email,Datasheet request,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-11-17T11:49,2026-11-16T14:28,2026-11-16T16:04,No,No
+TKT-0422,2026-11-16T12:41,daniel.weber@vantoor.example,form,Proof of delivery for SO-48721,Missing documents,Low,docs.desk@contoso.example,Closed,2026-11-19T12:41,2026-11-18T13:20,2026-11-18T15:14,No,No
+TKT-0423,2026-11-17T03:47,ines.fischer@avalon.example,form,Order SO-41750 - quantity,Order change,Medium,order.desk@contoso.example,Closed,2026-11-17T17:00,2026-11-17T15:09,2026-11-17T15:48,No,Yes
+TKT-0424,2026-11-17T08:42,noah.brandt@avalon.example,email,New delivery address for SO-44668,Order change,Medium,order.desk@contoso.example,Closed,2026-11-17T17:00,2026-11-17T15:02,2026-11-17T15:15,No,Yes
+TKT-0425,2026-11-17T09:46,daniel.fischer@paloma.example,form,Tracking number SO-47259,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-18T09:46,2026-11-17T13:38,2026-11-17T14:02,No,No
+TKT-0426,2026-11-17T10:43,daniel.larsen@lindqvist.example,email,Billing address,Billing,Medium,billing.desk@contoso.example,Closed,2026-11-18T10:43,2026-11-17T11:47,2026-11-17T13:19,No,No
+TKT-0427,2026-11-17T10:44,ravi.hansen@vantoor.example,email,When will SO-41923 come?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-11-20T10:44,2026-11-18T11:55,2026-11-18T14:24,No,No
+TKT-0428,2026-11-17T13:32,lukas.rossi@rheintal.example,email,Certificate missing SO-41070,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-11-18T13:32,2026-11-18T11:56,2026-11-18T14:52,Yes,Yes
+TKT-0429,2026-11-17T13:55,jonas.rossi@paloma.example,email,Discount for larger volume?,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-18T13:55,2026-11-18T09:38,2026-11-18T09:59,No,No
+TKT-0430,2026-11-18T08:40,lea.novak@meridian.example,email,Order SO-48021 - quantity,Order change,Low,order.desk@contoso.example,Closed,2026-11-20T17:00,2026-11-18T10:43,2026-11-18T12:56,No,No
+TKT-0431,2026-11-18T11:07,ines.moreau@kessler.example,email,Order SO-43063 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-19T11:07,2026-11-19T09:45,2026-11-19T14:27,Yes,Yes
+TKT-0432,2026-11-18T14:44,lukas.hansen@halvorsen.example,email,Re: offer SO-49884,Price check,High,pricing.desk@contoso.example,Closed,2026-11-19T10:44,2026-11-19T09:44,2026-11-19T10:46,Yes,Yes
+TKT-0433,2026-11-18T14:49,jonas.novak@oakfield.example,form,Order SO-48037 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-19T14:49,2026-11-24T15:08,2026-11-24T15:39,Yes,Yes
+TKT-0434,2026-11-18T15:19,sofia.weber@vantoor.example,email,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-19T15:19,2026-11-19T09:00,2026-11-19T10:37,No,No
+TKT-0435,2026-11-18T17:39,lukas.hansen@sundstrom.example,form,New delivery address for SO-42385,Order change,Medium,order.desk@contoso.example,Closed,2026-11-19T17:00,2026-11-19T15:39,2026-11-20T13:52,Yes,Yes
+TKT-0436,2026-11-18T22:25,daniel.kowalski@lindqvist.example,form,Delivery note SO-45187,Missing documents,Low,docs.desk@contoso.example,Closed,2026-11-23T17:00,2026-11-20T12:33,2026-11-23T09:02,No,No
+TKT-0437,2026-11-19T08:08,tobias.yilmaz@nordwerk.example,email,Thank you,Other,Medium,team.lead@contoso.example,Closed,2026-11-19T17:00,2026-11-20T09:39,2026-11-20T11:36,Yes,Yes
+TKT-0438,2026-11-19T08:24,jonas.moreau@brightline.example,email,Thank you,Other,Low,team.lead@contoso.example,Closed,2026-11-23T17:00,2026-11-23T11:44,2026-11-24T11:13,Yes,Yes
+TKT-0439,2026-11-19T09:35,lea.weber@brightline.example,email,Thank you,Other,Low,team.lead@contoso.example,Closed,2026-11-24T09:35,2026-11-19T13:18,2026-11-19T16:41,No,No
+TKT-0440,2026-11-19T10:08,ines.larsen@vantoor.example,email,Certificate missing SO-47924,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-11-20T10:08,2026-11-19T16:11,2026-11-20T09:22,No,Yes
+TKT-0441,2026-11-19T13:45,elif.weber@nordwerk.example,form,Cost of bearing 6204-2RS,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-20T13:45,2026-11-19T16:43,2026-11-20T10:12,No,No
+TKT-0442,2026-11-19T14:41,noah.larsen@avalon.example,email,Has SO-49113 shipped?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-20T14:41,2026-11-20T13:09,2026-11-23T09:57,Yes,Yes
+TKT-0443,2026-11-19T14:56,anna.kowalski@sundstrom.example,email,New delivery address for SO-40291,Order change,High,order.desk@contoso.example,Closed,2026-11-20T10:56,2026-11-20T10:03,2026-11-20T10:19,No,Yes
+TKT-0444,2026-11-20T12:39,daniel.rossi@meridian.example,email,Discount for larger volume?,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-23T12:39,2026-11-20T16:01,2026-11-23T09:18,No,No
+TKT-0445,2026-11-20T13:51,elif.kowalski@avalon.example,form,Payment confirmation,Billing,Medium,billing.desk@contoso.example,Closed,2026-11-23T13:51,2026-11-23T11:55,2026-11-23T15:07,Yes,Yes
+TKT-0446,2026-11-20T15:56,ines.larsen@meridian.example,email,Where is my order SO-40575?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-23T15:56,2026-11-23T10:59,2026-11-23T14:06,No,No
+TKT-0447,2026-11-23T00:10,tobias.fischer@oakfield.example,email,Has SO-43190 shipped?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-23T17:00,2026-11-23T12:24,2026-11-24T09:20,Yes,No
+TKT-0448,2026-11-23T08:56,jonas.rossi@halvorsen.example,email,When will SO-43695 come?,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-23T17:00,2026-11-26T09:09,2026-11-26T10:14,Yes,Yes
+TKT-0449,2026-11-23T10:16,piotr.novak@kessler.example,email,Discount for larger volume?,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-24T10:16,2026-11-23T13:02,2026-11-23T14:01,No,No
+TKT-0450,2026-11-23T10:55,lukas.schulz@meridian.example,form,Invoice SO-40752,Billing,High,billing.desk@contoso.example,Closed,2026-11-23T14:55,2026-11-23T14:11,2026-11-23T15:47,Yes,Yes
+TKT-0451,2026-11-23T11:20,yuki.hansen@kessler.example,email,Re: offer SO-40042,Price check,High,pricing.desk@contoso.example,Closed,2026-11-23T15:20,2026-11-23T13:59,2026-11-23T14:48,No,No
+TKT-0452,2026-11-23T14:25,sofia.weber@halvorsen.example,email,Add item to SO-49874,Order change,Medium,order.desk@contoso.example,Closed,2026-11-24T14:25,2026-11-23T16:25,2026-11-24T11:20,No,No
+TKT-0453,2026-11-23T14:29,yuki.kowalski@nordwerk.example,form,ETA for SO-40268,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-11-26T14:29,2026-11-25T16:48,2026-11-26T10:12,No,Yes
+TKT-0454,2026-11-23T15:19,noah.kowalski@meridian.example,form,Amend PO SO-46010,Order change,Medium,order.desk@contoso.example,Closed,2026-11-24T15:19,2026-11-25T09:47,2026-11-25T14:45,Yes,Yes
+TKT-0455,2026-11-23T16:24,lukas.kowalski@nordwerk.example,form,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-24T16:24,2026-11-24T12:47,2026-11-24T15:06,No,No
+TKT-0456,2026-11-23T21:08,clara.schulz@vantoor.example,email,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-24T17:00,2026-11-24T10:41,2026-11-24T12:25,No,No
+TKT-0457,2026-11-24T10:50,jonas.moreau@brightline.example,email,Cancel line 2 of SO-47640,Order change,Medium,order.desk@contoso.example,Closed,2026-11-25T10:50,2026-11-24T15:38,2026-11-24T16:07,No,No
+TKT-0458,2026-11-24T11:06,lea.weber@oakfield.example,email,Quote needed,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-25T11:06,2026-11-24T11:43,2026-11-24T14:48,No,No
+TKT-0459,2026-11-24T11:08,sofia.brandt@halvorsen.example,email,Cancel line 2 of SO-42056,Order change,Medium,order.desk@contoso.example,Closed,2026-11-25T11:08,2026-11-24T11:44,2026-11-24T15:13,No,No
+TKT-0460,2026-11-24T11:49,noah.hansen@oakfield.example,email,Payment confirmation,Billing,Medium,billing.desk@contoso.example,Closed,2026-11-25T11:49,2026-11-24T12:21,2026-11-24T12:57,No,No
+TKT-0461,2026-11-24T12:09,piotr.brandt@oakfield.example,email,Where is my order SO-44526?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-11-27T12:09,2026-11-26T14:08,2026-11-27T09:15,No,No
+TKT-0462,2026-11-24T12:26,ravi.yilmaz@nordwerk.example,email,New delivery address for SO-48153,Order change,Medium,order.desk@contoso.example,Closed,2026-11-25T12:26,2026-11-24T13:48,2026-11-24T16:46,No,No
+TKT-0463,2026-11-24T14:10,lea.kowalski@paloma.example,email,Amend PO SO-46853,Order change,Medium,order.desk@contoso.example,Closed,2026-11-25T14:10,2026-11-25T09:06,2026-11-25T10:21,No,No
+TKT-0464,2026-11-24T14:49,daniel.kowalski@avalon.example,email,New delivery address for SO-40713,Order change,Medium,order.desk@contoso.example,Closed,2026-11-25T14:49,2026-11-24T16:43,2026-11-25T09:01,No,No
+TKT-0465,2026-11-24T15:01,lea.weber@nordwerk.example,email,Billing address,Billing,Medium,billing.desk@contoso.example,Closed,2026-11-25T15:01,2026-11-25T09:00,2026-11-25T13:52,No,No
+TKT-0466,2026-11-24T15:41,lea.fischer@lindqvist.example,email,Price request sensor module S-40,Price check,High,pricing.desk@contoso.example,Closed,2026-11-25T11:41,2026-11-24T16:03,2026-11-24T16:24,No,No
+TKT-0467,2026-11-24T20:04,lea.yilmaz@oakfield.example,form,Wrong price on invoice,Billing,High,billing.desk@contoso.example,Closed,2026-11-25T13:00,2026-11-25T12:30,2026-11-25T13:14,Yes,Yes
+TKT-0468,2026-11-25T06:17,anna.novak@nordwerk.example,form,Docs for SO-46839,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-11-25T17:00,2026-11-25T14:56,2026-11-25T16:30,No,No
+TKT-0469,2026-11-25T07:49,noah.larsen@paloma.example,email,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-25T17:00,2026-11-25T11:51,2026-11-25T12:50,No,No
+TKT-0470,2026-11-25T09:07,marta.weber@meridian.example,email,Invoice SO-49004,Billing,Medium,billing.desk@contoso.example,Closed,2026-11-26T09:07,2026-11-25T15:47,2026-11-25T16:09,No,Yes
+TKT-0471,2026-11-25T10:55,yuki.hansen@avalon.example,form,Delivery note SO-43666,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-11-26T10:55,2026-11-25T12:27,2026-11-25T13:32,No,No
+TKT-0472,2026-11-25T14:06,ravi.weber@lindqvist.example,email,Holiday closing,Other,Low,team.lead@contoso.example,Closed,2026-11-30T14:06,2026-11-26T11:26,2026-11-30T12:29,No,No
+TKT-0473,2026-11-25T14:28,piotr.yilmaz@halvorsen.example,form,Order SO-45310 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-26T14:28,2026-11-25T16:48,2026-11-26T09:06,No,No
+TKT-0474,2026-11-25T14:29,lea.hansen@oakfield.example,email,Change odrer SO-49571,Order change,High,order.desk@contoso.example,Closed,2026-11-26T10:29,2026-11-26T10:03,2026-11-26T10:47,Yes,Yes
+TKT-0475,2026-11-25T18:39,marta.weber@oakfield.example,email,Add item to SO-47144,Order change,Medium,order.desk@contoso.example,Closed,2026-11-26T17:00,2026-11-27T09:45,2026-11-27T11:21,Yes,Yes
+TKT-0476,2026-11-26T00:46,clara.larsen@rheintal.example,email,Certificate missing SO-40618,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-11-26T17:00,2026-11-26T15:40,2026-11-27T10:22,Yes,Yes
+TKT-0477,2026-11-26T09:30,clara.schulz@avalon.example,form,Packing list missing,Missing documents,High,docs.desk@contoso.example,Closed,2026-11-26T13:30,2026-11-26T10:24,2026-11-26T10:54,No,No
+TKT-0478,2026-11-26T12:06,marta.kowalski@sundstrom.example,email,When will SO-47273 come?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-12-01T12:06,2026-11-27T13:08,2026-11-30T11:52,No,No
+TKT-0479,2026-11-26T12:42,lea.rossi@avalon.example,email,Packing list missing,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-11-27T12:42,2026-11-26T14:32,2026-11-26T15:50,No,No
+TKT-0480,2026-11-26T12:49,lukas.rossi@vantoor.example,form,Price request sensor module S-40,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-27T12:49,2026-11-26T14:44,2026-11-26T16:42,No,No
+TKT-0481,2026-11-26T13:04,anna.schulz@lindqvist.example,email,Proof of delivery for SO-42344,Missing documents,Low,docs.desk@contoso.example,Closed,2026-12-01T13:04,2026-11-27T16:29,2026-11-30T10:06,No,No
+TKT-0482,2026-11-26T15:02,anna.hansen@paloma.example,email,Cost of bearing 6204-2RS,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-27T15:02,2026-11-27T09:43,2026-11-27T11:06,No,No
+TKT-0483,2026-11-26T16:57,mehmet.schulz@meridian.example,email,Change order SO-41038,Order change,Medium,order.desk@contoso.example,Closed,2026-11-27T16:57,2026-11-27T11:16,2026-11-27T12:25,No,No
+TKT-0484,2026-11-26T17:50,piotr.moreau@sundstrom.example,form,Proof of delivery for SO-43602,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-11-27T17:00,2026-11-27T10:20,2026-11-27T13:29,No,No
+TKT-0485,2026-11-27T10:35,marta.larsen@paloma.example,email,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-11-30T10:35,2026-11-27T12:04,2026-11-27T13:34,No,No
+TKT-0486,2026-11-27T10:48,tobias.schulz@kessler.example,form,Order SO-46841 not arrived,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-12-02T10:48,2026-11-27T14:50,2026-11-27T16:25,No,No
+TKT-0487,2026-11-27T12:57,jonas.moreau@lindqvist.example,form,Has SO-44947 shipped?,Delivery status,Low,logistics.desk@contoso.example,Closed,2026-12-02T12:57,2026-12-08T10:56,2026-12-09T11:25,Yes,Yes
+TKT-0488,2026-11-27T14:44,clara.larsen@brightline.example,email,Holiday closing,Other,Medium,team.lead@contoso.example,Closed,2026-11-30T14:44,2026-11-30T12:57,2026-11-30T13:37,No,Yes
+TKT-0489,2026-11-27T14:55,piotr.novak@paloma.example,email,Change order SO-42473,Order change,Medium,order.desk@contoso.example,Closed,2026-11-30T14:55,2026-11-30T10:36,2026-11-30T12:10,No,No
+TKT-0490,2026-11-27T16:17,clara.weber@vantoor.example,form,Order SO-43175 not arrived,Delivery status,Medium,logistics.desk@contoso.example,Closed,2026-11-30T16:17,2026-11-30T09:27,2026-11-30T10:16,No,No
+TKT-0491,2026-11-27T20:59,tobias.brandt@paloma.example,email,Pricing for next year,Price check,Low,pricing.desk@contoso.example,Closed,2026-12-02T17:00,2026-12-01T15:50,2026-12-02T16:55,No,No
+TKT-0492,2026-11-30T03:26,piotr.brandt@vantoor.example,email,Wrong price on invoice,Billing,High,billing.desk@contoso.example,Closed,2026-11-30T13:00,2026-12-02T09:44,2026-12-02T14:35,Yes,Yes
+TKT-0493,2026-11-30T06:34,lea.moreau@meridian.example,email,New contact person,Other,Low,team.lead@contoso.example,Closed,2026-12-02T17:00,2026-12-01T15:07,2026-12-03T11:45,Yes,No
+TKT-0494,2026-11-30T08:13,ravi.brandt@paloma.example,email,Pricing for next year,Price check,High,pricing.desk@contoso.example,Closed,2026-11-30T13:00,2026-11-30T12:31,2026-11-30T12:51,No,Yes
+TKT-0495,2026-11-30T10:37,jonas.becker@oakfield.example,email,Discount for larger volume?,Price check,Medium,pricing.desk@contoso.example,Closed,2026-12-01T10:37,2026-11-30T16:38,2026-12-01T10:58,Yes,Yes
+TKT-0496,2026-11-30T10:58,lea.larsen@vantoor.example,email,Proof of delivery for SO-43578,Missing documents,Medium,docs.desk@contoso.example,Closed,2026-12-01T10:58,2026-12-01T09:18,2026-12-01T10:41,No,Yes
+TKT-0497,2026-11-30T12:07,jonas.schulz@brightline.example,form,Cost of M8 hex bolts,Price check,High,pricing.desk@contoso.example,Closed,2026-11-30T16:07,2026-11-30T15:40,2026-11-30T16:22,Yes,Yes
+TKT-0498,2026-11-30T13:37,lea.novak@nordwerk.example,email,Delivery note SO-40475,Missing documents,High,docs.desk@contoso.example,Closed,2026-12-01T09:37,2026-11-30T13:56,2026-11-30T14:34,No,No
+TKT-0499,2026-11-30T14:27,tobias.yilmaz@halvorsen.example,email,Pricing for next year,Price check,Medium,pricing.desk@contoso.example,Closed,2026-12-01T14:27,2026-12-01T10:48,2026-12-01T15:48,Yes,No
+TKT-0500,2026-11-30T16:04,marta.yilmaz@sundstrom.example,email,Change order SO-43232,Order change,Medium,order.desk@contoso.example,Closed,2026-12-01T16:04,2026-12-01T09:07,2026-12-01T10:00,No,No

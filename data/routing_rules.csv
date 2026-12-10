@@ -1,0 +1,52 @@
+rule_order,rule_type,keyword,category,priority,active
+10,priority,urgent,,High,yes
+11,priority,asap,,High,yes
+12,priority,blocked,,High,yes
+13,priority,customer waiting,,High,yes
+14,priority,customer is waiting,,High,yes
+15,priority,line down,,High,yes
+16,priority,today,,High,yes
+17,priority,production stops,,High,yes
+18,priority,penalty,,High,yes
+19,priority,truck leaves,,High,yes
+20,priority,no rush,,Low,yes
+21,priority,when you have time,,Low,yes
+22,priority,fyi,,Low,yes
+23,priority,next week is fine,,Low,yes
+24,priority,whenever it suits,,Low,yes
+25,priority,for our records,,Low,yes
+90,category,invoice,Billing,,yes
+91,category,credit note,Billing,,yes
+92,category,payment,Billing,,yes
+93,category,billing,Billing,,yes
+94,category,overcharged,Billing,,yes
+95,category,charged twice,Billing,,yes
+100,category,price,Price check,,yes
+101,category,quote,Price check,,yes
+102,category,discount,Price check,,yes
+103,category,pricing,Price check,,yes
+104,category,offer,Price check,,yes
+105,category,cost,Price check,,yes
+106,category,how much,Price check,,yes
+110,category,change order,Order change,,yes
+111,category,order change,Order change,,yes
+112,category,change the quantity,Order change,,yes
+113,category,cancel,Order change,,yes
+114,category,amend,Order change,,yes
+115,category,delivery address,Order change,,yes
+116,category,add item,Order change,,yes
+117,category,to order,Order change,,yes
+120,category,certificate,Missing documents,,yes
+121,category,missing document,Missing documents,,yes
+122,category,delivery note,Missing documents,,yes
+123,category,datasheet,Missing documents,,yes
+124,category,packing list,Missing documents,,yes
+125,category,proof of delivery,Missing documents,,yes
+126,category,paperwork,Missing documents,,yes
+140,category,tracking,Delivery status,,yes
+141,category,where is my order,Delivery status,,yes
+142,category,shipped,Delivery status,,yes
+143,category,eta,Delivery status,,yes
+144,category,not arrived,Delivery status,,yes
+145,category,when will,Delivery status,,yes
+146,category,delivered,Delivery status,,yes

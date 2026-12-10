@@ -1,0 +1,21 @@
+# private planning files, never public
+BRIEF.md
+START_PROMPT.md
+CLAUDE.md
+.claude/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Power BI / Power Platform local files
+*.pbix.bak
+.pbi/localSettings.json
+.pbi/cache.abf
+*.zip
+
+# OS
+Thumbs.db
+.DS_Store

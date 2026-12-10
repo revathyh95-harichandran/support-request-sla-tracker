@@ -1,0 +1,8 @@
+{
+  "n": 500,
+  "category_accuracy": 0.998,
+  "priority_accuracy": 0.982,
+  "both_correct": 0.98,
+  "high_recall": 0.9043,
+  "rules": 51
+}

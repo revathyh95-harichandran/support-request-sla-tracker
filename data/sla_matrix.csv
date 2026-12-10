@@ -1,0 +1,4 @@
+priority,sla_business_hours,reminder_pct,description
+High,4,75,4 business hours
+Medium,8,75,1 business day
+Low,24,75,3 business days

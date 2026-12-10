@@ -1,0 +1,2501 @@
+request_id,received_at,channel,requester,subject,body,true_category,true_priority
+REQ-0001,2026-09-01T13:39,email,mehmet.becker@brightline.example,Track and trace SO-49638,"Please share the tracking link for SO-49638. Just for our records.
+
+Best regards
+Mehmet Becker
+Brightline Components",Delivery status,Low
+REQ-0002,2026-09-01T14:07,email,ravi.fischer@oakfield.example,Prices for gasket kit GK-7,"Could you tell us what 500 pieces of gasket kit GK-7 would cost us?
+
+Best regards
+Ravi Fischer
+Oakfield Supplies",Price check,Medium
+REQ-0003,2026-09-01T16:33,email,lukas.schulz@rheintal.example,Question about invoice SO-40325,"The VAT on your invocie for SO-40325 looks wrong. No rush at all.
+
+Best regards
+Lukas Schulz
+Rheintal Logistik",Billing,Low
+REQ-0004,2026-09-01T17:09,form,jonas.schulz@kessler.example,Prices for control relay CR-24,"Could you tell us what 100 pieces of control relay CR-24 would cost us? The truck leaves at 2pm, we need an answer before that.
+
+Best regards
+Jonas Schulz
+Kessler Maschinenbau",Price check,High
+REQ-0005,2026-09-01T17:11,email,piotr.yilmaz@meridian.example,Credit for return SO-42748,"When will we get the credit note for the returned bearing 6204-2RS? Just for our records.
+
+Best regards
+Piotr Yilmaz
+Meridian Electrics",Billing,Low
+REQ-0006,2026-09-01T19:52,form,noah.hansen@vantoor.example,No delivery note in box,"The parcel for SO-48991 came without any delivery note. Not time critical.
+
+Best regards
+Noah Hansen
+Vantoor Plastics",Missing documents,Low
+REQ-0007,2026-09-02T06:07,email,noah.kowalski@paloma.example,Status of SO-49979,"Can you give me the status of delivery for SO-49979?
+
+Best regards
+Noah Kowalski
+Paloma Foods",Delivery status,Medium
+REQ-0008,2026-09-02T08:37,email,yuki.brandt@brightline.example,No delivery note in box,"The parcel for SO-44886 came without any delivery note.
+
+Best regards
+Yuki Brandt
+Brightline Components",Missing documents,Medium
+REQ-0009,2026-09-02T09:07,email,noah.moreau@avalon.example,Modify SO-45360,"Can you modify SO-45360 so that pallet wrap 23my ships in two parts?
+
+Best regards
+Noah Moreau
+Avalon Packaging",Order change,Medium
+REQ-0010,2026-09-02T10:29,email,yuki.brandt@sundstrom.example,SO-49574 quantity correction,"Small correction for SO-49574: we need 500 pcs, not the amount in the PO. Whenever it suits you.
+
+Best regards
+Yuki Brandt
+Sundstrom Tools",Order change,Low
+REQ-0011,2026-09-02T10:42,email,daniel.novak@meridian.example,Shipping date SO-40508,"When does SO-40508 leave your warehouse?
+
+Best regards
+Daniel Novak
+Meridian Electrics",Delivery status,Medium
+REQ-0012,2026-09-02T12:02,email,lea.becker@oakfield.example,Shipping date SO-47397,"When does SO-47397 leave your warehouse?
+
+Best regards
+Lea Becker
+Oakfield Supplies",Delivery status,Medium
+REQ-0013,2026-09-02T14:15,email,clara.becker@lindqvist.example,Prices for cable gland PG9,"Could you tell us what 100 pieces of cable gland PG9 would cost us?
+
+Best regards
+Clara Becker
+Lindqvist Hydraulics",Price check,Medium
+REQ-0014,2026-09-02T14:59,email,lukas.novak@meridian.example,Please cancel SO-43740,"Please cancel order SO-43740 completely, the project was stopped.
+
+Best regards
+Lukas Novak
+Meridian Electrics",Order change,Medium
+REQ-0015,2026-09-02T15:21,email,jonas.yilmaz@lindqvist.example,SO-40300 still not here,"We are still waiting for SO-40300, it has not arrived. Not time critical.
+
+Best regards
+Jonas Yilmaz
+Lindqvist Hydraulics",Delivery status,Low
+REQ-0016,2026-09-02T15:50,email,ravi.schulz@halvorsen.example,Prcies for gasket kit GK-7,"Could you tell us what 100 pieces of gasket kit GK-7 would cost us? Whenever it suits you.
+
+Best regards
+Ravi Schulz
+Halvorsen Trading",Price check,Low
+REQ-0017,2026-09-02T18:07,email,ravi.moreau@meridian.example,Prices for cable gland PG9,"Could you tell us what 20 pieces of cable gland PG9 would cost us? No rush at all.
+
+Best regards
+Ravi Moreau
+Meridian Electrics",Price check,Low
+REQ-0018,2026-09-02T19:35,form,tobias.kowalski@halvorsen.example,Please cancel SO-44656,"Please cancel order SO-44656 completely, the project was stopped.
+
+Best regards
+Tobias Kowalski
+Halvorsen Trading",Order change,Medium
+REQ-0019,2026-09-03T09:10,email,noah.brandt@halvorsen.example,pallet wrap 23my - price per unit?,"What is your unit pirce for pallet wrap 23my at a volume of 500?
+
+Best regards
+Noah Brandt
+Halvorsen Trading",Price check,Medium
+REQ-0020,2026-09-03T10:42,email,noah.yilmaz@avalon.example,Modify SO-42505,"Can you modify SO-42505 so that gasket kit GK-7 ships in two parts?
+
+Best regards
+Noah Yilmaz
+Avalon Packaging",Order change,Medium
+REQ-0021,2026-09-03T11:59,form,lea.moreau@oakfield.example,Technical data bearing 6204-2RS,"Do you have a technical datasheet for bearing 6204-2RS in German?
+
+Best regards
+Lea Moreau
+Oakfield Supplies",Missing documents,Medium
+REQ-0022,2026-09-03T13:39,email,piotr.yilmaz@nordwerk.example,Track and trace SO-41044,"Please share the tracking link for SO-41044. No rush at all.
+
+Best regards
+Piotr Yilmaz
+Nordwerk Industrie",Delivery status,Low
+REQ-0023,2026-09-03T13:54,form,ines.hansen@avalon.example,No delivery note in box,"The parcel for SO-40614 came without any delivery note.
+
+Best regards
+Ines Hansen
+Avalon Packaging",Missing documents,Medium
+REQ-0024,2026-09-03T13:58,email,ines.hansen@nordwerk.example,Credit for return SO-48690,"When will we get the credit note for the returned gasket kit GK-7? No rush at all.
+
+Best regards
+Ines Hansen
+Nordwerk Industrie",Billing,Low
+REQ-0025,2026-09-04T08:13,email,ines.larsen@avalon.example,Credit for return SO-47187,"When will we get the credit note for the returned gasket kit GK-7?
+
+Best regards
+Ines Larsen
+Avalon Packaging",Billing,Medium
+REQ-0026,2026-09-04T08:32,form,ravi.novak@nordwerk.example,Change of bank details,"Please note our new company address from 1 January. Low priority.
+
+Best regards
+Ravi Novak
+Nordwerk Industrie",Other,Low
+REQ-0027,2026-09-04T11:24,email,marta.schulz@kessler.example,cable gland PG9 - price per unit?,"What is your unit price for cable gland PG9 at a volume of 500?
+
+Best regards
+Marta Schulz
+Kessler Maschinenbau",Price check,Medium
+REQ-0028,2026-09-04T12:14,email,ravi.schulz@brightline.example,Track and trace SO-45587,"Please share the trakcing link for SO-45587.
+
+Best regards
+Ravi Schulz
+Brightline Components",Delivery status,Medium
+REQ-0029,2026-09-04T12:16,email,elif.fischer@halvorsen.example,Rates 2027,"Please share the new price list for next year.
+
+Best regards
+Elif Fischer
+Halvorsen Trading",Price check,Medium
+REQ-0030,2026-09-04T12:19,email,tobias.fischer@avalon.example,Update to our order SO-48942,"We have to reduce cable gland PG9 on order SO-48942 to 100 pcs. Low priority.
+
+Best regards
+Tobias Fischer
+Avalon Packaging",Order change,Low
+REQ-0031,2026-09-04T13:49,email,ravi.larsen@vantoor.example,Credit for return SO-46523,"When will we get the credit note for the returned cable gland PG9?
+
+Best regards
+Ravi Larsen
+Vantoor Plastics",Billing,Medium
+REQ-0032,2026-09-04T14:59,email,tobias.hansen@sundstrom.example,Please cancel SO-45832,"Please cancel order SO-45832 completely, the project was stopped. No rush at all.
+
+Best regards
+Tobias Hansen
+Sundstrom Tools",Order change,Low
+REQ-0033,2026-09-04T16:10,email,noah.weber@vantoor.example,Prices for bearing 6204-2RS,"Could you tell us what 20 pieces of bearing 6204-2RS would cost us?
+
+Best regards
+Noah Weber
+Vantoor Plastics",Price check,Medium
+REQ-0034,2026-09-05T17:47,email,daniel.novak@halvorsen.example,Duplicate charge SO-41564,"We were billed twice for order SO-41564. The truck leaves at 2pm, we need an answer before that.
+
+Best regards
+Daniel Novak
+Halvorsen Trading",Billing,High
+REQ-0035,2026-09-06T07:03,form,sofia.brandt@avalon.example,SO-45333 quantity correction,"Small correction for SO-45333: we need 250 pcs, not the amount in the PO.
+
+Best regards
+Sofia Brandt
+Avalon Packaging",Order change,Medium
+REQ-0036,2026-09-07T06:36,email,lukas.fischer@lindqvist.example,Track and trace SO-45105,"Please share the tracking link for SO-45105.
+
+Best regards
+Lukas Fischer
+Lindqvist Hydraulics",Delivery status,Medium
+REQ-0037,2026-09-07T16:26,email,ravi.moreau@nordwerk.example,Status of SO-48601,"Can you give me the status of delivery for SO-48601?
+
+Best regards
+Ravi Moreau
+Nordwerk Industrie",Delivery status,Medium
+REQ-0038,2026-09-07T16:55,email,yuki.rossi@oakfield.example,Track and trace SO-43256,"Please share the tracking link for SO-43256.
+
+Best regards
+Yuki Rossi
+Oakfield Supplies",Delivery status,Medium
+REQ-0039,2026-09-07T17:05,email,piotr.larsen@avalon.example,Shipping date SO-40262,"When does SO-40262 leave your warehouse? Low priority.
+
+Best regards
+Piotr Larsen
+Avalon Packaging",Delivery status,Low
+REQ-0040,2026-09-07T23:23,email,lukas.schulz@kessler.example,Duplicate charge SO-46448,"We were billed twice for order SO-46448. Just for our records.
+
+Best regards
+Lukas Schulz
+Kessler Maschinenbau",Billing,Low
+REQ-0041,2026-09-08T11:18,email,tobias.weber@brightline.example,Status of SO-41193,"Can you give me the status of delivery for SO-41193?
+
+Best regards
+Tobias Weber
+Brightline Components",Delivery status,Medium
+REQ-0042,2026-09-08T13:50,email,noah.becker@avalon.example,Duplicate charge SO-49458,"We were billed twice for order SO-49458.
+
+Best regards
+Noah Becker
+Avalon Packaging",Billing,Medium
+REQ-0043,2026-09-08T14:30,email,daniel.rossi@rheintal.example,Modify SO-45824,"Can you modify SO-45824 so that control relay CR-24 ships in two parts?
+
+Best regards
+Daniel Rossi
+Rheintal Logistik",Order change,Medium
+REQ-0044,2026-09-09T08:04,email,lea.moreau@sundstrom.example,Change of bank details,"Please note our new company address from 1 January. Low priority.
+
+Best regards
+Lea Moreau
+Sundstrom Tools",Other,Low
+REQ-0045,2026-09-09T08:36,form,ines.becker@brightline.example,Documents for customs SO-47006,"Customs is holding SO-47006, we need the commercial documents.
+
+Best regards
+Ines Becker
+Brightline Components",Missing documents,Medium
+REQ-0046,2026-09-09T09:14,form,yuki.weber@nordwerk.example,Shipping date SO-42350,"When does SO-42350 leave your warehouse?
+
+Best regards
+Yuki Weber
+Nordwerk Industrie",Delivery status,Medium
+REQ-0047,2026-09-09T09:30,email,lukas.fischer@oakfield.example,SO-43580 quantity correction,"Small correction for SO-43580: we need 1000 pcs, not the amount in the PO.
+
+Best regards
+Lukas Fischer
+Oakfield Supplies",Order change,Medium
+REQ-0048,2026-09-09T09:38,email,jonas.brandt@nordwerk.example,SO-42609 quantity correction,"Small correction for SO-42609: we need 50 pcs, not the amount in the PO.
+
+Best regards
+Jonas Brandt
+Nordwerk Industrie",Order change,Medium
+REQ-0049,2026-09-09T09:58,email,jonas.novak@halvorsen.example,Prices for gasket kit GK-7,"Could you tell us what 20 pieces of gasket kit GK-7 would cost us?
+
+Best regards
+Jonas Novak
+Halvorsen Trading",Price check,Medium
+REQ-0050,2026-09-09T10:29,email,lukas.rossi@halvorsen.example,Update to our order SO-44231,"We have to reduce gasket kit GK-7 on order SO-44231 to 1000 pcs.
+
+Best regards
+Lukas Rossi
+Halvorsen Trading",Order change,Medium
+REQ-0051,2026-09-09T10:33,form,ines.hansen@meridian.example,SO-41150 still not here,"We are still waiting for SO-41150, it has not arrived.
+
+Best regards
+Ines Hansen
+Meridian Electrics",Delivery status,Medium
+REQ-0052,2026-09-09T14:17,email,clara.kowalski@brightline.example,Please cancel SO-46583,"Please cancel order SO-46583 completely, the project was stopped. Production stops tomorrow morning without it.
+
+Best regards
+Clara Kowalski
+Brightline Components",Order change,High
+REQ-0053,2026-09-09T16:42,form,clara.becker@kessler.example,SO-46261 quantity correction,"Small correction for SO-46261: we need 500 pcs, not the amount in the PO.
+
+Best regards
+Clara Becker
+Kessler Maschinenbau",Order change,Medium
+REQ-0054,2026-09-10T08:34,form,noah.kowalski@halvorsen.example,Duplicate charge SO-47316,"We were billed twice for order SO-47316.
+
+Best regards
+Noah Kowalski
+Halvorsen Trading",Billing,Medium
+REQ-0055,2026-09-10T09:04,email,marta.weber@halvorsen.example,Visit at our site,"Our engineer would like to visit your plant in March.
+
+Best regards
+Marta Weber
+Halvorsen Trading",Other,Medium
+REQ-0056,2026-09-10T09:19,email,yuki.brandt@nordwerk.example,No delivery note in box,"The parcel for SO-46440 came without any delivery note.
+
+Best regards
+Yuki Brandt
+Nordwerk Industrie",Missing documents,Medium
+REQ-0057,2026-09-10T12:58,email,daniel.novak@kessler.example,SO-41242 qunatity correction,"Small correction for SO-41242: we need 1000 pcs, not the amount in the PO. Low priority.
+
+Best regards
+Daniel Novak
+Kessler Maschinenbau",Order change,Low
+REQ-0058,2026-09-10T13:28,email,clara.yilmaz@oakfield.example,Credit for return SO-48000,"When will we get the credit note for the returned M8 hex bolts?
+
+Best regards
+Clara Yilmaz
+Oakfield Supplies",Billing,Medium
+REQ-0059,2026-09-10T14:47,email,mehmet.moreau@rheintal.example,Need CoC for SO-40569,"Please send the certificate of conformity for control relay CR-24 from SO-40569.
+
+Best regards
+Mehmet Moreau
+Rheintal Logistik",Missing documents,Medium
+REQ-0060,2026-09-10T14:56,email,daniel.moreau@kessler.example,Update to our order SO-43538,"We have to reduce sensor module S-40 on order SO-43538 to 1000 pcs.
+
+Best regards
+Daniel Moreau
+Kessler Maschinenbau",Order change,Medium
+REQ-0061,2026-09-10T15:05,email,yuki.brandt@sundstrom.example,Prices for bearing 6204-2RS,"Could you tell us what 50 pieces of bearing 6204-2RS would cost us? No rush at all.
+
+Best regards
+Yuki Brandt
+Sundstrom Tools",Price check,Low
+REQ-0062,2026-09-11T08:55,email,marta.moreau@rheintal.example,Rates 2027,"Please share the new price list for next year. Very urgent!
+
+Best regards
+Marta Moreau
+Rheintal Logistik",Price check,High
+REQ-0063,2026-09-11T09:04,email,anna.weber@kessler.example,Rates 2027,"Please share the new price list for next year.
+
+Best regards
+Anna Weber
+Kessler Maschinenbau",Price check,Medium
+REQ-0064,2026-09-11T10:44,email,elif.schulz@paloma.example,Please cancel SO-43402,"Please cancel order SO-43402 completely, the project was stopped.
+
+Best regards
+Elif Schulz
+Paloma Foods",Order change,Medium
+REQ-0065,2026-09-11T16:43,form,anna.brandt@brightline.example,No delivery note in box,"The parcel for SO-42774 came without any delivery note. Just for our records.
+
+Best regards
+Anna Brandt
+Brightline Components",Missing documents,Low
+REQ-0066,2026-09-11T17:40,email,noah.kowalski@kessler.example,Shipping date SO-45652,"When does SO-45652 leave your warehouse? Critical for a shipment tonight.
+
+Best regards
+Noah Kowalski
+Kessler Maschinenbau",Delivery status,High
+REQ-0067,2026-09-12T18:22,email,ines.novak@kessler.example,Please cancel SO-41460,"Please cancel order SO-41460 completely, the project was stopped. Production is blocked.
+
+Best regards
+Ines Novak
+Kessler Maschinenbau",Order change,High
+REQ-0068,2026-09-14T02:20,form,ines.kowalski@nordwerk.example,Update to our order SO-48318,"We have to reduce hydraulic hose DN12 on order SO-48318 to 50 pcs.
+
+Best regards
+Ines Kowalski
+Nordwerk Industrie",Order change,Medium
+REQ-0069,2026-09-14T08:17,email,lukas.becker@halvorsen.example,Shipping date SO-42435,"When does SO-42435 leave your warehouse?
+
+Best regards
+Lukas Becker
+Halvorsen Trading",Delivery status,Medium
+REQ-0070,2026-09-14T09:17,email,lea.fischer@vantoor.example,Update to our order SO-45281,"We have to reduce gasket kit GK-7 on order SO-45281 to 20 pcs. No rush at all.
+
+Best regards
+Lea Fischer
+Vantoor Plastics",Order change,Low
+REQ-0071,2026-09-14T09:50,email,daniel.kowalski@sundstrom.example,Track and trace SO-42506,"Please share the tracking link for SO-42506.
+
+Best regards
+Daniel Kowalski
+Sundstrom Tools",Delivery status,Medium
+REQ-0072,2026-09-14T16:04,form,jonas.rossi@oakfield.example,Request for quotation,"We kindly ask for your best offer on 500 x bearing 6204-2RS.
+
+Best regards
+Jonas Rossi
+Oakfield Supplies",Price check,Medium
+REQ-0073,2026-09-14T16:12,email,jonas.yilmaz@sundstrom.example,Prices for sensor module S-40,"Could you tell us what 1000 pieces of sensor module S-40 would cost us? No rush at all.
+
+Best regards
+Jonas Yilmaz
+Sundstrom Tools",Price check,Low
+REQ-0074,2026-09-14T16:40,form,jonas.yilmaz@brightline.example,Documents for customs SO-40136,"Customs is holding SO-40136, we need the commercial documents.
+
+Best regards
+Jonas Yilmaz
+Brightline Components",Missing documents,Medium
+REQ-0075,2026-09-14T20:09,form,sofia.hansen@halvorsen.example,Question about invoice SO-48024,"The VAT on your invoice for SO-48024 looks wrong. Low priority.
+
+Best regards
+Sofia Hansen
+Halvorsen Trading",Billing,Low
+REQ-0076,2026-09-14T21:55,form,elif.fischer@lindqvist.example,Modify SO-42011,"Can you modify SO-42011 so that bearing 6204-2RS ships in two parts?
+
+Best regards
+Elif Fischer
+Lindqvist Hydraulics",Order change,Medium
+REQ-0077,2026-09-14T22:31,email,sofia.hansen@oakfield.example,Shipping date SO-48804,"When does SO-48804 leave your warehouse? Production is blocked.
+
+Best regards
+Sofia Hansen
+Oakfield Supplies",Delivery status,High
+REQ-0078,2026-09-15T05:58,email,lea.becker@sundstrom.example,Technical data hydraulic hose DN12,"Do you have a technical datasheet for hydraulic hose DN12 in German?
+
+Best regards
+Lea Becker
+Sundstrom Tools",Missing documents,Medium
+REQ-0079,2026-09-15T09:04,email,sofia.yilmaz@brightline.example,Visit at our site,"Our engineer would like to visit your plant in March.
+
+Best regards
+Sofia Yilmaz
+Brightline Components",Other,Medium
+REQ-0080,2026-09-15T10:05,email,marta.larsen@brightline.example,Status of SO-49753,"Can you give me the status of delivery for SO-49753? Production is blocked.
+
+Best regards
+Marta Larsen
+Brightline Components",Delivery status,High
+REQ-0081,2026-09-15T11:15,form,anna.moreau@rheintal.example,Credit for return SO-49285,"When will we get the credit note for the returned bearing 6204-2RS? Critical for a shipment tonight.
+
+Best regards
+Anna Moreau
+Rheintal Logistik",Billing,High
+REQ-0082,2026-09-15T11:51,form,noah.kowalski@paloma.example,SO-42308 quantity correction,"Small correction for SO-42308: we need 20 pcs, not the amount in the PO. Whenever it suits you.
+
+Best regards
+Noah Kowalski
+Paloma Foods",Order change,Low
+REQ-0083,2026-09-15T12:46,email,daniel.rossi@avalon.example,Payment terms,"Can we switch to 60 days payment terms? Our customer threatens a penalty if this is late.
+
+Best regards
+Daniel Rossi
+Avalon Packaging",Billing,High
+REQ-0084,2026-09-15T14:56,email,ravi.novak@vantoor.example,Request for quotation,"We kindly ask for your best offer on 20 x pallet wrap 23my.
+
+Best regards
+Ravi Novak
+Vantoor Plastics",Price check,Medium
+REQ-0085,2026-09-15T17:38,form,jonas.novak@avalon.example,Modify SO-47853,"Can you modify SO-47853 so that bearing 6204-2RS ships in two parts?
+
+Best regards
+Jonas Novak
+Avalon Packaging",Order change,Medium
+REQ-0086,2026-09-15T19:44,email,lukas.fischer@halvorsen.example,Modify SO-40828,"Can you modify SO-40828 so that hydraulic hose DN12 ships in two parts? Production is blocked.
+
+Best regards
+Lukas Fischer
+Halvorsen Trading",Order change,High
+REQ-0087,2026-09-15T20:35,email,lukas.hansen@vantoor.example,Credit for return SO-49273,"When will we get the credit note for the returned control relay CR-24?
+
+Best regards
+Lukas Hansen
+Vantoor Plastics",Billing,Medium
+REQ-0088,2026-09-16T07:34,form,lukas.becker@nordwerk.example,Status of SO-42370,"Can you give me the status of delivery for SO-42370? Production is blocked.
+
+Best regards
+Lukas Becker
+Nordwerk Industrie",Delivery status,High
+REQ-0089,2026-09-16T08:39,form,piotr.rossi@brightline.example,Shipping date SO-44596,"When does SO-44596 leave your warehouse? No rush at all.
+
+Best regards
+Piotr Rossi
+Brightline Components",Delivery status,Low
+REQ-0090,2026-09-16T08:58,form,ravi.kowalski@meridian.example,Prices for sensor module S-40,"Could you tell us what 1000 pieces of sensor module S-40 would cost us?
+
+Best regards
+Ravi Kowalski
+Meridian Electrics",Price check,Medium
+REQ-0091,2026-09-16T09:25,form,sofia.schulz@rheintal.example,Shipping date SO-44689,"When does SO-44689 leave your warehouse? Very urgent!
+
+Best regards
+Sofia Schulz
+Rheintal Logistik",Delivery status,High
+REQ-0092,2026-09-16T09:40,form,mehmet.fischer@lindqvist.example,Prices for control relay CR-24,"Could you tell us what 100 pieces of control relay CR-24 would cost us?
+
+Best regards
+Mehmet Fischer
+Lindqvist Hydraulics",Price check,Medium
+REQ-0093,2026-09-16T10:26,email,piotr.brandt@avalon.example,Modify SO-40944,"Can you modify SO-40944 so that gasket kit GK-7 ships in two parts?
+
+Best regards
+Piotr Brandt
+Avalon Packaging",Order change,Medium
+REQ-0094,2026-09-16T11:22,email,mehmet.kowalski@nordwerk.example,Track and trace SO-48405,"Please share the tracking link for SO-48405.
+
+Best regards
+Mehmet Kowalski
+Nordwerk Industrie",Delivery status,Medium
+REQ-0095,2026-09-16T12:53,form,marta.brandt@paloma.example,SO-43929 quantity correction,"Small correction for SO-43929: we need 500 pcs, not the amount in the PO. Our customer is waiting for this.
+
+Best regards
+Marta Brandt
+Paloma Foods",Order change,High
+REQ-0096,2026-09-16T13:15,form,daniel.schulz@avalon.example,Status of SO-46245,"Can you give me the status of delivery for SO-46245?
+
+Best regards
+Daniel Schulz
+Avalon Packaging",Delivery status,Medium
+REQ-0097,2026-09-16T14:54,email,jonas.weber@paloma.example,Duplicate charge SO-43168,"We were billed twice for order SO-43168.
+
+Best regards
+Jonas Weber
+Paloma Foods",Billing,Medium
+REQ-0098,2026-09-16T15:33,form,mehmet.brandt@rheintal.example,Need CoC for SO-46350,"Please send the certificate of conformity for gasket kit GK-7 from SO-46350.
+
+Best regards
+Mehmet Brandt
+Rheintal Logistik",Missing documents,Medium
+REQ-0099,2026-09-16T16:43,form,ines.novak@avalon.example,Credit for return SO-49292,"When will we get the credit note for the returned gasket kit GK-7? Very urgent!
+
+Best regards
+Ines Novak
+Avalon Packaging",Billing,High
+REQ-0100,2026-09-17T08:41,form,piotr.yilmaz@nordwerk.example,SO-44148 quantity correction,"Small correction for SO-44148: we need 50 pcs, not the amount in the PO.
+
+Best regards
+Piotr Yilmaz
+Nordwerk Industrie",Order change,Medium
+REQ-0101,2026-09-17T10:52,email,tobias.brandt@lindqvist.example,SO-41884 quantity correction,"Small correction for SO-41884: we need 20 pcs, not the amount in the PO. No rush at all.
+
+Best regards
+Tobias Brandt
+Lindqvist Hydraulics",Order change,Low
+REQ-0102,2026-09-17T14:58,email,ines.weber@kessler.example,Duplicate charge SO-41894,"We were billed twice for order SO-41894. Whenever it suits you.
+
+Best regards
+Ines Weber
+Kessler Maschinenbau",Billing,Low
+REQ-0103,2026-09-18T00:24,email,lukas.schulz@paloma.example,Request for quotation,"We kindly ask for your best offer on 250 x sensor module S-40. Production is blocked.
+
+Best regards
+Lukas Schulz
+Paloma Foods",Price check,High
+REQ-0104,2026-09-18T02:51,email,sofia.kowalski@oakfield.example,gasket kit GK-7 - price per unit?,"What is your unit prcie for gasket kit GK-7 at a volume of 1000?
+
+Best regards
+Sofia Kowalski
+Oakfield Supplies",Price check,Medium
+REQ-0105,2026-09-18T08:41,email,ines.brandt@lindqvist.example,Modify SO-49387,"Can you modify SO-49387 so that pallet wrap 23my ships in two parts?
+
+Best regards
+Ines Brandt
+Lindqvist Hydraulics",Order change,Medium
+REQ-0106,2026-09-18T09:05,email,lea.hansen@rheintal.example,Question about invoice SO-41466,"The VAT on your invoice for SO-41466 looks wrong.
+
+Best regards
+Lea Hansen
+Rheintal Logistik",Billing,Medium
+REQ-0107,2026-09-18T09:44,email,mehmet.rossi@kessler.example,Status of SO-43069,"Can you give me the status of delivery for SO-43069?
+
+Best regards
+Mehmet Rossi
+Kessler Maschinenbau",Delivery status,Medium
+REQ-0108,2026-09-18T10:43,form,anna.kowalski@oakfield.example,Request for quotation,"We kindly ask for your best offer on 250 x cable gland PG9.
+
+Best regards
+Anna Kowalski
+Oakfield Supplies",Price check,Medium
+REQ-0109,2026-09-18T10:54,email,ines.becker@meridian.example,Modify SO-43800,"Can you modify SO-43800 so that control relay CR-24 ships in two parts?
+
+Best regards
+Ines Becker
+Meridian Electrics",Order change,Medium
+REQ-0110,2026-09-18T11:33,email,sofia.becker@paloma.example,SO-40243 still not here,"We are still waiting for SO-40243, it has not arrived. Low priority.
+
+Best regards
+Sofia Becker
+Paloma Foods",Delivery status,Low
+REQ-0111,2026-09-18T15:11,email,noah.brandt@sundstrom.example,Modify SO-49935,"Can you modify SO-49935 so that M8 hex bolts ships in two parts? Whenever it suits you.
+
+Best regards
+Noah Brandt
+Sundstrom Tools",Order change,Low
+REQ-0112,2026-09-18T16:03,email,tobias.yilmaz@paloma.example,Rates 2027,"Please share the new price list for next year.
+
+Best regards
+Tobias Yilmaz
+Paloma Foods",Price check,Medium
+REQ-0113,2026-09-18T18:25,form,marta.moreau@sundstrom.example,Request for quotation,"We kindly ask for your best offer on 1000 x bearing 6204-2RS.
+
+Best regards
+Marta Moreau
+Sundstrom Tools",Price check,Medium
+REQ-0114,2026-09-18T19:37,email,noah.rossi@nordwerk.example,Technical data sensor module S-40,"Do you have a technical datasheet for sensor module S-40 in German? No rush at all.
+
+Best regards
+Noah Rossi
+Nordwerk Industrie",Missing documents,Low
+REQ-0115,2026-09-19T10:58,email,yuki.novak@halvorsen.example,Modify SO-47315,"Can you modify SO-47315 so that sensor module S-40 ships in two parts?
+
+Best regards
+Yuki Novak
+Halvorsen Trading",Order change,Medium
+REQ-0116,2026-09-20T11:01,email,sofia.yilmaz@rheintal.example,Rates 2027,"Please share the new price list for next year.
+
+Best regards
+Sofia Yilmaz
+Rheintal Logistik",Price check,Medium
+REQ-0117,2026-09-21T07:40,email,anna.becker@sundstrom.example,Shipping date SO-43248,"When does SO-43248 leave your warehouse?
+
+Best regards
+Anna Becker
+Sundstrom Tools",Delivery status,Medium
+REQ-0118,2026-09-21T08:10,form,tobias.yilmaz@paloma.example,Documents for customs SO-42749,"Customs is holding SO-42749, we need the commercial documents.
+
+Best regards
+Tobias Yilmaz
+Paloma Foods",Missing documents,Medium
+REQ-0119,2026-09-21T11:14,email,jonas.larsen@nordwerk.example,Credit for return SO-40585,"When will we get the credit note for the returned control relay CR-24?
+
+Best regards
+Jonas Larsen
+Nordwerk Industrie",Billing,Medium
+REQ-0120,2026-09-21T12:55,form,ines.weber@rheintal.example,No delivery note in box,"The parcel for SO-40123 came without any delivery note.
+
+Best regards
+Ines Weber
+Rheintal Logistik",Missing documents,Medium
+REQ-0121,2026-09-21T12:57,form,marta.brandt@rheintal.example,Payment terms,"Can we switch to 60 days payment terms? Our customer threatens a penalty if this is late.
+
+Best regards
+Marta Brandt
+Rheintal Logistik",Billing,High
+REQ-0122,2026-09-21T13:22,form,daniel.fischer@lindqvist.example,SO-49596 quanitty correction,"Small correction for SO-49596: we need 20 pcs, not the amount in the PO. Our customer is waiting for this.
+
+Best regards
+Daniel Fischer
+Lindqvist Hydraulics",Order change,High
+REQ-0123,2026-09-21T13:32,form,lukas.brandt@rheintal.example,Duplicate charge SO-45027,"We were billed twice for order SO-45027.
+
+Best regards
+Lukas Brandt
+Rheintal Logistik",Billing,Medium
+REQ-0124,2026-09-21T14:18,email,jonas.kowalski@brightline.example,Visit at our site,"Our engineer would like to visit your plant in March.
+
+Best regards
+Jonas Kowalski
+Brightline Components",Other,Medium
+REQ-0125,2026-09-21T20:57,form,piotr.novak@rheintal.example,Status of SO-48428,"Can you give me the status of delivery for SO-48428?
+
+Best regards
+Piotr Novak
+Rheintal Logistik",Delivery status,Medium
+REQ-0126,2026-09-22T01:09,email,tobias.novak@paloma.example,Request for quotation,"We kindly ask for your best offer on 100 x hydraulic hose DN12.
+
+Best regards
+Tobias Novak
+Paloma Foods",Price check,Medium
+REQ-0127,2026-09-22T08:07,email,sofia.kowalski@halvorsen.example,Track and trace SO-41460,"Please share the tracking link for SO-41460.
+
+Best regards
+Sofia Kowalski
+Halvorsen Trading",Delivery status,Medium
+REQ-0128,2026-09-22T08:45,email,tobias.becker@nordwerk.example,Track and trace SO-45799,"Please share the tarcking link for SO-45799. Not time critical.
+
+Best regards
+Tobias Becker
+Nordwerk Industrie",Delivery status,Low
+REQ-0129,2026-09-22T08:56,email,jonas.schulz@avalon.example,Update to our order SO-40576,"We have to reduce sensor module S-40 on order SO-40576 to 1000 pcs.
+
+Best regards
+Jonas Schulz
+Avalon Packaging",Order change,Medium
+REQ-0130,2026-09-22T09:49,email,sofia.weber@oakfield.example,Modify SO-45803,"Can you modify SO-45803 so that M8 hex bolts ships in two parts?
+
+Best regards
+Sofia Weber
+Oakfield Supplies",Order change,Medium
+REQ-0131,2026-09-22T10:06,email,tobias.rossi@paloma.example,Track and trace SO-43615,"Please share the tracking link for SO-43615.
+
+Best regards
+Tobias Rossi
+Paloma Foods",Delivery status,Medium
+REQ-0132,2026-09-22T10:28,email,lea.kowalski@avalon.example,cable gland PG9 - price per unit?,"What is your unit price for cable gland PG9 at a volume of 100?
+
+Best regards
+Lea Kowalski
+Avalon Packaging",Price check,Medium
+REQ-0133,2026-09-22T12:05,email,yuki.larsen@halvorsen.example,Question about invoice SO-43440,"The VAT on your invoice for SO-43440 looks wrong. We need this within the hour.
+
+Best regards
+Yuki Larsen
+Halvorsen Trading",Billing,High
+REQ-0134,2026-09-22T13:17,form,ines.becker@avalon.example,Modify SO-49455,"Can you modify SO-49455 so that bearing 6204-2RS ships in two parts?
+
+Best regards
+Ines Becker
+Avalon Packaging",Order change,Medium
+REQ-0135,2026-09-22T13:28,form,ines.becker@lindqvist.example,Track and trace SO-42857,"Please share the trakcing link for SO-42857. Just for our records.
+
+Best regards
+Ines Becker
+Lindqvist Hydraulics",Delivery status,Low
+REQ-0136,2026-09-22T13:42,form,yuki.hansen@paloma.example,Duplicate charge SO-46161,"We were billed twice for order SO-46161.
+
+Best regards
+Yuki Hansen
+Paloma Foods",Billing,Medium
+REQ-0137,2026-09-22T13:58,email,anna.yilmaz@sundstrom.example,No delivery note in box,"The parcel for SO-46642 came without any delivery note.
+
+Best regards
+Anna Yilmaz
+Sundstrom Tools",Missing documents,Medium
+REQ-0138,2026-09-22T14:30,form,piotr.rossi@kessler.example,Rates 2027,"Please share the new price list for next year.
+
+Best regards
+Piotr Rossi
+Kessler Maschinenbau",Price check,Medium
+REQ-0139,2026-09-22T18:39,form,ines.yilmaz@brightline.example,Prices for pallet wrap 23my,"Could you tell us what 250 pieces of pallet wrap 23my would cost us?
+
+Best regards
+Ines Yilmaz
+Brightline Components",Price check,Medium
+REQ-0140,2026-09-23T11:01,form,tobias.schulz@meridian.example,Status of SO-45450,"Can you give me the status of delievry for SO-45450? Low priority.
+
+Best regards
+Tobias Schulz
+Meridian Electrics",Delivery status,Low
+REQ-0141,2026-09-23T12:05,email,elif.moreau@brightline.example,Technical data sensor module S-40,"Do you have a technical datasheet for sensor module S-40 in German? Our customer is waiting for this.
+
+Best regards
+Elif Moreau
+Brightline Components",Missing documents,High
+REQ-0142,2026-09-23T12:25,email,anna.kowalski@paloma.example,Visit at our site,"Our engineer would like to visit your plant in March.
+
+Best regards
+Anna Kowalski
+Paloma Foods",Other,Medium
+REQ-0143,2026-09-23T12:33,email,ravi.brandt@rheintal.example,Please cancel SO-48004,"Please cancel order SO-48004 completely, the project was stopped. Very urgent!
+
+Best regards
+Ravi Brandt
+Rheintal Logistik",Order change,High
+REQ-0144,2026-09-23T13:46,email,piotr.novak@rheintal.example,Prices for gasket kit GK-7,"Could you tell us what 50 pieces of gasket kit GK-7 would cost us?
+
+Best regards
+Piotr Novak
+Rheintal Logistik",Price check,Medium
+REQ-0145,2026-09-23T14:09,email,elif.schulz@rheintal.example,bearing 6204-2RS - price per unit?,"What is your unit price for bearing 6204-2RS at a volume of 100?
+
+Best regards
+Elif Schulz
+Rheintal Logistik",Price check,Medium
+REQ-0146,2026-09-23T18:13,form,yuki.fischer@halvorsen.example,SO-49614 quantity correction,"Small correction for SO-49614: we need 20 pcs, not the amount in the PO.
+
+Best regards
+Yuki Fischer
+Halvorsen Trading",Order change,Medium
+REQ-0147,2026-09-24T00:48,form,tobias.yilmaz@avalon.example,Payment terms,"Can we switch to 60 days payment terms?
+
+Best regards
+Tobias Yilmaz
+Avalon Packaging",Billing,Medium
+REQ-0148,2026-09-24T10:16,email,noah.kowalski@avalon.example,Request for quotation,"We kindly ask for your best offer on 250 x pallet wrap 23my.
+
+Best regards
+Noah Kowalski
+Avalon Packaging",Price check,Medium
+REQ-0149,2026-09-24T10:36,email,yuki.kowalski@lindqvist.example,Technical data pallet wrap 23my,"Do you have a technical datasheet for pallet wrap 23my in German?
+
+Best regards
+Yuki Kowalski
+Lindqvist Hydraulics",Missing documents,Medium
+REQ-0150,2026-09-24T14:48,email,daniel.hansen@brightline.example,Status of SO-40565,"Can you give me the status of delivery for SO-40565? Critical for a shipment tonight.
+
+Best regards
+Daniel Hansen
+Brightline Components",Delivery status,High
+REQ-0151,2026-09-24T20:53,form,ines.schulz@meridian.example,control relay CR-24 - price per unit?,"What is your unit price for control relay CR-24 at a volume of 20?
+
+Best regards
+Ines Schulz
+Meridian Electrics",Price check,Medium
+REQ-0152,2026-09-24T21:49,form,jonas.weber@paloma.example,Duplicate charge SO-43393,"We were billed twice for order SO-43393.
+
+Best regards
+Jonas Weber
+Paloma Foods",Billing,Medium
+REQ-0153,2026-09-24T21:53,email,daniel.weber@paloma.example,Request for quotation,"We kindly ask for your best offer on 100 x M8 hex bolts. We need this within the hour.
+
+Best regards
+Daniel Weber
+Paloma Foods",Price check,High
+REQ-0154,2026-09-25T01:52,form,noah.moreau@lindqvist.example,Duplicate charge SO-43076,"We were billed twice for order SO-43076.
+
+Best regards
+Noah Moreau
+Lindqvist Hydraulics",Billing,Medium
+REQ-0155,2026-09-25T04:17,form,jonas.brandt@kessler.example,SO-45528 quantity correction,"Small correction for SO-45528: we need 100 pcs, not the amount in the PO.
+
+Best regards
+Jonas Brandt
+Kessler Maschinenbau",Order change,Medium
+REQ-0156,2026-09-25T09:03,form,lea.brandt@vantoor.example,Documents for customs SO-49577,"Customs is holding SO-49577, we need the commercial documents.
+
+Best regards
+Lea Brandt
+Vantoor Plastics",Missing documents,Medium
+REQ-0157,2026-09-25T09:11,form,mehmet.larsen@avalon.example,Documents for customs SO-45573,"Customs is holding SO-45573, we need the commercial documents.
+
+Best regards
+Mehmet Larsen
+Avalon Packaging",Missing documents,Medium
+REQ-0158,2026-09-25T15:17,email,jonas.hansen@oakfield.example,Update to our order SO-47377,"We have to reduce M8 hex bolts on order SO-47377 to 50 pcs.
+
+Best regards
+Jonas Hansen
+Oakfield Supplies",Order change,Medium
+REQ-0159,2026-09-25T15:24,email,jonas.weber@lindqvist.example,Rates 2027,"Please share the new price list for next year. Low priority.
+
+Best regards
+Jonas Weber
+Lindqvist Hydraulics",Price check,Low
+REQ-0160,2026-09-25T17:09,email,mehmet.rossi@kessler.example,Need CoC for SO-40264,"Please send the certificate of conformity for pallet wrap 23my from SO-40264.
+
+Best regards
+Mehmet Rossi
+Kessler Maschinenbau",Missing documents,Medium
+REQ-0161,2026-09-25T23:50,form,yuki.moreau@brightline.example,Rates 2027,"Please share the new price list for next year.
+
+Best regards
+Yuki Moreau
+Brightline Components",Price check,Medium
+REQ-0162,2026-09-26T16:06,email,anna.becker@kessler.example,Prices for gasket kit GK-7,"Could you tell us what 20 pieces of gasket kit GK-7 would cost us?
+
+Best regards
+Anna Becker
+Kessler Maschinenbau",Price check,Medium
+REQ-0163,2026-09-28T04:53,email,lea.moreau@vantoor.example,Status of SO-41045,"Can you give me the status of delivery for SO-41045?
+
+Best regards
+Lea Moreau
+Vantoor Plastics",Delivery status,Medium
+REQ-0164,2026-09-28T07:04,email,anna.kowalski@oakfield.example,gasket kit GK-7 - price per unit?,"What is your unit price for gasket kit GK-7 at a volume of 100? Whenever it suits you.
+
+Best regards
+Anna Kowalski
+Oakfield Supplies",Price check,Low
+REQ-0165,2026-09-28T12:21,email,ines.rossi@meridian.example,Track and trace SO-45626,"Please share the tracking link for SO-45626.
+
+Best regards
+Ines Rossi
+Meridian Electrics",Delivery status,Medium
+REQ-0166,2026-09-28T14:28,email,jonas.brandt@vantoor.example,M8 hex bolts - price per unit?,"What is your unit price for M8 hex bolts at a volume of 100?
+
+Best regards
+Jonas Brandt
+Vantoor Plastics",Price check,Medium
+REQ-0167,2026-09-28T15:03,form,ines.kowalski@rheintal.example,Shipping date SO-44252,"When does SO-44252 leave your warehouse? Whenever it suits you.
+
+Best regards
+Ines Kowalski
+Rheintal Logistik",Delivery status,Low
+REQ-0168,2026-09-28T15:44,form,elif.becker@meridian.example,Change of bank details,"Please note our new company address from 1 January. No rush at all.
+
+Best regards
+Elif Becker
+Meridian Electrics",Other,Low
+REQ-0169,2026-09-28T16:17,form,marta.becker@halvorsen.example,Change of bank details,"Please note our new company address from 1 January.
+
+Best regards
+Marta Becker
+Halvorsen Trading",Other,Medium
+REQ-0170,2026-09-28T16:40,email,elif.brandt@avalon.example,Question about invoice SO-41864,"The VAT on your invoice for SO-41864 looks wrong. No rush at all.
+
+Best regards
+Elif Brandt
+Avalon Packaging",Billing,Low
+REQ-0171,2026-09-28T18:32,email,marta.hansen@paloma.example,M8 hex bolts - price per unit?,"What is your unit price for M8 hex bolts at a volume of 250?
+
+Best regards
+Marta Hansen
+Paloma Foods",Price check,Medium
+REQ-0172,2026-09-29T01:28,email,anna.rossi@nordwerk.example,Shipping date SO-43472,"When does SO-43472 leave your warehouse?
+
+Best regards
+Anna Rossi
+Nordwerk Industrie",Delivery status,Medium
+REQ-0173,2026-09-29T08:27,email,lea.schulz@halvorsen.example,Credit for return SO-49589,"When will we get the credit note for the returned bearing 6204-2RS?
+
+Best regards
+Lea Schulz
+Halvorsen Trading",Billing,Medium
+REQ-0174,2026-09-29T08:47,form,tobias.novak@meridian.example,Modify SO-40925,"Can you modify SO-40925 so that M8 hex bolts ships in two parts?
+
+Best regards
+Tobias Novak
+Meridian Electrics",Order change,Medium
+REQ-0175,2026-09-29T12:17,form,yuki.brandt@lindqvist.example,Please cancel SO-46027,"Please cancel order SO-46027 completely, the project was stopped.
+
+Best regards
+Yuki Brandt
+Lindqvist Hydraulics",Order change,Medium
+REQ-0176,2026-09-29T16:21,email,jonas.hansen@vantoor.example,SO-47241 still not here,"We are still waiting for SO-47241, it has not arrived. We need this within the hour.
+
+Best regards
+Jonas Hansen
+Vantoor Plastics",Delivery status,High
+REQ-0177,2026-09-29T19:13,email,mehmet.hansen@paloma.example,Technical data hydraulic hose DN12,"Do you have a technical datasheet for hydraulic hose DN12 in German? The truck leaves at 2pm, we need an answer before that.
+
+Best regards
+Mehmet Hansen
+Paloma Foods",Missing documents,High
+REQ-0178,2026-09-30T00:05,form,elif.kowalski@rheintal.example,Supplier survey,"Please fill in our annual supplier survey by end of month.
+
+Best regards
+Elif Kowalski
+Rheintal Logistik",Other,Medium
+REQ-0179,2026-09-30T08:47,form,lea.moreau@nordwerk.example,Question about invoice SO-46231,"The VAT on your invoice for SO-46231 looks wrong. Low priority.
+
+Best regards
+Lea Moreau
+Nordwerk Industrie",Billing,Low
+REQ-0180,2026-09-30T09:24,email,lukas.yilmaz@halvorsen.example,Shipping date SO-49597,"When does SO-49597 leave your warehouse?
+
+Best regards
+Lukas Yilmaz
+Halvorsen Trading",Delivery status,Medium
+REQ-0181,2026-09-30T09:25,email,clara.hansen@avalon.example,Status of SO-43070,"Can you give me the status of dleivery for SO-43070?
+
+Best regards
+Clara Hansen
+Avalon Packaging",Delivery status,Medium
+REQ-0182,2026-09-30T15:46,form,piotr.fischer@nordwerk.example,Request for quotation,"We kindly ask for your best offer on 20 x cable gland PG9.
+
+Best regards
+Piotr Fischer
+Nordwerk Industrie",Price check,Medium
+REQ-0183,2026-09-30T16:06,email,jonas.novak@rheintal.example,Need CoC for SO-46596,"Please send the certificate of conformity for control relay CR-24 from SO-46596. No rush at all.
+
+Best regards
+Jonas Novak
+Rheintal Logistik",Missing documents,Low
+REQ-0184,2026-10-01T05:31,email,noah.yilmaz@avalon.example,Need CoC for SO-42837,"Please send the certificate of conformity for hydraulic hose DN12 from SO-42837. Production is blocked.
+
+Best regards
+Noah Yilmaz
+Avalon Packaging",Missing documents,High
+REQ-0185,2026-10-01T08:22,form,piotr.kowalski@paloma.example,Prices for sensor module S-40,"Could you tell us what 500 pieces of sensor module S-40 would cost us?
+
+Best regards
+Piotr Kowalski
+Paloma Foods",Price check,Medium
+REQ-0186,2026-10-01T09:37,form,noah.kowalski@rheintal.example,hydraulic hose DN12 - price per unit?,"What is your unit prcie for hydraulic hose DN12 at a volume of 250?
+
+Best regards
+Noah Kowalski
+Rheintal Logistik",Price check,Medium
+REQ-0187,2026-10-01T10:54,email,ravi.rossi@brightline.example,Update to our order SO-45894,"We have to reduce gasket kit GK-7 on order SO-45894 to 1000 pcs.
+
+Best regards
+Ravi Rossi
+Brightline Components",Order change,Medium
+REQ-0188,2026-10-01T14:36,form,jonas.larsen@sundstrom.example,Modify SO-49514,"Can you modify SO-49514 so that bearing 6204-2RS ships in two parts?
+
+Best regards
+Jonas Larsen
+Sundstrom Tools",Order change,Medium
+REQ-0189,2026-10-01T20:14,email,jonas.brandt@brightline.example,SO-43291 quantity correction,"Small correction for SO-43291: we need 100 pcs, not the amount in the PO. Very urgent!
+
+Best regards
+Jonas Brandt
+Brightline Components",Order change,High
+REQ-0190,2026-10-02T00:12,email,piotr.kowalski@avalon.example,Rates 2027,"Please share the new price list for next year.
+
+Best regards
+Piotr Kowalski
+Avalon Packaging",Price check,Medium
+REQ-0191,2026-10-02T03:26,email,ines.yilmaz@halvorsen.example,SO-47888 still not here,"We are still waiting for SO-47888, it has not arrived. Very ugrent!
+
+Best regards
+Ines Yilmaz
+Halvorsen Trading",Delivery status,High
+REQ-0192,2026-10-02T07:26,email,anna.schulz@brightline.example,Technical data pallet wrap 23my,"Do you have a technical datasheet for pallet wrap 23my in German? The truck leaves at 2pm, we need an answer before that.
+
+Best regards
+Anna Schulz
+Brightline Components",Missing documents,High
+REQ-0193,2026-10-02T11:34,email,lea.yilmaz@meridian.example,Modify SO-49703,"Can you modify SO-49703 so that bearing 6204-2RS ships in two parts?
+
+Best regards
+Lea Yilmaz
+Meridian Electrics",Order change,Medium
+REQ-0194,2026-10-02T11:41,email,daniel.kowalski@meridian.example,Question about invoice SO-47740,"The VAT on your invoice for SO-47740 looks wrong.
+
+Best regards
+Daniel Kowalski
+Meridian Electrics",Billing,Medium
+REQ-0195,2026-10-02T13:09,form,daniel.fischer@meridian.example,Duplicate charge SO-41484,"We were billed twice for order SO-41484.
+
+Best regards
+Daniel Fischer
+Meridian Electrics",Billing,Medium
+REQ-0196,2026-10-02T14:40,email,ravi.weber@sundstrom.example,Supplier survey,"Please fill in our annual supplier survey by end of month. No rush at all.
+
+Best regards
+Ravi Weber
+Sundstrom Tools",Other,Low
+REQ-0197,2026-10-02T14:50,email,mehmet.becker@vantoor.example,Visit at our site,"Our engineer would like to visit your plant in March.
+
+Best regards
+Mehmet Becker
+Vantoor Plastics",Other,Medium
+REQ-0198,2026-10-02T16:58,email,anna.weber@kessler.example,Modify SO-46545,"Can you modify SO-46545 so that cable gland PG9 ships in two parts?
+
+Best regards
+Anna Weber
+Kessler Maschinenbau",Order change,Medium
+REQ-0199,2026-10-03T04:04,form,yuki.kowalski@rheintal.example,No delivery note in box,"The parcel for SO-47841 came without any delivery note. Very urgent!
+
+Best regards
+Yuki Kowalski
+Rheintal Logistik",Missing documents,High
+REQ-0200,2026-10-03T11:57,form,piotr.weber@vantoor.example,Prices for bearing 6204-2RS,"Could you tell us what 100 pieces of bearing 6204-2RS would cost us?
+
+Best regards
+Piotr Weber
+Vantoor Plastics",Price check,Medium
+REQ-0201,2026-10-03T18:50,form,sofia.brandt@rheintal.example,SO-40336 qunatity correction,"Small correction for SO-40336: we need 20 pcs, not the amount in the PO.
+
+Best regards
+Sofia Brandt
+Rheintal Logistik",Order change,Medium
+REQ-0202,2026-10-04T15:26,email,elif.hansen@sundstrom.example,Question about invoice SO-45100,"The VAT on your invoice for SO-45100 looks wrong. Critical for a shipment tonight.
+
+Best regards
+Elif Hansen
+Sundstrom Tools",Billing,High
+REQ-0203,2026-10-05T08:22,form,elif.brandt@paloma.example,SO-44785 quantity correction,"Small correction for SO-44785: we need 50 pcs, not the amount in the PO. Very urgent!
+
+Best regards
+Elif Brandt
+Paloma Foods",Order change,High
+REQ-0204,2026-10-05T10:22,email,ines.yilmaz@kessler.example,Question about invoice SO-48510,"The VAT on your inovice for SO-48510 looks wrong.
+
+Best regards
+Ines Yilmaz
+Kessler Maschinenbau",Billing,Medium
+REQ-0205,2026-10-05T10:49,email,mehmet.moreau@nordwerk.example,No delivery note in box,"The parcel for SO-47797 came without any delivery note. Our customer is waiting for this.
+
+Best regards
+Mehmet Moreau
+Nordwerk Industrie",Missing documents,High
+REQ-0206,2026-10-05T13:16,email,yuki.novak@avalon.example,Request for quotation,"We kindly ask for your best offer on 100 x hydraulic hose DN12.
+
+Best regards
+Yuki Novak
+Avalon Packaging",Price check,Medium
+REQ-0207,2026-10-05T13:21,email,mehmet.brandt@avalon.example,Update to our order SO-47522,"We have to reduce cable gland PG9 on oredr SO-47522 to 250 pcs. Not time critical.
+
+Best regards
+Mehmet Brandt
+Avalon Packaging",Order change,Low
+REQ-0208,2026-10-05T13:22,form,ines.fischer@meridian.example,Duplicate charge SO-42202,"We were billed twice for order SO-42202.
+
+Best regards
+Ines Fischer
+Meridian Electrics",Billing,Medium
+REQ-0209,2026-10-05T15:20,email,jonas.becker@paloma.example,Modify SO-48735,"Can you modify SO-48735 so that cable gland PG9 ships in two parts?
+
+Best regards
+Jonas Becker
+Paloma Foods",Order change,Medium
+REQ-0210,2026-10-05T17:45,email,piotr.becker@sundstrom.example,Supplier survey,"Please fill in our annual supplier survey by end of month. Low priority.
+
+Best regards
+Piotr Becker
+Sundstrom Tools",Other,Low
+REQ-0211,2026-10-05T18:38,email,ravi.novak@vantoor.example,No delivery note in box,"The parcel for SO-40771 came without any delivery note.
+
+Best regards
+Ravi Novak
+Vantoor Plastics",Missing documents,Medium
+REQ-0212,2026-10-06T03:06,email,sofia.rossi@meridian.example,Duplicate charge SO-47959,"We were billed twice for order SO-47959.
+
+Best regards
+Sofia Rossi
+Meridian Electrics",Billing,Medium
+REQ-0213,2026-10-06T07:18,email,noah.brandt@paloma.example,No delivery note in box,"The parcel for SO-47062 came without any delievry note.
+
+Best regards
+Noah Brandt
+Paloma Foods",Missing documents,Medium
+REQ-0214,2026-10-06T08:25,email,sofia.kowalski@oakfield.example,Visit at our site,"Our engineer would like to visit your plant in March.
+
+Best regards
+Sofia Kowalski
+Oakfield Supplies",Other,Medium
+REQ-0215,2026-10-06T09:55,email,ines.weber@meridian.example,Visit at our site,"Our engineer would like to visit your plant in March.
+
+Best regards
+Ines Weber
+Meridian Electrics",Other,Medium
+REQ-0216,2026-10-06T10:12,email,daniel.yilmaz@sundstrom.example,Change of bank details,"Please note our new company address from 1 January.
+
+Best regards
+Daniel Yilmaz
+Sundstrom Tools",Other,Medium
+REQ-0217,2026-10-06T10:37,email,piotr.becker@meridian.example,Update to our order SO-43060,"We have to reduce hydraulic hose DN12 on order SO-43060 to 20 pcs.
+
+Best regards
+Piotr Becker
+Meridian Electrics",Order change,Medium
+REQ-0218,2026-10-06T13:20,form,daniel.hansen@brightline.example,Update to our oredr SO-47270,"We have to reduce M8 hex bolts on order SO-47270 to 1000 pcs.
+
+Best regards
+Daniel Hansen
+Brightline Components",Order change,Medium
+REQ-0219,2026-10-06T15:01,form,ravi.moreau@paloma.example,Status of SO-49149,"Can you give me the status of delievry for SO-49149?
+
+Best regards
+Ravi Moreau
+Paloma Foods",Delivery status,Medium
+REQ-0220,2026-10-06T17:16,email,tobias.larsen@sundstrom.example,No delivery note in box,"The parcel for SO-42239 came without any delivery note.
+
+Best regards
+Tobias Larsen
+Sundstrom Tools",Missing documents,Medium
+REQ-0221,2026-10-06T23:01,email,mehmet.fischer@oakfield.example,Documents for customs SO-41153,"Customs is holding SO-41153, we need the commercial documents.
+
+Best regards
+Mehmet Fischer
+Oakfield Supplies",Missing documents,Medium
+REQ-0222,2026-10-07T10:05,form,noah.hansen@nordwerk.example,No delivery note in box,"The parcel for SO-46016 came without any delivery note. We need this within the hour.
+
+Best regards
+Noah Hansen
+Nordwerk Industrie",Missing documents,High
+REQ-0223,2026-10-07T10:35,email,mehmet.novak@halvorsen.example,Status of SO-41199,"Can you give me the status of delivery for SO-41199?
+
+Best regards
+Mehmet Novak
+Halvorsen Trading",Delivery status,Medium
+REQ-0224,2026-10-07T10:52,email,daniel.fischer@avalon.example,Modify SO-47446,"Can you modify SO-47446 so that cable gland PG9 ships in two parts?
+
+Best regards
+Daniel Fischer
+Avalon Packaging",Order change,Medium
+REQ-0225,2026-10-07T11:52,form,marta.schulz@meridian.example,Documents for customs SO-45509,"Customs is holding SO-45509, we need the commercial documents.
+
+Best regards
+Marta Schulz
+Meridian Electrics",Missing documents,Medium
+REQ-0226,2026-10-07T15:08,email,clara.hansen@nordwerk.example,Rates 2027,"Please share the new price list for next year. Very urgent!
+
+Best regards
+Clara Hansen
+Nordwerk Industrie",Price check,High
+REQ-0227,2026-10-08T06:50,email,clara.schulz@avalon.example,Request for quotation,"We kindly ask for your best offer on 1000 x hydraulic hose DN12.
+
+Best regards
+Clara Schulz
+Avalon Packaging",Price check,Medium
+REQ-0228,2026-10-08T07:55,email,ines.brandt@brightline.example,Track and trace SO-47180,"Please share the tracking link for SO-47180.
+
+Best regards
+Ines Brandt
+Brightline Components",Delivery status,Medium
+REQ-0229,2026-10-08T08:22,form,tobias.brandt@meridian.example,hydraulic hose DN12 - price per unit?,"What is your unit price for hydraulic hose DN12 at a volume of 100?
+
+Best regards
+Tobias Brandt
+Meridian Electrics",Price check,Medium
+REQ-0230,2026-10-08T09:16,email,sofia.kowalski@kessler.example,Shipping date SO-45587,"When does SO-45587 leave your warehouse?
+
+Best regards
+Sofia Kowalski
+Kessler Maschinenbau",Delivery status,Medium
+REQ-0231,2026-10-08T10:19,email,lea.rossi@paloma.example,Update to our order SO-40375,"We have to reduce cable gland PG9 on order SO-40375 to 500 pcs.
+
+Best regards
+Lea Rossi
+Paloma Foods",Order change,Medium
+REQ-0232,2026-10-08T11:21,email,sofia.brandt@paloma.example,Please cancel SO-41762,"Please cancel order SO-41762 completely, the project was stopped.
+
+Best regards
+Sofia Brandt
+Paloma Foods",Order change,Medium
+REQ-0233,2026-10-08T11:54,form,noah.moreau@kessler.example,Shipping date SO-47121,"When does SO-47121 leave your warehouse? Just for our records.
+
+Best regards
+Noah Moreau
+Kessler Maschinenbau",Delivery status,Low
+REQ-0234,2026-10-08T13:36,form,daniel.moreau@nordwerk.example,Modify SO-41152,"Can you modify SO-41152 so that sensor module S-40 ships in two parts?
+
+Best regards
+Daniel Moreau
+Nordwerk Industrie",Order change,Medium
+REQ-0235,2026-10-08T14:12,form,daniel.weber@sundstrom.example,Technical data control relay CR-24,"Do you have a technical datasheet for control relay CR-24 in German?
+
+Best regards
+Daniel Weber
+Sundstrom Tools",Missing documents,Medium
+REQ-0236,2026-10-08T16:00,email,ravi.novak@avalon.example,Supplier survey,"Please fill in our annual supplier survey by end of month.
+
+Best regards
+Ravi Novak
+Avalon Packaging",Other,Medium
+REQ-0237,2026-10-08T19:24,email,ines.becker@oakfield.example,Need CoC for SO-42083,"Please send the certificate of conformity for M8 hex bolts from SO-42083. No rush at all.
+
+Best regards
+Ines Becker
+Oakfield Supplies",Missing documents,Low
+REQ-0238,2026-10-09T08:44,form,lea.schulz@lindqvist.example,Duplicate charge SO-45028,"We were billed twice for order SO-45028.
+
+Best regards
+Lea Schulz
+Lindqvist Hydraulics",Billing,Medium
+REQ-0239,2026-10-09T08:48,email,ravi.weber@paloma.example,Supplier survey,"Please fill in our annual supplier survey by end of month.
+
+Best regards
+Ravi Weber
+Paloma Foods",Other,Medium
+REQ-0240,2026-10-09T09:11,email,sofia.rossi@nordwerk.example,Prices for hydraulic hose DN12,"Could you tell us what 250 pieces of hydraulic hose DN12 would cost us? Whenever it suits you.
+
+Best regards
+Sofia Rossi
+Nordwerk Industrie",Price check,Low
+REQ-0241,2026-10-09T09:46,email,piotr.hansen@rheintal.example,Shipping date SO-41574,"When does SO-41574 leave your warehouse?
+
+Best regards
+Piotr Hansen
+Rheintal Logistik",Delivery status,Medium
+REQ-0242,2026-10-09T10:02,email,tobias.becker@sundstrom.example,Documents for customs SO-40101,"Customs is holding SO-40101, we need the commercial documents.
+
+Best regards
+Tobias Becker
+Sundstrom Tools",Missing documents,Medium
+REQ-0243,2026-10-09T11:50,email,sofia.moreau@meridian.example,Update to our order SO-45139,"We have to reduce cable gland PG9 on order SO-45139 to 250 pcs.
+
+Best regards
+Sofia Moreau
+Meridian Electrics",Order change,Medium
+REQ-0244,2026-10-09T16:12,email,piotr.yilmaz@brightline.example,Request for quotation,"We kindly ask for your best offer on 100 x gasket kit GK-7.
+
+Best regards
+Piotr Yilmaz
+Brightline Components",Price check,Medium
+REQ-0245,2026-10-09T16:18,email,marta.schulz@nordwerk.example,Need CoC for SO-45652,"Please send the certificate of conformity for pallet wrap 23my from SO-45652. Production is blocked.
+
+Best regards
+Marta Schulz
+Nordwerk Industrie",Missing documents,High
+REQ-0246,2026-10-09T19:40,email,ines.larsen@brightline.example,Documents for customs SO-44480,"Customs is holding SO-44480, we need the commercial documents.
+
+Best regards
+Ines Larsen
+Brightline Components",Missing documents,Medium
+REQ-0247,2026-10-12T09:00,email,daniel.yilmaz@oakfield.example,SO-47425 quantity correction,"Small correction for SO-47425: we need 20 pcs, not the amount in the PO.
+
+Best regards
+Daniel Yilmaz
+Oakfield Supplies",Order change,Medium
+REQ-0248,2026-10-12T10:33,email,ravi.larsen@brightline.example,Request for quotation,"We kindly ask for your best offer on 1000 x M8 hex bolts.
+
+Best regards
+Ravi Larsen
+Brightline Components",Price check,Medium
+REQ-0249,2026-10-12T11:07,email,clara.becker@halvorsen.example,hydraulic hose DN12 - price per unit?,"What is your unit price for hydraulic hose DN12 at a volume of 100?
+
+Best regards
+Clara Becker
+Halvorsen Trading",Price check,Medium
+REQ-0250,2026-10-12T12:44,email,daniel.kowalski@nordwerk.example,Rates 2027,"Please share the new pirce list for next year.
+
+Best regards
+Daniel Kowalski
+Nordwerk Industrie",Price check,Medium
+REQ-0251,2026-10-12T14:28,email,clara.yilmaz@sundstrom.example,control relay CR-24 - price per unit?,"What is your unit price for control relay CR-24 at a volume of 50? Production is blocked.
+
+Best regards
+Clara Yilmaz
+Sundstrom Tools",Price check,High
+REQ-0252,2026-10-12T15:43,email,daniel.schulz@brightline.example,Modify SO-47998,"Can you modify SO-47998 so that pallet wrap 23my ships in two parts?
+
+Best regards
+Daniel Schulz
+Brightline Components",Order change,Medium
+REQ-0253,2026-10-12T17:29,email,clara.yilmaz@vantoor.example,Modify SO-47379,"Can you modify SO-47379 so that gasket kit GK-7 ships in two parts?
+
+Best regards
+Clara Yilmaz
+Vantoor Plastics",Order change,Medium
+REQ-0254,2026-10-12T17:41,form,marta.yilmaz@sundstrom.example,Payment terms,"Can we switch to 60 days payment terms?
+
+Best regards
+Marta Yilmaz
+Sundstrom Tools",Billing,Medium
+REQ-0255,2026-10-12T20:16,form,ines.kowalski@meridian.example,Documents for customs SO-46561,"Customs is holding SO-46561, we need the commercial documents. The truck leaves at 2pm, we need an answer before that.
+
+Best regards
+Ines Kowalski
+Meridian Electrics",Missing documents,High
+REQ-0256,2026-10-12T23:20,email,ines.weber@brightline.example,SO-42863 still not here,"We are still waiting for SO-42863, it has not arrived.
+
+Best regards
+Ines Weber
+Brightline Components",Delivery status,Medium
+REQ-0257,2026-10-13T01:52,form,marta.yilmaz@avalon.example,No delivery note in box,"The parcel for SO-41627 came without any dleivery note.
+
+Best regards
+Marta Yilmaz
+Avalon Packaging",Missing documents,Medium
+REQ-0258,2026-10-13T07:03,email,marta.fischer@paloma.example,Please cancel SO-47781,"Please cancel order SO-47781 completely, the project was stopped.
+
+Best regards
+Marta Fischer
+Paloma Foods",Order change,Medium
+REQ-0259,2026-10-13T09:00,email,jonas.larsen@oakfield.example,No delivery note in box,"The parcel for SO-45920 came without any delivery note. Low priority.
+
+Best regards
+Jonas Larsen
+Oakfield Supplies",Missing documents,Low
+REQ-0260,2026-10-13T09:41,email,daniel.larsen@rheintal.example,SO-49300 still not here,"We are still waiting for SO-49300, it has not arrived. Whenever it suits you.
+
+Best regards
+Daniel Larsen
+Rheintal Logistik",Delivery status,Low
+REQ-0261,2026-10-13T13:19,email,lukas.larsen@oakfield.example,Need CoC for SO-46443,"Please send the certificate of conformity for gasket kit GK-7 from SO-46443.
+
+Best regards
+Lukas Larsen
+Oakfield Supplies",Missing documents,Medium
+REQ-0262,2026-10-13T20:22,email,piotr.yilmaz@meridian.example,SO-44679 still not here,"We are still waiting for SO-44679, it has not arrived. The truck leaves at 2pm, we need an answer before that.
+
+Best regards
+Piotr Yilmaz
+Meridian Electrics",Delivery status,High
+REQ-0263,2026-10-14T07:01,form,lea.fischer@avalon.example,Need CoC for SO-43731,"Please send the certificate of conformity for M8 hex bolts from SO-43731.
+
+Best regards
+Lea Fischer
+Avalon Packaging",Missing documents,Medium
+REQ-0264,2026-10-14T09:37,form,piotr.kowalski@vantoor.example,Visit at our site,"Our engineer would like to visit your plant in March.
+
+Best regards
+Piotr Kowalski
+Vantoor Plastics",Other,Medium
+REQ-0265,2026-10-14T11:57,email,ravi.moreau@brightline.example,M8 hex bolts - price per unit?,"What is your unit price for M8 hex bolts at a volume of 50? We need this within the hour.
+
+Best regards
+Ravi Moreau
+Brightline Components",Price check,High
+REQ-0266,2026-10-14T13:06,email,mehmet.kowalski@paloma.example,Status of SO-41935,"Can you give me the status of dleivery for SO-41935?
+
+Best regards
+Mehmet Kowalski
+Paloma Foods",Delivery status,Medium
+REQ-0267,2026-10-14T14:51,form,ines.schulz@brightline.example,SO-41254 quantity correction,"Small correction for SO-41254: we need 100 pcs, not the amount in the PO. Not time critical.
+
+Best regards
+Ines Schulz
+Brightline Components",Order change,Low
+REQ-0268,2026-10-14T15:32,form,lukas.becker@paloma.example,Question about invoice SO-41999,"The VAT on your invoice for SO-41999 looks wrong.
+
+Best regards
+Lukas Becker
+Paloma Foods",Billing,Medium
+REQ-0269,2026-10-14T16:23,email,piotr.hansen@oakfield.example,Please cancel SO-43132,"Please cancel order SO-43132 completely, the project was stopped. Just for our records.
+
+Best regards
+Piotr Hansen
+Oakfield Supplies",Order change,Low
+REQ-0270,2026-10-15T11:06,form,tobias.brandt@brightline.example,Modify SO-45331,"Can you modify SO-45331 so that control relay CR-24 ships in two parts?
+
+Best regards
+Tobias Brandt
+Brightline Components",Order change,Medium
+REQ-0271,2026-10-15T11:51,email,tobias.brandt@kessler.example,SO-46603 quantity correction,"Small correction for SO-46603: we need 50 pcs, not the amount in the PO.
+
+Best regards
+Tobias Brandt
+Kessler Maschinenbau",Order change,Medium
+REQ-0272,2026-10-15T14:14,email,mehmet.fischer@halvorsen.example,Shipping date SO-43610,"When does SO-43610 leave your warehouse?
+
+Best regards
+Mehmet Fischer
+Halvorsen Trading",Delivery status,Medium
+REQ-0273,2026-10-15T17:04,email,yuki.schulz@vantoor.example,Supplier survey,"Please fill in our annual supplier survey by end of month.
+
+Best regards
+Yuki Schulz
+Vantoor Plastics",Other,Medium
+REQ-0274,2026-10-15T17:19,email,marta.brandt@lindqvist.example,Please cancel SO-43584,"Please cancel order SO-43584 completely, the project was stopped.
+
+Best regards
+Marta Brandt
+Lindqvist Hydraulics",Order change,Medium
+REQ-0275,2026-10-15T22:30,email,clara.schulz@lindqvist.example,No delivery note in box,"The parcel for SO-49469 came without any delivery note.
+
+Best regards
+Clara Schulz
+Lindqvist Hydraulics",Missing documents,Medium
+REQ-0276,2026-10-16T09:47,email,tobias.larsen@meridian.example,Track and trace SO-41696,"Please share the tracking link for SO-41696.
+
+Best regards
+Tobias Larsen
+Meridian Electrics",Delivery status,Medium
+REQ-0277,2026-10-16T12:10,email,noah.fischer@avalon.example,Update to our order SO-43023,"We have to reduce bearing 6204-2RS on order SO-43023 to 100 pcs.
+
+Best regards
+Noah Fischer
+Avalon Packaging",Order change,Medium
+REQ-0278,2026-10-16T13:41,email,mehmet.becker@halvorsen.example,Shipping date SO-43234,"When does SO-43234 leave your warehouse? Very urgent!
+
+Best regards
+Mehmet Becker
+Halvorsen Trading",Delivery status,High
+REQ-0279,2026-10-16T16:03,email,jonas.rossi@rheintal.example,SO-47295 still not here,"We are still waiting for SO-47295, it has not arrived.
+
+Best regards
+Jonas Rossi
+Rheintal Logistik",Delivery status,Medium
+REQ-0280,2026-10-16T16:40,email,lukas.weber@vantoor.example,Rates 2027,"Please share the new price list for next year.
+
+Best regards
+Lukas Weber
+Vantoor Plastics",Price check,Medium
+REQ-0281,2026-10-16T17:13,email,elif.kowalski@oakfield.example,Request for quotation,"We kindly ask for your best offer on 50 x gasket kit GK-7. Whenever it suits you.
+
+Best regards
+Elif Kowalski
+Oakfield Supplies",Price check,Low
+REQ-0282,2026-10-19T08:46,email,daniel.weber@paloma.example,SO-46164 quantity correction,"Small correction for SO-46164: we need 1000 pcs, not the amount in the PO. Very urgent!
+
+Best regards
+Daniel Weber
+Paloma Foods",Order change,High
+REQ-0283,2026-10-19T15:50,email,jonas.brandt@nordwerk.example,Duplicate charge SO-46357,"We were billed twice for order SO-46357.
+
+Best regards
+Jonas Brandt
+Nordwerk Industrie",Billing,Medium
+REQ-0284,2026-10-20T06:58,form,mehmet.weber@brightline.example,Shipping date SO-44982,"When does SO-44982 leave your warehouse? Low priority.
+
+Best regards
+Mehmet Weber
+Brightline Components",Delivery status,Low
+REQ-0285,2026-10-20T10:18,form,ines.fischer@vantoor.example,Status of SO-43033,"Can you give me the status of delivery for SO-43033?
+
+Best regards
+Ines Fischer
+Vantoor Plastics",Delivery status,Medium
+REQ-0286,2026-10-20T11:57,form,yuki.fischer@paloma.example,pallet wrap 23my - price per unit?,"What is your unit price for pallet wrap 23my at a volume of 250?
+
+Best regards
+Yuki Fischer
+Paloma Foods",Price check,Medium
+REQ-0287,2026-10-20T14:58,email,anna.novak@sundstrom.example,Technical data bearing 6204-2RS,"Do you have a technical datasheet for bearing 6204-2RS in German?
+
+Best regards
+Anna Novak
+Sundstrom Tools",Missing documents,Medium
+REQ-0288,2026-10-20T15:12,email,tobias.hansen@avalon.example,Update to our order SO-43565,"We have to reduce gasket kit GK-7 on order SO-43565 to 50 pcs.
+
+Best regards
+Tobias Hansen
+Avalon Packaging",Order change,Medium
+REQ-0289,2026-10-20T16:13,email,daniel.hansen@kessler.example,M8 hex bolts - price per unit?,"What is your unit price for M8 hex bolts at a volume of 500? Just for our records.
+
+Best regards
+Daniel Hansen
+Kessler Maschinenbau",Price check,Low
+REQ-0290,2026-10-20T18:55,email,clara.kowalski@brightline.example,SO-48452 still not here,"We are still waiting for SO-48452, it has not arrived.
+
+Best regards
+Clara Kowalski
+Brightline Components",Delivery status,Medium
+REQ-0291,2026-10-20T23:42,email,noah.fischer@brightline.example,Shipping date SO-49215,"When does SO-49215 leave your warehouse?
+
+Best regards
+Noah Fischer
+Brightline Components",Delivery status,Medium
+REQ-0292,2026-10-21T01:33,email,ines.rossi@oakfield.example,Rates 2027,"Please share the new price list for next year.
+
+Best regards
+Ines Rossi
+Oakfield Supplies",Price check,Medium
+REQ-0293,2026-10-21T04:45,email,yuki.yilmaz@brightline.example,Please cancel SO-41865,"Please cancel order SO-41865 completely, the project was stopped.
+
+Best regards
+Yuki Yilmaz
+Brightline Components",Order change,Medium
+REQ-0294,2026-10-21T12:23,email,marta.schulz@sundstrom.example,SO-41048 still not here,"We are still waiting for SO-41048, it has not arrived.
+
+Best regards
+Marta Schulz
+Sundstrom Tools",Delivery status,Medium
+REQ-0295,2026-10-21T14:20,form,mehmet.weber@lindqvist.example,Shipping date SO-46300,"When does SO-46300 leave your warehouse?
+
+Best regards
+Mehmet Weber
+Lindqvist Hydraulics",Delivery status,Medium
+REQ-0296,2026-10-21T14:43,email,ravi.novak@sundstrom.example,Technical data control relay CR-24,"Do you have a technical datasheet for control relay CR-24 in German? Production is blocked.
+
+Best regards
+Ravi Novak
+Sundstrom Tools",Missing documents,High
+REQ-0297,2026-10-21T20:16,email,daniel.brandt@oakfield.example,Track and trace SO-43939,"Please share the tracking link for SO-43939.
+
+Best regards
+Daniel Brandt
+Oakfield Supplies",Delivery status,Medium
+REQ-0298,2026-10-22T08:35,email,ravi.schulz@rheintal.example,Prices for M8 hex bolts,"Could you tell us what 250 pieces of M8 hex bolts would cost us?
+
+Best regards
+Ravi Schulz
+Rheintal Logistik",Price check,Medium
+REQ-0299,2026-10-22T09:04,email,noah.kowalski@rheintal.example,SO-46098 quantity correction,"Small correction for SO-46098: we need 1000 pcs, not the amount in the PO.
+
+Best regards
+Noah Kowalski
+Rheintal Logistik",Order change,Medium
+REQ-0300,2026-10-22T09:44,form,anna.yilmaz@brightline.example,No delivery note in box,"The parcel for SO-47692 came without any delivery note. Critical for a shipment tonight.
+
+Best regards
+Anna Yilmaz
+Brightline Components",Missing documents,High
+REQ-0301,2026-10-22T13:09,email,jonas.yilmaz@sundstrom.example,Status of SO-49278,"Can you give me the status of delivery for SO-49278? Not time critical.
+
+Best regards
+Jonas Yilmaz
+Sundstrom Tools",Delivery status,Low
+REQ-0302,2026-10-22T13:35,form,ravi.fischer@meridian.example,Status of SO-42085,"Can you give me the status of delivery for SO-42085?
+
+Best regards
+Ravi Fischer
+Meridian Electrics",Delivery status,Medium
+REQ-0303,2026-10-22T14:34,email,yuki.yilmaz@oakfield.example,Rates 2027,"Please share the new price list for next year. Our customer is waiting for this.
+
+Best regards
+Yuki Yilmaz
+Oakfield Supplies",Price check,High
+REQ-0304,2026-10-22T15:04,form,sofia.yilmaz@halvorsen.example,Payment terms,"Can we switch to 60 days payment terms?
+
+Best regards
+Sofia Yilmaz
+Halvorsen Trading",Billing,Medium
+REQ-0305,2026-10-22T15:07,email,ines.fischer@oakfield.example,Need CoC for SO-47967,"Please send the certificate of conformity for gasket kit GK-7 from SO-47967.
+
+Best regards
+Ines Fischer
+Oakfield Supplies",Missing documents,Medium
+REQ-0306,2026-10-23T07:32,email,lea.hansen@sundstrom.example,No delivery note in box,"The parcel for SO-44167 came without any delivery note.
+
+Best regards
+Lea Hansen
+Sundstrom Tools",Missing documents,Medium
+REQ-0307,2026-10-23T08:20,email,lea.schulz@kessler.example,Rates 2027,"Please share the new price list for next year.
+
+Best regards
+Lea Schulz
+Kessler Maschinenbau",Price check,Medium
+REQ-0308,2026-10-23T09:44,email,clara.larsen@nordwerk.example,SO-40969 quantity correction,"Small correction for SO-40969: we need 1000 pcs, not the amount in the PO.
+
+Best regards
+Clara Larsen
+Nordwerk Industrie",Order change,Medium
+REQ-0309,2026-10-23T11:09,email,sofia.fischer@sundstrom.example,Documents for customs SO-49799,"Customs is holding SO-49799, we need the commercial documents.
+
+Best regards
+Sofia Fischer
+Sundstrom Tools",Missing documents,Medium
+REQ-0310,2026-10-23T11:34,email,jonas.hansen@kessler.example,Update to our order SO-48414,"We have to reduce gasket kit GK-7 on order SO-48414 to 20 pcs.
+
+Best regards
+Jonas Hansen
+Kessler Maschinenbau",Order change,Medium
+REQ-0311,2026-10-23T12:12,form,piotr.moreau@meridian.example,Need CoC for SO-40699,"Please send the certificate of conformity for hydraulic hose DN12 from SO-40699. Production is blocked.
+
+Best regards
+Piotr Moreau
+Meridian Electrics",Missing documents,High
+REQ-0312,2026-10-23T12:52,email,noah.moreau@nordwerk.example,Credit for return SO-42095,"When will we get the credit note for the returned hydraulic hose DN12?
+
+Best regards
+Noah Moreau
+Nordwerk Industrie",Billing,Medium
+REQ-0313,2026-10-23T13:15,form,yuki.weber@oakfield.example,Update to our order SO-47821,"We have to reduce bearing 6204-2RS on oredr SO-47821 to 250 pcs.
+
+Best regards
+Yuki Weber
+Oakfield Supplies",Order change,Medium
+REQ-0314,2026-10-23T16:48,email,ines.weber@brightline.example,Need CoC for SO-41947,"Please send the certificate of conformity for pallet wrap 23my from SO-41947.
+
+Best regards
+Ines Weber
+Brightline Components",Missing documents,Medium
+REQ-0315,2026-10-24T11:17,email,daniel.brandt@rheintal.example,Need CoC for SO-48134,"Please send the certificate of conformity for hydraulic hose DN12 from SO-48134.
+
+Best regards
+Daniel Brandt
+Rheintal Logistik",Missing documents,Medium
+REQ-0316,2026-10-25T13:41,form,clara.rossi@rheintal.example,SO-41525 still not here,"We are still waiting for SO-41525, it has not arrived.
+
+Best regards
+Clara Rossi
+Rheintal Logistik",Delivery status,Medium
+REQ-0317,2026-10-25T14:55,email,ravi.moreau@rheintal.example,Supplier survey,"Please fill in our annual supplier survey by end of month.
+
+Best regards
+Ravi Moreau
+Rheintal Logistik",Other,Medium
+REQ-0318,2026-10-25T21:48,email,jonas.larsen@halvorsen.example,SO-43357 still not here,"We are still waiting for SO-43357, it has not arrived. No rush at all.
+
+Best regards
+Jonas Larsen
+Halvorsen Trading",Delivery status,Low
+REQ-0319,2026-10-26T06:01,email,noah.moreau@oakfield.example,Rates 2027,"Please share the new price list for next year.
+
+Best regards
+Noah Moreau
+Oakfield Supplies",Price check,Medium
+REQ-0320,2026-10-26T10:33,email,noah.brandt@rheintal.example,Track and trace SO-46831,"Please share the tracking link for SO-46831. Just for our records.
+
+Best regards
+Noah Brandt
+Rheintal Logistik",Delivery status,Low
+REQ-0321,2026-10-26T14:08,email,marta.rossi@avalon.example,SO-43974 quantity correction,"Small correction for SO-43974: we need 500 pcs, not the amount in the PO. Critical for a shipment tonight.
+
+Best regards
+Marta Rossi
+Avalon Packaging",Order change,High
+REQ-0322,2026-10-26T15:15,form,sofia.weber@oakfield.example,Please cancel SO-48426,"Please cancel order SO-48426 completely, the project was stopped. Very urgent!
+
+Best regards
+Sofia Weber
+Oakfield Supplies",Order change,High
+REQ-0323,2026-10-27T08:05,email,jonas.rossi@vantoor.example,bearing 6204-2RS - price per unit?,"What is your unit price for bearing 6204-2RS at a volume of 20?
+
+Best regards
+Jonas Rossi
+Vantoor Plastics",Price check,Medium
+REQ-0324,2026-10-27T09:34,email,clara.rossi@avalon.example,Rates 2027,"Please share the new price list for next year. Not time critical.
+
+Best regards
+Clara Rossi
+Avalon Packaging",Price check,Low
+REQ-0325,2026-10-27T09:59,form,marta.kowalski@brightline.example,Documents for customs SO-40838,"Customs is holding SO-40838, we need the commercial documents. No rush at all.
+
+Best regards
+Marta Kowalski
+Brightline Components",Missing documents,Low
+REQ-0326,2026-10-27T12:11,email,noah.larsen@rheintal.example,Shipping date SO-42152,"When does SO-42152 leave your warehouse?
+
+Best regards
+Noah Larsen
+Rheintal Logistik",Delivery status,Medium
+REQ-0327,2026-10-27T12:34,email,elif.hansen@rheintal.example,SO-42812 qauntity correction,"Small correction for SO-42812: we need 1000 pcs, not the amount in the PO.
+
+Best regards
+Elif Hansen
+Rheintal Logistik",Order change,Medium
+REQ-0328,2026-10-27T15:53,email,yuki.rossi@meridian.example,Prices for sensor module S-40,"Could you tell us what 100 pieces of sensor module S-40 would cost us?
+
+Best regards
+Yuki Rossi
+Meridian Electrics",Price check,Medium
+REQ-0329,2026-10-27T19:14,email,mehmet.moreau@rheintal.example,Shipping date SO-44041,"When does SO-44041 leave your warehouse?
+
+Best regards
+Mehmet Moreau
+Rheintal Logistik",Delivery status,Medium
+REQ-0330,2026-10-28T09:55,form,piotr.schulz@sundstrom.example,Please cancel SO-48174,"Please canecl order SO-48174 completely, the project was stopped.
+
+Best regards
+Piotr Schulz
+Sundstrom Tools",Order change,Medium
+REQ-0331,2026-10-28T10:45,form,daniel.larsen@nordwerk.example,SO-44702 quantity correction,"Small correction for SO-44702: we need 250 pcs, not the amount in the PO. Production is blocked.
+
+Best regards
+Daniel Larsen
+Nordwerk Industrie",Order change,High
+REQ-0332,2026-10-28T11:53,form,sofia.rossi@paloma.example,Please cancel SO-44688,"Please cancel order SO-44688 completely, the project was stopped. Low priority.
+
+Best regards
+Sofia Rossi
+Paloma Foods",Order change,Low
+REQ-0333,2026-10-28T12:47,email,lea.schulz@lindqvist.example,Supplier survey,"Please fill in our annual supplier survey by end of month.
+
+Best regards
+Lea Schulz
+Lindqvist Hydraulics",Other,Medium
+REQ-0334,2026-10-28T12:55,email,lea.hansen@sundstrom.example,SO-40735 still not here,"We are still waiting for SO-40735, it has not arrived.
+
+Best regards
+Lea Hansen
+Sundstrom Tools",Delivery status,Medium
+REQ-0335,2026-10-28T13:57,form,daniel.schulz@brightline.example,Technical data bearing 6204-2RS,"Do you have a technical datasheet for bearing 6204-2RS in German? Critical for a shipment tonight.
+
+Best regards
+Daniel Schulz
+Brightline Components",Missing documents,High
+REQ-0336,2026-10-28T16:01,email,ravi.becker@brightline.example,Duplicate charge SO-40746,"We were billed twice for order SO-40746. No rush at all.
+
+Best regards
+Ravi Becker
+Brightline Components",Billing,Low
+REQ-0337,2026-10-28T18:18,email,daniel.yilmaz@rheintal.example,Shipping date SO-41656,"When does SO-41656 leave your warehouse?
+
+Best regards
+Daniel Yilmaz
+Rheintal Logistik",Delivery status,Medium
+REQ-0338,2026-10-29T01:26,email,yuki.novak@paloma.example,Duplicate charge SO-48031,"We were billed twice for oredr SO-48031.
+
+Best regards
+Yuki Novak
+Paloma Foods",Billing,Medium
+REQ-0339,2026-10-29T11:50,form,tobias.brandt@rheintal.example,Documents for customs SO-44701,"Customs is holding SO-44701, we need the commercial documents.
+
+Best regards
+Tobias Brandt
+Rheintal Logistik",Missing documents,Medium
+REQ-0340,2026-10-29T13:43,form,daniel.becker@nordwerk.example,Prcies for gasket kit GK-7,"Could you tell us what 20 pieces of gasket kit GK-7 would cost us?
+
+Best regards
+Daniel Becker
+Nordwerk Industrie",Price check,Medium
+REQ-0341,2026-10-29T14:35,email,daniel.yilmaz@lindqvist.example,Please cancel SO-43102,"Please cancel order SO-43102 completely, the project was stopped. Just for our records.
+
+Best regards
+Daniel Yilmaz
+Lindqvist Hydraulics",Order change,Low
+REQ-0342,2026-10-29T15:22,email,piotr.fischer@avalon.example,No delivery note in box,"The parcel for SO-47160 came without any delivery note.
+
+Best regards
+Piotr Fischer
+Avalon Packaging",Missing documents,Medium
+REQ-0343,2026-10-29T16:45,email,ravi.yilmaz@kessler.example,SO-43267 quantity correction,"Small correction for SO-43267: we need 50 pcs, not the amount in the PO.
+
+Best regards
+Ravi Yilmaz
+Kessler Maschinenbau",Order change,Medium
+REQ-0344,2026-10-29T17:57,form,lea.hansen@avalon.example,Please cancel SO-45186,"Please cancel order SO-45186 completely, the project was stopped.
+
+Best regards
+Lea Hansen
+Avalon Packaging",Order change,Medium
+REQ-0345,2026-10-30T09:52,email,sofia.kowalski@lindqvist.example,Shipping date SO-43211,"When does SO-43211 leave your warehouse?
+
+Best regards
+Sofia Kowalski
+Lindqvist Hydraulics",Delivery status,Medium
+REQ-0346,2026-10-30T11:02,form,yuki.weber@vantoor.example,Payment terms,"Can we switch to 60 days payment terms?
+
+Best regards
+Yuki Weber
+Vantoor Plastics",Billing,Medium
+REQ-0347,2026-10-30T12:51,email,jonas.schulz@rheintal.example,Prices for bearing 6204-2RS,"Could you tell us what 250 pieces of bearing 6204-2RS would cost us? Critical for a shipment tonight.
+
+Best regards
+Jonas Schulz
+Rheintal Logistik",Price check,High
+REQ-0348,2026-10-30T14:16,form,mehmet.kowalski@oakfield.example,Visit at our site,"Our engineer would like to visit your plant in March.
+
+Best regards
+Mehmet Kowalski
+Oakfield Supplies",Other,Medium
+REQ-0349,2026-10-30T14:41,email,lea.hansen@rheintal.example,Question about invoice SO-47271,"The VAT on your invoice for SO-47271 looks wrong. Not time critical.
+
+Best regards
+Lea Hansen
+Rheintal Logistik",Billing,Low
+REQ-0350,2026-10-30T19:58,email,daniel.yilmaz@vantoor.example,Duplicate charge SO-49084,"We were billed twice for order SO-49084. The truck leaves at 2pm, we need an answer before that.
+
+Best regards
+Daniel Yilmaz
+Vantoor Plastics",Billing,High
+REQ-0351,2026-11-01T15:07,email,noah.hansen@sundstrom.example,Update to our order SO-43293,"We have to reduce M8 hex bolts on order SO-43293 to 500 pcs.
+
+Best regards
+Noah Hansen
+Sundstrom Tools",Order change,Medium
+REQ-0352,2026-11-01T17:46,email,yuki.weber@meridian.example,Rates 2027,"Please share the new price list for next year. We need this within the hour.
+
+Best regards
+Yuki Weber
+Meridian Electrics",Price check,High
+REQ-0353,2026-11-02T09:11,email,tobias.novak@kessler.example,Technical data cable gland PG9,"Do you have a technical datasheet for cable gland PG9 in German? No rush at all.
+
+Best regards
+Tobias Novak
+Kessler Maschinenbau",Missing documents,Low
+REQ-0354,2026-11-02T10:54,email,noah.larsen@lindqvist.example,Status of SO-43731,"Can you give me the status of delivery for SO-43731?
+
+Best regards
+Noah Larsen
+Lindqvist Hydraulics",Delivery status,Medium
+REQ-0355,2026-11-02T14:08,email,elif.becker@halvorsen.example,Chagne of bank details,"Please note our new company address from 1 January. Not time critical.
+
+Best regards
+Elif Becker
+Halvorsen Trading",Other,Low
+REQ-0356,2026-11-02T15:03,form,anna.novak@sundstrom.example,Supplier survey,"Please fill in our annual supplier survey by end of month.
+
+Best regards
+Anna Novak
+Sundstrom Tools",Other,Medium
+REQ-0357,2026-11-02T19:04,email,mehmet.kowalski@lindqvist.example,Supplier survey,"Please fill in our annual supplier survey by end of month.
+
+Best regards
+Mehmet Kowalski
+Lindqvist Hydraulics",Other,Medium
+REQ-0358,2026-11-02T19:05,form,piotr.rossi@nordwerk.example,Status of SO-40189,"Can you give me the status of delivery for SO-40189? No rush at all.
+
+Best regards
+Piotr Rossi
+Nordwerk Industrie",Delivery status,Low
+REQ-0359,2026-11-02T20:29,email,ravi.fischer@vantoor.example,Question about invoice SO-48843,"The VAT on your invoice for SO-48843 looks wrong.
+
+Best regards
+Ravi Fischer
+Vantoor Plastics",Billing,Medium
+REQ-0360,2026-11-03T07:12,email,yuki.becker@paloma.example,Rates 2027,"Please share the new price list for next year.
+
+Best regards
+Yuki Becker
+Paloma Foods",Price check,Medium
+REQ-0361,2026-11-03T07:58,email,daniel.kowalski@avalon.example,Track and trace SO-46550,"Please share the tracking link for SO-46550.
+
+Best regards
+Daniel Kowalski
+Avalon Packaging",Delivery status,Medium
+REQ-0362,2026-11-03T08:28,email,elif.moreau@kessler.example,No delivery note in box,"The parcel for SO-46720 came without any delivery note. Low priority.
+
+Best regards
+Elif Moreau
+Kessler Maschinenbau",Missing documents,Low
+REQ-0363,2026-11-03T09:16,email,yuki.kowalski@oakfield.example,Modify SO-49849,"Can you modify SO-49849 so that gasket kit GK-7 ships in two parts? Low priority.
+
+Best regards
+Yuki Kowalski
+Oakfield Supplies",Order change,Low
+REQ-0364,2026-11-03T09:26,form,noah.rossi@oakfield.example,Documents for customs SO-46344,"Customs is holding SO-46344, we need the commercial documents.
+
+Best regards
+Noah Rossi
+Oakfield Supplies",Missing documents,Medium
+REQ-0365,2026-11-03T09:49,email,marta.novak@brightline.example,Request for quotation,"We kindly ask for your best offer on 50 x control relay CR-24.
+
+Best regards
+Marta Novak
+Brightline Components",Price check,Medium
+REQ-0366,2026-11-03T10:04,form,clara.rossi@paloma.example,Request for quotation,"We kindly ask for your best offer on 20 x bearing 6204-2RS. Our customer is waiting for this.
+
+Best regards
+Clara Rossi
+Paloma Foods",Price check,High
+REQ-0367,2026-11-03T10:30,email,mehmet.becker@halvorsen.example,Prices for sensor module S-40,"Could you tell us what 500 pieces of sensor module S-40 would cost us? No rush at all.
+
+Best regards
+Mehmet Becker
+Halvorsen Trading",Price check,Low
+REQ-0368,2026-11-03T11:39,form,ines.hansen@paloma.example,Prices for pallet wrap 23my,"Could you tell us what 1000 pieces of pallet wrap 23my would cost us?
+
+Best regards
+Ines Hansen
+Paloma Foods",Price check,Medium
+REQ-0369,2026-11-03T11:43,form,tobias.moreau@avalon.example,Payment terms,"Can we switch to 60 days payment terms? Just for our records.
+
+Best regards
+Tobias Moreau
+Avalon Packaging",Billing,Low
+REQ-0370,2026-11-03T14:19,email,marta.moreau@avalon.example,Request for quotation,"We kindly ask for your best offer on 1000 x gasket kit GK-7. Very urgent!
+
+Best regards
+Marta Moreau
+Avalon Packaging",Price check,High
+REQ-0371,2026-11-03T14:23,email,daniel.kowalski@sundstrom.example,Visit at our site,"Our engineer would like to visit your plant in March.
+
+Best regards
+Daniel Kowalski
+Sundstrom Tools",Other,Medium
+REQ-0372,2026-11-03T14:49,email,elif.hansen@rheintal.example,No delivery note in box,"The parcel for SO-44922 came without any delivery note.
+
+Best regards
+Elif Hansen
+Rheintal Logistik",Missing documents,Medium
+REQ-0373,2026-11-03T16:35,form,elif.larsen@kessler.example,Credit for return SO-48567,"When will we get the credit note for the returned control relay CR-24? No rush at all.
+
+Best regards
+Elif Larsen
+Kessler Maschinenbau",Billing,Low
+REQ-0374,2026-11-03T17:02,email,lea.moreau@paloma.example,SO-42021 still not here,"We are still waiting for SO-42021, it has not arrived.
+
+Best regards
+Lea Moreau
+Paloma Foods",Delivery status,Medium
+REQ-0375,2026-11-03T22:55,email,jonas.rossi@vantoor.example,Status of SO-48143,"Can you give me the status of delivery for SO-48143? Whenever it suits you.
+
+Best regards
+Jonas Rossi
+Vantoor Plastics",Delivery status,Low
+REQ-0376,2026-11-04T08:35,email,mehmet.moreau@lindqvist.example,Prices for hydraulic hose DN12,"Could you tell us what 20 pieces of hydraulic hose DN12 would cost us?
+
+Best regards
+Mehmet Moreau
+Lindqvist Hydraulics",Price check,Medium
+REQ-0377,2026-11-04T09:16,form,daniel.kowalski@oakfield.example,Visit at our site,"Our engineer would like to visit your plant in March.
+
+Best regards
+Daniel Kowalski
+Oakfield Supplies",Other,Medium
+REQ-0378,2026-11-04T10:35,email,sofia.hansen@halvorsen.example,Technical data bearing 6204-2RS,"Do you have a technical datasheet for bearing 6204-2RS in German? Our customer threatens a penalty if this is late.
+
+Best regards
+Sofia Hansen
+Halvorsen Trading",Missing documents,High
+REQ-0379,2026-11-04T10:37,email,noah.weber@vantoor.example,Rates 2027,"Please share the new price list for next year. Production is blocked.
+
+Best regards
+Noah Weber
+Vantoor Plastics",Price check,High
+REQ-0380,2026-11-04T12:44,email,sofia.becker@paloma.example,Pirces for M8 hex bolts,"Could you tell us what 20 pieces of M8 hex bolts would cost us? Production is blocked.
+
+Best regards
+Sofia Becker
+Paloma Foods",Price check,High
+REQ-0381,2026-11-04T13:28,email,jonas.schulz@avalon.example,Technical data control relay CR-24,"Do you have a technical daatsheet for control relay CR-24 in German?
+
+Best regards
+Jonas Schulz
+Avalon Packaging",Missing documents,Medium
+REQ-0382,2026-11-04T14:59,email,mehmet.moreau@meridian.example,Shipping date SO-49957,"When does SO-49957 leave your warehouse?
+
+Best regards
+Mehmet Moreau
+Meridian Electrics",Delivery status,Medium
+REQ-0383,2026-11-04T15:18,email,tobias.yilmaz@oakfield.example,Update to our order SO-49154,"We have to reduce hydraulic hose DN12 on oredr SO-49154 to 20 pcs.
+
+Best regards
+Tobias Yilmaz
+Oakfield Supplies",Order change,Medium
+REQ-0384,2026-11-04T20:21,form,piotr.weber@sundstrom.example,M8 hex bolts - price per unit?,"What is your unit price for M8 hex bolts at a volume of 50?
+
+Best regards
+Piotr Weber
+Sundstrom Tools",Price check,Medium
+REQ-0385,2026-11-05T00:31,email,lea.schulz@lindqvist.example,Change of bank details,"Please note our new company address from 1 January. Not time critical.
+
+Best regards
+Lea Schulz
+Lindqvist Hydraulics",Other,Low
+REQ-0386,2026-11-05T11:17,email,elif.weber@avalon.example,Prices for sensor module S-40,"Could you tell us what 50 pieces of sensor module S-40 would cost us?
+
+Best regards
+Elif Weber
+Avalon Packaging",Price check,Medium
+REQ-0387,2026-11-05T12:28,email,sofia.hansen@kessler.example,Prices for hydraulic hose DN12,"Could you tell us what 250 pieces of hydraulic hose DN12 would cost us?
+
+Best regards
+Sofia Hansen
+Kessler Maschinenbau",Price check,Medium
+REQ-0388,2026-11-05T14:02,form,daniel.brandt@oakfield.example,Update to our order SO-43580,"We have to reduce hydraulic hose DN12 on order SO-43580 to 250 pcs.
+
+Best regards
+Daniel Brandt
+Oakfield Supplies",Order change,Medium
+REQ-0389,2026-11-05T19:18,email,marta.hansen@lindqvist.example,Technical data hydraulic hose DN12,"Do you have a technical datasheet for hydraulic hose DN12 in German? Very urgent!
+
+Best regards
+Marta Hansen
+Lindqvist Hydraulics",Missing documents,High
+REQ-0390,2026-11-05T20:24,email,piotr.larsen@halvorsen.example,Request for quotation,"We kindly ask for your best offer on 100 x cable gland PG9.
+
+Best regards
+Piotr Larsen
+Halvorsen Trading",Price check,Medium
+REQ-0391,2026-11-06T11:21,email,jonas.moreau@avalon.example,Prices for pallet wrap 23my,"Could you tell us what 250 pieces of pallet wrap 23my would cost us?
+
+Best regards
+Jonas Moreau
+Avalon Packaging",Price check,Medium
+REQ-0392,2026-11-06T11:30,email,mehmet.becker@vantoor.example,Prices for control relay CR-24,"Could you tell us what 500 pieces of control relay CR-24 would cost us? Production is blocked.
+
+Best regards
+Mehmet Becker
+Vantoor Plastics",Price check,High
+REQ-0393,2026-11-06T20:23,email,jonas.hansen@sundstrom.example,No delivery note in box,"The parcel for SO-49428 came without any delivery note.
+
+Best regards
+Jonas Hansen
+Sundstrom Tools",Missing documents,Medium
+REQ-0394,2026-11-08T07:14,form,elif.becker@sundstrom.example,Need CoC for SO-49730,"Please send the certificate of conformity for bearing 6204-2RS from SO-49730. Very urgent!
+
+Best regards
+Elif Becker
+Sundstrom Tools",Missing documents,High
+REQ-0395,2026-11-09T12:20,email,ines.becker@avalon.example,Track and trace SO-40594,"Please share the tracking link for SO-40594.
+
+Best regards
+Ines Becker
+Avalon Packaging",Delivery status,Medium
+REQ-0396,2026-11-09T13:24,form,marta.fischer@vantoor.example,Prices for gasket kit GK-7,"Could you tell us what 50 pieces of gasket kit GK-7 would cost us? Whenever it suits you.
+
+Best regards
+Marta Fischer
+Vantoor Plastics",Price check,Low
+REQ-0397,2026-11-09T14:27,email,ravi.moreau@kessler.example,Need CoC for SO-49812,"Please send the certificate of conformity for sensor module S-40 from SO-49812. Production is blocked.
+
+Best regards
+Ravi Moreau
+Kessler Maschinenbau",Missing documents,High
+REQ-0398,2026-11-09T15:22,email,daniel.kowalski@sundstrom.example,SO-42405 still not here,"We are still waiting for SO-42405, it has not arrived.
+
+Best regards
+Daniel Kowalski
+Sundstrom Tools",Delivery status,Medium
+REQ-0399,2026-11-09T16:30,email,daniel.weber@kessler.example,Payment terms,"Can we switch to 60 days payment terms?
+
+Best regards
+Daniel Weber
+Kessler Maschinenbau",Billing,Medium
+REQ-0400,2026-11-10T14:39,form,lukas.moreau@paloma.example,Request for quotation,"We kindly ask for your best offer on 500 x cable gland PG9. Critical for a shipment tonight.
+
+Best regards
+Lukas Moreau
+Paloma Foods",Price check,High
+REQ-0401,2026-11-10T17:42,form,anna.kowalski@kessler.example,Credit for return SO-47108,"When will we get the credit note for the returned control relay CR-24? No rush at all.
+
+Best regards
+Anna Kowalski
+Kessler Maschinenbau",Billing,Low
+REQ-0402,2026-11-10T18:22,email,sofia.weber@kessler.example,Visit at our site,"Our engineer would like to visit your plant in March.
+
+Best regards
+Sofia Weber
+Kessler Maschinenbau",Other,Medium
+REQ-0403,2026-11-10T18:29,form,ravi.kowalski@halvorsen.example,SO-48549 still not here,"We are still waiting for SO-48549, it has not arrived. Production is blocked.
+
+Best regards
+Ravi Kowalski
+Halvorsen Trading",Delivery status,High
+REQ-0404,2026-11-10T18:34,email,tobias.weber@vantoor.example,Question about invoice SO-46850,"The VAT on your invoice for SO-46850 looks wrong. Critical for a shipment tonight.
+
+Best regards
+Tobias Weber
+Vantoor Plastics",Billing,High
+REQ-0405,2026-11-11T12:09,email,anna.schulz@rheintal.example,Please cancel SO-43680,"Please cancel order SO-43680 completely, the project was stopped. Critical for a shipment tonight.
+
+Best regards
+Anna Schulz
+Rheintal Logistik",Order change,High
+REQ-0406,2026-11-11T12:25,form,marta.moreau@meridian.example,Update to our order SO-48058,"We have to reduce cable gland PG9 on order SO-48058 to 250 pcs.
+
+Best regards
+Marta Moreau
+Meridian Electrics",Order change,Medium
+REQ-0407,2026-11-11T14:50,email,piotr.novak@oakfield.example,Track and trace SO-40602,"Please share the tracking link for SO-40602.
+
+Best regards
+Piotr Novak
+Oakfield Supplies",Delivery status,Medium
+REQ-0408,2026-11-11T17:11,form,ravi.weber@oakfield.example,Payment terms,"Can we switch to 60 days payment terms?
+
+Best regards
+Ravi Weber
+Oakfield Supplies",Billing,Medium
+REQ-0409,2026-11-12T07:51,email,lea.larsen@halvorsen.example,Need CoC for SO-44523,"Please send the certificate of conformity for cable gland PG9 from SO-44523.
+
+Best regards
+Lea Larsen
+Halvorsen Trading",Missing documents,Medium
+REQ-0410,2026-11-12T10:13,email,yuki.brandt@oakfield.example,Track and trace SO-49675,"Please share the tracking link for SO-49675. Our customer is waiting for this.
+
+Best regards
+Yuki Brandt
+Oakfield Supplies",Delivery status,High
+REQ-0411,2026-11-12T11:32,email,tobias.moreau@sundstrom.example,SO-48914 quantity correction,"Small correction for SO-48914: we need 20 pcs, not the amount in the PO. No rush at all.
+
+Best regards
+Tobias Moreau
+Sundstrom Tools",Order change,Low
+REQ-0412,2026-11-12T12:28,email,tobias.schulz@rheintal.example,SO-48920 quantity correction,"Small correction for SO-48920: we need 50 pcs, not the amount in the PO.
+
+Best regards
+Tobias Schulz
+Rheintal Logistik",Order change,Medium
+REQ-0413,2026-11-12T23:28,form,lukas.moreau@brightline.example,Documents for customs SO-48109,"Customs is holding SO-48109, we need the commercial documents.
+
+Best regards
+Lukas Moreau
+Brightline Components",Missing documents,Medium
+REQ-0414,2026-11-13T08:59,form,piotr.novak@avalon.example,Status of SO-47856,"Can you give me the status of delivery for SO-47856?
+
+Best regards
+Piotr Novak
+Avalon Packaging",Delivery status,Medium
+REQ-0415,2026-11-13T10:17,email,clara.yilmaz@lindqvist.example,Rates 2027,"Please share the new price list for next year.
+
+Best regards
+Clara Yilmaz
+Lindqvist Hydraulics",Price check,Medium
+REQ-0416,2026-11-13T10:24,email,piotr.brandt@oakfield.example,No delivery note in box,"The parcel for SO-48847 came without any delivery note. No rush at all.
+
+Best regards
+Piotr Brandt
+Oakfield Supplies",Missing documents,Low
+REQ-0417,2026-11-13T11:27,form,marta.rossi@oakfield.example,Rates 2027,"Please share the new price list for next year. Very urgent!
+
+Best regards
+Marta Rossi
+Oakfield Supplies",Price check,High
+REQ-0418,2026-11-13T13:11,email,elif.rossi@vantoor.example,Update to our order SO-44935,"We have to reduce sensor module S-40 on order SO-44935 to 100 pcs. We need this within the hour.
+
+Best regards
+Elif Rossi
+Vantoor Plastics",Order change,High
+REQ-0419,2026-11-13T13:52,email,noah.hansen@brightline.example,Change of bank details,"Please note our new company address from 1 January.
+
+Best regards
+Noah Hansen
+Brightline Components",Other,Medium
+REQ-0420,2026-11-13T14:17,form,mehmet.yilmaz@sundstrom.example,Supplier survey,"Please fill in our annual supplier survey by end of month.
+
+Best regards
+Mehmet Yilmaz
+Sundstrom Tools",Other,Medium
+REQ-0421,2026-11-14T16:17,email,mehmet.kowalski@oakfield.example,Update to our order SO-45725,"We have to reduce control relay CR-24 on order SO-45725 to 1000 pcs.
+
+Best regards
+Mehmet Kowalski
+Oakfield Supplies",Order change,Medium
+REQ-0422,2026-11-16T09:41,email,ines.brandt@meridian.example,Shipping date SO-49325,"When does SO-49325 leave your warehouse? Not time critical.
+
+Best regards
+Ines Brandt
+Meridian Electrics",Delivery status,Low
+REQ-0423,2026-11-16T13:45,form,daniel.yilmaz@halvorsen.example,SO-49112 quantity correction,"Small correction for SO-49112: we need 50 pcs, not the amount in the PO.
+
+Best regards
+Daniel Yilmaz
+Halvorsen Trading",Order change,Medium
+REQ-0424,2026-11-16T13:45,email,ravi.larsen@sundstrom.example,sensor module S-40 - price per unit?,"What is your unit price for sensor module S-40 at a volume of 500?
+
+Best regards
+Ravi Larsen
+Sundstrom Tools",Price check,Medium
+REQ-0425,2026-11-16T13:58,email,mehmet.hansen@rheintal.example,Change of bank details,"Please note our new company address from 1 January.
+
+Best regards
+Mehmet Hansen
+Rheintal Logistik",Other,Medium
+REQ-0426,2026-11-16T14:04,form,ravi.weber@rheintal.example,Rates 2027,"Please share the new price list for next year.
+
+Best regards
+Ravi Weber
+Rheintal Logistik",Price check,Medium
+REQ-0427,2026-11-16T14:22,email,tobias.yilmaz@paloma.example,Please cancel SO-46683,"Please cancel order SO-46683 completely, the project was stopped.
+
+Best regards
+Tobias Yilmaz
+Paloma Foods",Order change,Medium
+REQ-0428,2026-11-16T14:31,form,jonas.rossi@kessler.example,No delivery note in box,"The parcel for SO-46702 came without any delivery note.
+
+Best regards
+Jonas Rossi
+Kessler Maschinenbau",Missing documents,Medium
+REQ-0429,2026-11-17T07:05,email,sofia.novak@paloma.example,Modify SO-47933,"Can you modify SO-47933 so that gasket kit GK-7 ships in two parts?
+
+Best regards
+Sofia Novak
+Paloma Foods",Order change,Medium
+REQ-0430,2026-11-17T14:45,email,daniel.weber@nordwerk.example,Update to our order SO-40938,"We have to reduce hydraulic hose DN12 on order SO-40938 to 50 pcs. Not time critical.
+
+Best regards
+Daniel Weber
+Nordwerk Industrie",Order change,Low
+REQ-0431,2026-11-17T15:16,email,yuki.weber@avalon.example,Shipping date SO-46045,"When does SO-46045 leave your warehouse?
+
+Best regards
+Yuki Weber
+Avalon Packaging",Delivery status,Medium
+REQ-0432,2026-11-17T15:35,email,marta.fischer@halvorsen.example,SO-45399 quantity correction,"Small correction for SO-45399: we need 20 pcs, not the amount in the PO.
+
+Best regards
+Marta Fischer
+Halvorsen Trading",Order change,Medium
+REQ-0433,2026-11-18T03:47,form,tobias.rossi@nordwerk.example,Status of SO-43483,"Can you give me the status of delivery for SO-43483?
+
+Best regards
+Tobias Rossi
+Nordwerk Industrie",Delivery status,Medium
+REQ-0434,2026-11-18T10:38,form,daniel.yilmaz@vantoor.example,Status of SO-41482,"Can you give me the status of delivery for SO-41482?
+
+Best regards
+Daniel Yilmaz
+Vantoor Plastics",Delivery status,Medium
+REQ-0435,2026-11-18T10:42,form,elif.hansen@meridian.example,Update to our order SO-49137,"We have to reduce cable gland PG9 on order SO-49137 to 20 pcs.
+
+Best regards
+Elif Hansen
+Meridian Electrics",Order change,Medium
+REQ-0436,2026-11-18T12:24,email,noah.novak@meridian.example,Rates 2027,"Please share the new price list for next year. Production stops tomorrow morning without it.
+
+Best regards
+Noah Novak
+Meridian Electrics",Price check,High
+REQ-0437,2026-11-18T12:40,form,jonas.hansen@kessler.example,Rates 2027,"Please share the new price list for next year. Production is blocked.
+
+Best regards
+Jonas Hansen
+Kessler Maschinenbau",Price check,High
+REQ-0438,2026-11-19T06:05,email,lukas.weber@halvorsen.example,Technical data gasket kit GK-7,"Do you have a technical datasheet for gasket kit GK-7 in German? Our customer is waiting for this.
+
+Best regards
+Lukas Weber
+Halvorsen Trading",Missing documents,High
+REQ-0439,2026-11-19T07:27,form,piotr.weber@nordwerk.example,Visit at our site,"Our engineer would like to visit your plant in March. Whenever it suits you.
+
+Best regards
+Piotr Weber
+Nordwerk Industrie",Other,Low
+REQ-0440,2026-11-19T08:20,email,ines.brandt@brightline.example,Documents for customs SO-40013,"Customs is holding SO-40013, we need the commercial documents.
+
+Best regards
+Ines Brandt
+Brightline Components",Missing documents,Medium
+REQ-0441,2026-11-19T10:33,email,ravi.yilmaz@oakfield.example,Prices for pallet wrap 23my,"Could you tell us what 20 pieces of pallet wrap 23my would cost us?
+
+Best regards
+Ravi Yilmaz
+Oakfield Supplies",Price check,Medium
+REQ-0442,2026-11-19T10:48,email,lukas.novak@avalon.example,Update to our order SO-49003,"We have to reduce pallet wrap 23my on order SO-49003 to 100 pcs.
+
+Best regards
+Lukas Novak
+Avalon Packaging",Order change,Medium
+REQ-0443,2026-11-19T11:39,email,sofia.moreau@meridian.example,Prices for cable gland PG9,"Could you tell us what 1000 pieces of cable gland PG9 would cost us? Very urgent!
+
+Best regards
+Sofia Moreau
+Meridian Electrics",Price check,High
+REQ-0444,2026-11-19T12:19,email,noah.fischer@lindqvist.example,Prices for M8 hex bolts,"Could you tell us what 20 pieces of M8 hex bolts would cost us?
+
+Best regards
+Noah Fischer
+Lindqvist Hydraulics",Price check,Medium
+REQ-0445,2026-11-19T13:47,form,marta.rossi@nordwerk.example,Payment terms,"Can we switch to 60 days payment terms?
+
+Best regards
+Marta Rossi
+Nordwerk Industrie",Billing,Medium
+REQ-0446,2026-11-19T15:06,email,lukas.hansen@vantoor.example,SO-48698 still not here,"We are still waiting for SO-48698, it has not arrived. Just for our records.
+
+Best regards
+Lukas Hansen
+Vantoor Plastics",Delivery status,Low
+REQ-0447,2026-11-19T15:35,form,daniel.larsen@rheintal.example,Credit for return SO-48930,"When will we get the credit note for the returned pallet wrap 23my?
+
+Best regards
+Daniel Larsen
+Rheintal Logistik",Billing,Medium
+REQ-0448,2026-11-19T16:39,email,anna.brandt@kessler.example,Modify SO-42001,"Can you modify SO-42001 so that gasket kit GK-7 ships in two parts?
+
+Best regards
+Anna Brandt
+Kessler Maschinenbau",Order change,Medium
+REQ-0449,2026-11-19T16:48,email,mehmet.rossi@kessler.example,SO-40501 quantity correction,"Small correction for SO-40501: we need 20 pcs, not the amount in the PO. The truck leaves at 2pm, we need an answer before that.
+
+Best regards
+Mehmet Rossi
+Kessler Maschinenbau",Order change,High
+REQ-0450,2026-11-20T01:38,email,yuki.yilmaz@oakfield.example,Duplicate charge SO-42657,"We were billed twice for order SO-42657. Not time critical.
+
+Best regards
+Yuki Yilmaz
+Oakfield Supplies",Billing,Low
+REQ-0451,2026-11-20T04:53,form,ines.hansen@halvorsen.example,Modify SO-43912,"Can you modify SO-43912 so that bearing 6204-2RS ships in two parts?
+
+Best regards
+Ines Hansen
+Halvorsen Trading",Order change,Medium
+REQ-0452,2026-11-20T08:22,email,jonas.brandt@lindqvist.example,Update to our order SO-49742,"We have to reduce control relay CR-24 on order SO-49742 to 50 pcs.
+
+Best regards
+Jonas Brandt
+Lindqvist Hydraulics",Order change,Medium
+REQ-0453,2026-11-20T12:39,form,anna.hansen@rheintal.example,Visit at our site,"Our engineer would like to visit your plant in March. Low priority.
+
+Best regards
+Anna Hansen
+Rheintal Logistik",Other,Low
+REQ-0454,2026-11-20T22:18,email,yuki.kowalski@oakfield.example,SO-42252 quantity correction,"Small correction for SO-42252: we need 100 pcs, not the amount in the PO. Very urgent!
+
+Best regards
+Yuki Kowalski
+Oakfield Supplies",Order change,High
+REQ-0455,2026-11-22T13:32,form,lukas.kowalski@paloma.example,Credit for return SO-42759,"When will we get the credit note for the returned pallet wrap 23my? Our customer threatens a penalty if this is late.
+
+Best regards
+Lukas Kowalski
+Paloma Foods",Billing,High
+REQ-0456,2026-11-23T08:05,email,yuki.rossi@oakfield.example,Request for quotation,"We kindly ask for your best offer on 50 x sensor module S-40. Production stops tomorrow morning without it.
+
+Best regards
+Yuki Rossi
+Oakfield Supplies",Price check,High
+REQ-0457,2026-11-23T08:59,email,piotr.rossi@lindqvist.example,Please cancel SO-48857,"Please cancel order SO-48857 completely, the project was stopped.
+
+Best regards
+Piotr Rossi
+Lindqvist Hydraulics",Order change,Medium
+REQ-0458,2026-11-23T09:30,email,elif.moreau@brightline.example,Please cancel SO-41393,"Please cancel order SO-41393 completely, the project was stopped.
+
+Best regards
+Elif Moreau
+Brightline Components",Order change,Medium
+REQ-0459,2026-11-23T09:58,form,lea.yilmaz@oakfield.example,Prices for cable gland PG9,"Could you tell us what 20 pieces of cable gland PG9 would cost us?
+
+Best regards
+Lea Yilmaz
+Oakfield Supplies",Price check,Medium
+REQ-0460,2026-11-23T11:48,email,sofia.fischer@vantoor.example,No delivery note in box,"The parcel for SO-41667 came without any delivery note.
+
+Best regards
+Sofia Fischer
+Vantoor Plastics",Missing documents,Medium
+REQ-0461,2026-11-23T13:06,email,clara.fischer@sundstrom.example,Prices for control relay CR-24,"Could you tell us what 50 pieces of control relay CR-24 would cost us? Our customer is waiting for this.
+
+Best regards
+Clara Fischer
+Sundstrom Tools",Price check,High
+REQ-0462,2026-11-23T13:51,form,elif.hansen@brightline.example,No delivery note in box,"The parcel for SO-40993 came without any delviery note.
+
+Best regards
+Elif Hansen
+Brightline Components",Missing documents,Medium
+REQ-0463,2026-11-23T19:17,form,anna.weber@lindqvist.example,hydraulic hose DN12 - price per unit?,"What is your unit pirce for hydraulic hose DN12 at a volume of 250?
+
+Best regards
+Anna Weber
+Lindqvist Hydraulics",Price check,Medium
+REQ-0464,2026-11-23T20:00,form,noah.novak@kessler.example,Shipping date SO-43006,"When does SO-43006 leave your warehouse?
+
+Best regards
+Noah Novak
+Kessler Maschinenbau",Delivery status,Medium
+REQ-0465,2026-11-24T08:40,email,mehmet.kowalski@rheintal.example,Change of bank details,"Please note our new company address from 1 January. Not time critical.
+
+Best regards
+Mehmet Kowalski
+Rheintal Logistik",Other,Low
+REQ-0466,2026-11-24T09:53,form,tobias.yilmaz@halvorsen.example,Prices for hydraulic hose DN12,"Could you tell us what 20 pieces of hydraulic hose DN12 would cost us?
+
+Best regards
+Tobias Yilmaz
+Halvorsen Trading",Price check,Medium
+REQ-0467,2026-11-24T10:49,email,piotr.hansen@lindqvist.example,Supplier survey,"Please fill in our annual supplier survey by end of month.
+
+Best regards
+Piotr Hansen
+Lindqvist Hydraulics",Other,Medium
+REQ-0468,2026-11-25T02:34,email,elif.novak@halvorsen.example,Documents for customs SO-49096,"Customs is holding SO-49096, we need the commercial documents.
+
+Best regards
+Elif Novak
+Halvorsen Trading",Missing documents,Medium
+REQ-0469,2026-11-25T12:05,email,yuki.yilmaz@nordwerk.example,Need CoC for SO-49161,"Please send the certificate of conformity for hydraulic hose DN12 from SO-49161.
+
+Best regards
+Yuki Yilmaz
+Nordwerk Industrie",Missing documents,Medium
+REQ-0470,2026-11-25T12:42,form,daniel.moreau@rheintal.example,Track and trace SO-48677,"Please share the tracking link for SO-48677.
+
+Best regards
+Daniel Moreau
+Rheintal Logistik",Delivery status,Medium
+REQ-0471,2026-11-25T13:19,form,noah.hansen@lindqvist.example,Question about invoice SO-49395,"The VAT on your invoice for SO-49395 looks wrong. We need this within the hour.
+
+Best regards
+Noah Hansen
+Lindqvist Hydraulics",Billing,High
+REQ-0472,2026-11-25T13:30,email,clara.yilmaz@sundstrom.example,gasket kit GK-7 - price per unit?,"What is your unit price for gasket kit GK-7 at a volume of 1000?
+
+Best regards
+Clara Yilmaz
+Sundstrom Tools",Price check,Medium
+REQ-0473,2026-11-25T14:31,email,yuki.moreau@brightline.example,SO-46436 quantity correction,"Small correction for SO-46436: we need 50 pcs, not the amount in the PO.
+
+Best regards
+Yuki Moreau
+Brightline Components",Order change,Medium
+REQ-0474,2026-11-25T15:01,form,piotr.yilmaz@vantoor.example,Shipping date SO-40147,"When does SO-40147 leave your warehouse?
+
+Best regards
+Piotr Yilmaz
+Vantoor Plastics",Delivery status,Medium
+REQ-0475,2026-11-26T07:06,email,lukas.yilmaz@nordwerk.example,SO-44153 still not here,"We are still waiting for SO-44153, it has not arrived.
+
+Best regards
+Lukas Yilmaz
+Nordwerk Industrie",Delivery status,Medium
+REQ-0476,2026-11-26T11:39,email,marta.hansen@brightline.example,Request for quotation,"We kindly ask for your best offer on 1000 x sensor module S-40.
+
+Best regards
+Marta Hansen
+Brightline Components",Price check,Medium
+REQ-0477,2026-11-26T12:59,form,mehmet.moreau@meridian.example,Prices for control relay CR-24,"Could you tell us what 50 pieces of control relay CR-24 would cost us?
+
+Best regards
+Mehmet Moreau
+Meridian Electrics",Price check,Medium
+REQ-0478,2026-11-26T14:00,email,yuki.yilmaz@sundstrom.example,SO-41954 quantity correction,"Small correction for SO-41954: we need 250 pcs, not the amount in the PO. Critical for a shipment tonight.
+
+Best regards
+Yuki Yilmaz
+Sundstrom Tools",Order change,High
+REQ-0479,2026-11-26T14:10,email,mehmet.kowalski@kessler.example,SO-49158 quantity correction,"Small correction for SO-49158: we need 20 pcs, not the amount in the PO.
+
+Best regards
+Mehmet Kowalski
+Kessler Maschinenbau",Order change,Medium
+REQ-0480,2026-11-26T14:19,form,ravi.moreau@lindqvist.example,Modify SO-47963,"Can you modify SO-47963 so that bearing 6204-2RS ships in two parts? Production is blocked.
+
+Best regards
+Ravi Moreau
+Lindqvist Hydraulics",Order change,High
+REQ-0481,2026-11-26T14:58,email,elif.brandt@paloma.example,Credit for return SO-44008,"When will we get the credit note for the returned bearing 6204-2RS?
+
+Best regards
+Elif Brandt
+Paloma Foods",Billing,Medium
+REQ-0482,2026-11-26T15:22,email,piotr.kowalski@nordwerk.example,Please cancel SO-44170,"Please cancel order SO-44170 completely, the project was stopped. No rush at all.
+
+Best regards
+Piotr Kowalski
+Nordwerk Industrie",Order change,Low
+REQ-0483,2026-11-26T17:08,email,jonas.schulz@lindqvist.example,Need CoC for SO-43202,"Please send the certificate of conformity for pallet wrap 23my from SO-43202.
+
+Best regards
+Jonas Schulz
+Lindqvist Hydraulics",Missing documents,Medium
+REQ-0484,2026-11-26T20:37,email,yuki.larsen@oakfield.example,Need CoC for SO-44524,"Please send the certificate of conformity for M8 hex bolts from SO-44524.
+
+Best regards
+Yuki Larsen
+Oakfield Supplies",Missing documents,Medium
+REQ-0485,2026-11-27T01:53,email,sofia.moreau@kessler.example,Modify SO-48829,"Can you modify SO-48829 so that bearing 6204-2RS ships in two parts? Low priority.
+
+Best regards
+Sofia Moreau
+Kessler Maschinenbau",Order change,Low
+REQ-0486,2026-11-27T03:45,form,noah.becker@kessler.example,Update to our order SO-40012,"We have to reduce hydraulic hose DN12 on order SO-40012 to 50 pcs. Production is blocked.
+
+Best regards
+Noah Becker
+Kessler Maschinenbau",Order change,High
+REQ-0487,2026-11-27T06:22,form,mehmet.novak@oakfield.example,Shipping date SO-49221,"When does SO-49221 leave your warehouse? Production is blocked.
+
+Best regards
+Mehmet Novak
+Oakfield Supplies",Delivery status,High
+REQ-0488,2026-11-27T08:35,email,noah.moreau@brightline.example,Update to our order SO-48809,"We have to reduce control relay CR-24 on order SO-48809 to 1000 pcs.
+
+Best regards
+Noah Moreau
+Brightline Components",Order change,Medium
+REQ-0489,2026-11-27T11:50,form,sofia.larsen@avalon.example,Technical data bearing 6204-2RS,"Do you have a technical datasheet for bearing 6204-2RS in German?
+
+Best regards
+Sofia Larsen
+Avalon Packaging",Missing documents,Medium
+REQ-0490,2026-11-27T12:02,form,lukas.moreau@lindqvist.example,Prices for control relay CR-24,"Could you tell us what 20 pieces of control relay CR-24 would cost us? Production stops tomorrow morning without it.
+
+Best regards
+Lukas Moreau
+Lindqvist Hydraulics",Price check,High
+REQ-0491,2026-11-27T13:45,email,mehmet.becker@halvorsen.example,Modify SO-45321,"Can you modify SO-45321 so that gasket kit GK-7 ships in two parts?
+
+Best regards
+Mehmet Becker
+Halvorsen Trading",Order change,Medium
+REQ-0492,2026-11-28T03:34,email,ines.novak@sundstrom.example,Track and trace SO-49225,"Please share the tracking link for SO-49225. No rush at all.
+
+Best regards
+Ines Novak
+Sundstrom Tools",Delivery status,Low
+REQ-0493,2026-11-28T13:51,form,mehmet.brandt@halvorsen.example,Update to our order SO-46450,"We have to reduce hydraulic hose DN12 on order SO-46450 to 250 pcs.
+
+Best regards
+Mehmet Brandt
+Halvorsen Trading",Order change,Medium
+REQ-0494,2026-11-29T16:44,email,mehmet.rossi@halvorsen.example,Status of SO-40515,"Can you give me the status of delivery for SO-40515? Whenever it suits you.
+
+Best regards
+Mehmet Rossi
+Halvorsen Trading",Delivery status,Low
+REQ-0495,2026-11-30T08:21,email,mehmet.hansen@lindqvist.example,Modify SO-41860,"Can you modify SO-41860 so that sensor module S-40 ships in two parts?
+
+Best regards
+Mehmet Hansen
+Lindqvist Hydraulics",Order change,Medium
+REQ-0496,2026-11-30T09:13,email,yuki.rossi@rheintal.example,M8 hex bolts - price per unit?,"What is your unit price for M8 hex bolts at a volume of 20?
+
+Best regards
+Yuki Rossi
+Rheintal Logistik",Price check,Medium
+REQ-0497,2026-11-30T13:41,form,clara.schulz@rheintal.example,Rates 2027,"Please share the new price list for next year.
+
+Best regards
+Clara Schulz
+Rheintal Logistik",Price check,Medium
+REQ-0498,2026-11-30T13:46,form,ravi.schulz@paloma.example,Please cancel SO-49016,"Please cancel order SO-49016 completely, the project was stopped.
+
+Best regards
+Ravi Schulz
+Paloma Foods",Order change,Medium
+REQ-0499,2026-11-30T14:50,form,elif.novak@lindqvist.example,hydraulic hose DN12 - price per unit?,"What is your unit price for hydraulic hose DN12 at a volume of 250? Very urgent!
+
+Best regards
+Elif Novak
+Lindqvist Hydraulics",Price check,High
+REQ-0500,2026-11-30T21:46,email,marta.hansen@lindqvist.example,Duplicate charge SO-49156,"We were billed twice for order SO-49156.
+
+Best regards
+Marta Hansen
+Lindqvist Hydraulics",Billing,Medium
