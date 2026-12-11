@@ -79,7 +79,7 @@ them without editing a flow (test TC19 adds a keyword and the next email routes 
 ├── solution/        Power Platform solution (4 flows, canvas app, connection references), exported and unpacked with `pac solution unpack`
 ├── flows/           flow definitions (JSON) + one screenshot per flow
 ├── app/             canvas app: unpacked source (src/, `pac canvas unpack`), screen YAML, screenshot
-├── powerbi/         Power BI project (.pbip, TMDL) + measures.md
+├── powerbi/         SupportTracker.pbix (report + data, opens offline), Power BI project (.pbip, TMDL), measures.md
 ├── data/            generator, labelled requests, routing rules, SLA matrix, evaluation scripts
 ├── results/         outputs of the evaluation runs
 ├── tests/           test_cases.md (22 live cases) + unit tests for the reference logic
@@ -122,7 +122,8 @@ Python 3.11+; Power Platform CLI (`pac`); Power BI Desktop.
    Outlook) to connections in your environment; create it with `pac solution create-settings`.
 4. **App**: it is part of the solution, so step 3 imports it too (`pac solution pack --folder solution`
    rebuilds the zip from source). `app/src` holds the same app unpacked for reading.
-5. **Power BI**: `python tools/build_powerbi.py --site <site url>`, open
+5. **Power BI**: to just look at the dashboard, open `powerbi/SupportTracker.pbix` in Power BI
+   Desktop; it holds a snapshot of the 571 tickets and needs no sign-in. To rebuild it on your own site: `python tools/build_powerbi.py --site <site url>`, open
    `powerbi/SupportTracker.pbip`, sign in to SharePoint, refresh, publish, then set OAuth2
    credentials and a daily refresh in the service.
 

@@ -14,4 +14,3 @@ annotation PBI_QueryOrder = ["Tickets","SiteUrl"]
 annotation PBI_ProTooling = ["DevMode"]
 
 ref table Tickets
-

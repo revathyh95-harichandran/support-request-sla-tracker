@@ -67,14 +67,6 @@ table Tickets
 
 		annotation SummarizationSetBy = Automatic
 
-	column Requester
-		dataType: string
-		lineageTag: d3942f49-b141-5c58-9e38-4f6fd6c6daac
-		summarizeBy: none
-		sourceColumn: Requester
-
-		annotation SummarizationSetBy = Automatic
-
 	column Channel
 		dataType: string
 		lineageTag: ea01e76b-b0de-5846-acb7-7cb5c8ee82fe
@@ -96,14 +88,6 @@ table Tickets
 		lineageTag: 2d2baec0-8ff9-52c0-93b3-ea69d0b68332
 		summarizeBy: none
 		sourceColumn: Priority
-
-		annotation SummarizationSetBy = Automatic
-
-	column OwnerEmail
-		dataType: string
-		lineageTag: 94a81d86-6635-5c6a-8925-db3283703903
-		summarizeBy: none
-		sourceColumn: OwnerEmail
 
 		annotation SummarizationSetBy = Automatic
 
@@ -199,14 +183,14 @@ table Tickets
 				let
 				    Source = SharePoint.Tables(SiteUrl, [Implementation = "2.0", ViewMode = "All"]),
 				    Items = Source{[Title = "Tickets"]}[Items],
-				    Keep = Table.SelectColumns(Items, {"ID", "TicketId", "Title", "Requester", "Channel", "Category", "Priority",
-				        "OwnerEmail", "Status", "CreatedAt", "DueAt", "FirstResponseAt", "ClosedAt", "Breached", "Reminded", "Escalated"}),
+				    Keep = Table.SelectColumns(Items, {"ID", "TicketId", "Title", "Channel", "Category", "Priority",
+				        "Status", "CreatedAt", "DueAt", "FirstResponseAt", "ClosedAt", "Breached", "Reminded", "Escalated"}),
 				    // SharePoint stores UTC; the model keeps UTC so refresh on the service gives the same numbers
 				    ToUtc = (v) => if v = null then null else DateTimeZone.RemoveZone(DateTimeZone.SwitchZone(DateTimeZone.From(v), 0)),
 				    Times = Table.TransformColumns(Keep, {{"CreatedAt", ToUtc}, {"DueAt", ToUtc}, {"FirstResponseAt", ToUtc}, {"ClosedAt", ToUtc}}),
 				    Typed = Table.TransformColumnTypes(Times, {{"ID", Int64.Type}, {"TicketId", type text}, {"Title", type text},
-				        {"Requester", type text}, {"Channel", type text}, {"Category", type text}, {"Priority", type text},
-				        {"OwnerEmail", type text}, {"Status", type text}, {"CreatedAt", type datetime}, {"DueAt", type datetime},
+				        {"Channel", type text}, {"Category", type text}, {"Priority", type text},
+				        {"Status", type text}, {"CreatedAt", type datetime}, {"DueAt", type datetime},
 				        {"FirstResponseAt", type datetime}, {"ClosedAt", type datetime}, {"Breached", type logical},
 				        {"Reminded", type logical}, {"Escalated", type logical}}),
 				    Week = Table.AddColumn(Typed, "CreatedWeek", each DateTime.From(Date.StartOfWeek(Date.From([CreatedAt]), Day.Monday)), type datetime),
@@ -217,4 +201,3 @@ table Tickets
 				    FirstResp
 
 	annotation PBI_ResultType = Table
-
