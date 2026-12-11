@@ -25,6 +25,7 @@ LISTS = {  # list GUIDs in the live site; names are kept for readability
     "SlaMatrix": "a8c6dffa-f487-421c-a3ae-354d89080686",
     "CategoryOwners": "f34c9c87-85c8-4c19-888d-bfaea8593489",
     "Settings": "b3fd259a-6a59-4a94-8deb-ab55ca3ea7d4",
+    "ReplayQueue": "713092a2-bc70-45d6-b63f-9f993e130475",
 }
 PREFIX = "sla"
 CONN = {
@@ -114,6 +115,9 @@ def settings_actions(run_after=None):
 def business_hours_loop(name: str, run_after: dict) -> dict:
     """Do-until that walks variables('Cur') forward by variables('Rem') business hours.
 
+    Note: WDL evaluates every branch of if(), so each branch must be valid for any state.
+    int() rejects non-integral floats, hence formatNumber(..., '0') before int().
+
     Same algorithm as data/routing.py add_business_hours: skip weekends and time outside
     day_start..day_end, then consume the remaining hours day by day.
     """
@@ -127,7 +131,7 @@ def business_hours_loop(name: str, run_after: dict) -> dict:
     next_cur = (f"@if({weekend}, formatDateTime(addHours(startOfDay(addDays({D}, if(equals(dayOfWeek({D}),6),2,1))), {S}), '{FMT}'), "
                 f"if(less({h}, {S}), formatDateTime(addHours(startOfDay({D}), {S}), '{FMT}'), "
                 f"if(greaterOrEquals({h}, {E}), {next_morning}, "
-                f"if(lessOrEquals({R}, sub({E}, {h})), formatDateTime(addSeconds({D}, int(mul({R}, 3600))), '{FMT}'), "
+                f"if(lessOrEquals({R}, sub({E}, {h})), formatDateTime(addSeconds({D}, int(formatNumber(mul({R}, 3600), '0', 'en-US'))), '{FMT}'), "
                 f"{next_morning}))))")
     next_rem = (f"@if(or({weekend}, less({h}, {S}), greaterOrEquals({h}, {E})), {R}, "
                 f"max(float('0'), sub({R}, sub({E}, {h}))))")
@@ -208,9 +212,16 @@ def flow_intake():
         "item/DueAt": f"@convertToUtc(variables('Cur'), {tz}, 'o')",
         "item/Breached": False, "item/Reminded": False, "item/Escalated": False,
     }, after("Walk_to_due"))
-    a["Set_ticket_id"] = patch("@body('Create_ticket')?['ID']", "@body('Create_ticket')?['Title']",
-                               {"TicketId": "@concat('TKT-', formatNumber(body('Create_ticket')?['ID'], '0000'))"},
-                               after("Create_ticket"))
+    # TicketId + ReceivedAt via the SharePoint REST API (no dependency on the connector's cached schema)
+    a["Set_ticket_id"] = sp("HttpRequest", {
+        "parameters/method": "POST",
+        "parameters/uri": f"_api/web/lists(guid'{LISTS['Tickets']}')/items(@{{body('Create_ticket')?['ID']}})",
+        "parameters/headers": {"Accept": "application/json;odata=nometadata",
+                               "Content-Type": "application/json;odata=nometadata",
+                               "IF-MATCH": "*", "X-HTTP-Method": "MERGE"},
+        "parameters/body": "{\"TicketId\": \"@{concat('TKT-', formatNumber(body('Create_ticket')?['ID'], '0000'))}\", "
+                           "\"ReceivedAt\": \"@{triggerOutputs()?['body/receivedDateTime']}\"}",
+    }, after("Create_ticket"))
     return workflow(trig, a, ["shared_office365", "shared_sharepointonline"])
 
 
@@ -321,6 +332,28 @@ def flow_update():
     return workflow(trig, a, ["shared_sharepointonline", "shared_office365"])
 
 
+# ----------------------------------------------------- test harness (separate solution)
+def flow_replay():
+    """Sends each ReplayQueue item as an email to the intake mailbox. Test tooling only."""
+    trig = {"When_a_replay_item_is_added": {
+        "type": "OpenApiConnection", "recurrence": {"interval": 1, "frequency": "Minute"},
+        "splitOn": "@triggerOutputs()?['body/value']",
+        "inputs": {"host": {"connectionName": "shared_sharepointonline", "operationId": "GetOnNewItems",
+                            "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"},
+                   "parameters": {"dataset": site, "table": LISTS["ReplayQueue"]},
+                   "authentication": "@parameters('$authentication')"}}}
+    t = "triggerOutputs()?['body/{0}']"
+    a = settings_actions()
+    a["Send_request_email"] = mail(
+        "@outputs('Settings')?['intake_mailbox']",
+        f"@{{concat('[Support] ', {t.format('Title')}, ' (', {t.format('RequestId')}, ')')}}",
+        f"@{{replace({t.format('Body')}, decodeUriComponent('%0A'), '<br>')}}",
+        after("Settings"))
+    return workflow(trig, a, ["shared_sharepointonline", "shared_office365"])
+
+
+HARNESS = [("Flow9-ReplaySender", "Test - Replay sender", flow_replay)]
+
 FLOWS = [
     ("Flow1-Intake", "Flow 1 - Intake and routing", flow_intake),
     ("Flow2-Assignment", "Flow 2 - Assignment notice", flow_assign),
@@ -330,13 +363,13 @@ FLOWS = [
 
 
 # ------------------------------------------------------------ solution zip
-def solution_xml(version: str, wf_ids: list[str]) -> str:
+def solution_xml(version: str, wf_ids: list[str], name: str = "SupportSlaTracker", label: str = "Support SLA Tracker") -> str:
     roots = "".join(f'<RootComponent type="29" id="{{{w.lower()}}}" behavior="0" />' for w in wf_ids)
     return f"""<?xml version="1.0" encoding="utf-8"?>
 <ImportExportXml version="9.2.24101.200" SolutionPackageVersion="9.2" languagecode="1033" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <SolutionManifest>
-    <UniqueName>SupportSlaTracker</UniqueName>
-    <LocalizedNames><LocalizedName description="Support SLA Tracker" languagecode="1033" /></LocalizedNames>
+    <UniqueName>{name}</UniqueName>
+    <LocalizedNames><LocalizedName description="{label}" languagecode="1033" /></LocalizedNames>
     <Descriptions><Description description="Support request intake, routing, SLA reminders and close-out on SharePoint lists." languagecode="1033" /></Descriptions>
     <Version>{version}</Version>
     <Managed>0</Managed>
@@ -396,20 +429,11 @@ def customizations_xml(flows: list[tuple[str, str, str]]) -> str:
 CONTENT_TYPES = """<?xml version="1.0" encoding="utf-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="xml" ContentType="application/octet-stream" /><Default Extension="json" ContentType="application/octet-stream" /></Types>"""
 
 
-def main() -> None:
-    global site
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--site", default=SITE)
-    ap.add_argument("--version", default="1.0.0.1")
-    a = ap.parse_args()
-    site = a.site
-
-    (ROOT / "flows").mkdir(exist_ok=True)
-    (ROOT / "build").mkdir(exist_ok=True)
-    out = ROOT / "build" / "SupportSlaTracker.zip"
+def build(name: str, label: str, flows, version: str) -> None:
+    out = ROOT / "build" / f"{name}.zip"
     meta = []
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
-        for key, title, fn in FLOWS:
+        for key, title, fn in flows:
             wid = str(uuid.uuid5(NS, key)).upper()
             body = json.dumps(fn(), indent=2)
             (ROOT / "flows" / f"{key}.json").write_text(body, encoding="utf-8")
@@ -417,9 +441,22 @@ def main() -> None:
             z.writestr(f"Workflows/{fname}", body)
             meta.append((wid, fname, title))
         z.writestr("[Content_Types].xml", CONTENT_TYPES)
-        z.writestr("solution.xml", solution_xml(a.version, [m[0] for m in meta]))
+        z.writestr("solution.xml", solution_xml(version, [m[0] for m in meta], name, label))
         z.writestr("customizations.xml", customizations_xml(meta))
     print(f"wrote {out} with {len(meta)} flows")
+
+
+def main() -> None:
+    global site
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--site", default=SITE)
+    ap.add_argument("--version", default="1.0.0.1")
+    a = ap.parse_args()
+    site = a.site
+    (ROOT / "flows").mkdir(exist_ok=True)
+    (ROOT / "build").mkdir(exist_ok=True)
+    build("SupportSlaTracker", "Support SLA Tracker", FLOWS, a.version)
+    build("SupportSlaTrackerTestHarness", "Support SLA Tracker - test harness", HARNESS, a.version)
 
 
 if __name__ == "__main__":

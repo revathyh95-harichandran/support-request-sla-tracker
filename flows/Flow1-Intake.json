@@ -291,7 +291,7 @@
             "Walk_to_reminder_next_cur": {
               "type": "Compose",
               "runAfter": {},
-              "inputs": "@if(or(equals(dayOfWeek(variables('Cur')),0), equals(dayOfWeek(variables('Cur')),6)), formatDateTime(addHours(startOfDay(addDays(variables('Cur'), if(equals(dayOfWeek(variables('Cur')),6),2,1))), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(less(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_start_hour'])), formatDateTime(addHours(startOfDay(variables('Cur')), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(greaterOrEquals(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_end_hour'])), formatDateTime(addHours(startOfDay(addDays(variables('Cur'),1)), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(lessOrEquals(variables('Rem'), sub(int(outputs('Settings')?['day_end_hour']), add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)))), formatDateTime(addSeconds(variables('Cur'), int(mul(variables('Rem'), 3600))), 'yyyy-MM-ddTHH:mm:ss'), formatDateTime(addHours(startOfDay(addDays(variables('Cur'),1)), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss')))))"
+              "inputs": "@if(or(equals(dayOfWeek(variables('Cur')),0), equals(dayOfWeek(variables('Cur')),6)), formatDateTime(addHours(startOfDay(addDays(variables('Cur'), if(equals(dayOfWeek(variables('Cur')),6),2,1))), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(less(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_start_hour'])), formatDateTime(addHours(startOfDay(variables('Cur')), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(greaterOrEquals(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_end_hour'])), formatDateTime(addHours(startOfDay(addDays(variables('Cur'),1)), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(lessOrEquals(variables('Rem'), sub(int(outputs('Settings')?['day_end_hour']), add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)))), formatDateTime(addSeconds(variables('Cur'), int(formatNumber(mul(variables('Rem'), 3600), '0', 'en-US'))), 'yyyy-MM-ddTHH:mm:ss'), formatDateTime(addHours(startOfDay(addDays(variables('Cur'),1)), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss')))))"
             },
             "Walk_to_reminder_next_rem": {
               "type": "Compose",
@@ -365,7 +365,7 @@
             "Walk_to_due_next_cur": {
               "type": "Compose",
               "runAfter": {},
-              "inputs": "@if(or(equals(dayOfWeek(variables('Cur')),0), equals(dayOfWeek(variables('Cur')),6)), formatDateTime(addHours(startOfDay(addDays(variables('Cur'), if(equals(dayOfWeek(variables('Cur')),6),2,1))), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(less(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_start_hour'])), formatDateTime(addHours(startOfDay(variables('Cur')), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(greaterOrEquals(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_end_hour'])), formatDateTime(addHours(startOfDay(addDays(variables('Cur'),1)), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(lessOrEquals(variables('Rem'), sub(int(outputs('Settings')?['day_end_hour']), add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)))), formatDateTime(addSeconds(variables('Cur'), int(mul(variables('Rem'), 3600))), 'yyyy-MM-ddTHH:mm:ss'), formatDateTime(addHours(startOfDay(addDays(variables('Cur'),1)), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss')))))"
+              "inputs": "@if(or(equals(dayOfWeek(variables('Cur')),0), equals(dayOfWeek(variables('Cur')),6)), formatDateTime(addHours(startOfDay(addDays(variables('Cur'), if(equals(dayOfWeek(variables('Cur')),6),2,1))), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(less(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_start_hour'])), formatDateTime(addHours(startOfDay(variables('Cur')), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(greaterOrEquals(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_end_hour'])), formatDateTime(addHours(startOfDay(addDays(variables('Cur'),1)), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(lessOrEquals(variables('Rem'), sub(int(outputs('Settings')?['day_end_hour']), add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)))), formatDateTime(addSeconds(variables('Cur'), int(formatNumber(mul(variables('Rem'), 3600), '0', 'en-US'))), 'yyyy-MM-ddTHH:mm:ss'), formatDateTime(addHours(startOfDay(addDays(variables('Cur'),1)), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss')))))"
             },
             "Walk_to_due_next_rem": {
               "type": "Compose",
@@ -446,15 +446,20 @@
           "inputs": {
             "host": {
               "connectionName": "shared_sharepointonline",
-              "operationId": "PatchItem",
+              "operationId": "HttpRequest",
               "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
             },
             "parameters": {
               "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
-              "table": "1a15d934-54e7-4ffb-8539-f15ea2cfbe79",
-              "id": "@body('Create_ticket')?['ID']",
-              "item/Title": "@body('Create_ticket')?['Title']",
-              "item/TicketId": "@concat('TKT-', formatNumber(body('Create_ticket')?['ID'], '0000'))"
+              "parameters/method": "POST",
+              "parameters/uri": "_api/web/lists(guid'1a15d934-54e7-4ffb-8539-f15ea2cfbe79')/items(@{body('Create_ticket')?['ID']})",
+              "parameters/headers": {
+                "Accept": "application/json;odata=nometadata",
+                "Content-Type": "application/json;odata=nometadata",
+                "IF-MATCH": "*",
+                "X-HTTP-Method": "MERGE"
+              },
+              "parameters/body": "{\"TicketId\": \"@{concat('TKT-', formatNumber(body('Create_ticket')?['ID'], '0000'))}\", \"ReceivedAt\": \"@{triggerOutputs()?['body/receivedDateTime']}\"}"
             },
             "authentication": "@parameters('$authentication')"
           }

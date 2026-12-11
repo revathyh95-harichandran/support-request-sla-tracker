@@ -1,0 +1,51 @@
+request_id,subject,true_category,true_priority
+REQ-0255,Discount for larger volume?,Price check,Medium
+REQ-0439,Thank you,Other,Low
+REQ-0137,Order SO-44107 - quantity,Order change,Medium
+REQ-0187,Overcharged on SO-46594,Billing,Medium
+REQ-0327,When will SO-42784 come?,Delivery status,Medium
+REQ-0457,Cancel line 2 of SO-47640,Order change,Medium
+REQ-0125,Packing list missing,Missing documents,Medium
+REQ-0355,ETA for SO-43178,Delivery status,Medium
+REQ-0243,Pricing for next year,Price check,High
+REQ-0393,Overcharged on SO-46271,Billing,Medium
+REQ-0497,Cost of M8 hex bolts,Price check,High
+REQ-0169,Where is my order SO-45097?,Delivery status,Medium
+REQ-0044,Pricing for next year,Price check,Medium
+REQ-0276,ETA for SO-45236,Delivery status,Medium
+REQ-0163,New contact person,Other,Medium
+REQ-0115,Billing address,Billing,Medium
+REQ-0347,Has SO-46430 shipped?,Delivery status,Medium
+REQ-0286,Order SO-49626 not arrived,Delivery status,High
+REQ-0477,Packing list missing,Missing documents,High
+REQ-0079,ETA for SO-48116,Delivery status,Medium
+REQ-0178,Proof of delivery for SO-42762,Missing documents,Medium
+REQ-0423,Order SO-41750 - quantity,Order change,Medium
+REQ-0051,Re: offer SO-45739,Price check,Medium
+REQ-0164,Billing address,Billing,Medium
+REQ-0114,New contact person,Other,Medium
+REQ-0097,Quote needed,Price check,Low
+REQ-0036,Credit note request,Billing,Medium
+REQ-0498,Delivery note SO-40475,Missing documents,High
+REQ-0443,New delivery address for SO-40291,Order change,High
+REQ-0310,Meeting next month,Other,Medium
+REQ-0458,Quote needed,Price check,Medium
+REQ-0312,Has SO-40331 shipped?,Delivery status,Low
+REQ-0220,ETA for SO-45549,Delivery status,Medium
+REQ-0326,Credit note request,Billing,Medium
+REQ-0046,Proof of delivery for SO-49766,Missing documents,High
+REQ-0469,Pricing for next year,Price check,Medium
+REQ-0475,Add item to SO-47144,Order change,Medium
+REQ-0493,New contact person,Other,Low
+REQ-0033,Order SO-41999 - quantity,Order change,Medium
+REQ-0172,Docs for SO-41560,Missing documents,Medium
+REQ-0407,Amend PO SO-43683,Order change,High
+REQ-0354,Re: offer SO-42430,Price check,Medium
+REQ-0330,Pricing for next year,Price check,Medium
+REQ-0427,When will SO-41923 come?,Delivery status,Low
+REQ-0221,Quote needed,Price check,High
+REQ-0003,Has SO-49808 shipped?,Delivery status,High
+REQ-0117,Proof of delivery for SO-49755,Missing documents,Medium
+REQ-0173,Payment confirmation,Billing,Medium
+REQ-0409,New delivery address for SO-49266,Order change,Medium
+REQ-0223,Wrong price on invoice,Billing,High
