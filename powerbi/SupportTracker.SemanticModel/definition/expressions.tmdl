@@ -1,0 +1,6 @@
+/// SharePoint site that holds the Tickets list.
+expression SiteUrl = "https://htwtw.sharepoint.com/sites/SalesSupport" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 73911980-1295-5b15-ae4f-c1e2c3f59dcf
+
+	annotation PBI_ResultType = Text
+

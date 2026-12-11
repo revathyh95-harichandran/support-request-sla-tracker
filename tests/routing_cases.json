@@ -1,0 +1,13 @@
+[
+  {"id": "TC01", "subject": "Price request M8 hex bolts", "body": "Can you send me your price for 100 pcs? This is urgent.", "expect_category": "Price check", "expect_priority": "High", "why": "category keyword + High trigger word"},
+  {"id": "TC02", "subject": "Change order SO-41001", "body": "Please change the quantity to 250 pcs. No rush.", "expect_category": "Order change", "expect_priority": "Low", "why": "Low trigger word"},
+  {"id": "TC03", "subject": "Certificate missing", "body": "The material certificate for SO-41002 was not in the box.", "expect_category": "Missing documents", "expect_priority": "Medium", "why": "default priority is Medium"},
+  {"id": "TC04", "subject": "Wrong price on invoice", "body": "The price on the invoice for SO-41003 is too high.", "expect_category": "Billing", "expect_priority": "Medium", "why": "Billing rules (order 90) beat Price rules (order 100)"},
+  {"id": "TC05", "subject": "Tracking number SO-41004", "body": "Can you send the tracking link?", "expect_category": "Delivery status", "expect_priority": "Medium", "why": "Delivery keyword"},
+  {"id": "TC06", "subject": "Thank you", "body": "Thanks for the quick help last week.", "expect_category": "Other", "expect_priority": "Medium", "why": "no rule matches -> Other"},
+  {"id": "TC07", "subject": "Has SO-41005 shipped?", "body": "Customer waiting on the phone.", "expect_category": "Delivery status", "expect_priority": "High", "why": "multi-word High trigger"},
+  {"id": "TC08", "subject": "Invocie SO-41006", "body": "We got the same document twice.", "expect_category": "Other", "expect_priority": "Medium", "why": "known limitation: typo is not matched"},
+  {"id": "TC09", "subject": "Contact details", "body": "See the details of our new buyer below.", "expect_category": "Other", "expect_priority": "Medium", "why": "'eta' must not match inside 'details' (word-start match)"},
+  {"id": "TC10", "subject": "PRICE?! for gaskets", "body": "Hi,\n\nprice (per unit) please...", "expect_category": "Price check", "expect_priority": "Medium", "why": "case and punctuation are normalised"},
+  {"id": "TC11", "subject": "URGENT: datasheet", "body": "Need the datasheet for the CR-24 relay.", "expect_category": "Missing documents", "expect_priority": "High", "why": "upper case trigger word in subject"}
+]

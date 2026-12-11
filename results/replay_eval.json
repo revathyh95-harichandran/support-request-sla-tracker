@@ -1,0 +1,12 @@
+{
+  "n": 50,
+  "flow_category_accuracy": 1.0,
+  "flow_priority_accuracy": 1.0,
+  "flow_matches_python_spec": 1.0,
+  "latency_s": {
+    "median": 22.0,
+    "max": 30.0,
+    "min": 17.0,
+    "under_60s": 50
+  }
+}

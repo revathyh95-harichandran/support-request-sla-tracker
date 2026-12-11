@@ -20,3 +20,6 @@ __pycache__/
 Thumbs.db
 .DS_Store
 build/
+
+# Power BI local files
+.pbi/

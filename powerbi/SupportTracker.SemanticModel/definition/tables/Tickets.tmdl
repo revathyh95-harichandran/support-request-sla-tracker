@@ -1,0 +1,220 @@
+/// One row per support ticket, read from the SharePoint list Tickets.
+table Tickets
+	lineageTag: 9b78e922-837c-527b-b37b-b7fb505ab1d3
+
+	/// All tickets in the current filter.
+	measure 'Ticket count' = COUNTROWS(Tickets)
+		formatString: 0
+		lineageTag: 37f20332-fd25-524b-af25-f8c0f9c72598
+
+	/// Tickets not yet closed.
+	measure 'Open backlog' = CALCULATE(COUNTROWS(Tickets), Tickets[Status] <> "Closed")
+		formatString: 0
+		lineageTag: 76a9a650-e2ae-588f-b495-2b1dc1ec4d84
+
+	/// Open tickets whose due time has passed (DueAt is stored in UTC).
+	measure 'Overdue open' = CALCULATE(COUNTROWS(Tickets), Tickets[Status] <> "Closed", Tickets[DueAt] < UTCNOW())
+		formatString: 0
+		lineageTag: 095c98e6-2adc-5c96-abd0-199d6eff0e84
+
+	/// Closed tickets.
+	measure 'Closed tickets' = CALCULATE(COUNTROWS(Tickets), Tickets[Status] = "Closed")
+		formatString: 0
+		lineageTag: 458fabbd-3542-56d6-b555-ee7b9fbb8275
+
+	/// Closed tickets that missed the SLA.
+	measure 'Breached closed' = CALCULATE(COUNTROWS(Tickets), Tickets[Status] = "Closed", Tickets[Breached] = TRUE())
+		formatString: 0
+		lineageTag: 49ac0e86-0e29-58ef-b900-468e2dc93127
+
+	/// Share of closed tickets that were closed after their due time.
+	measure 'SLA breach %' = DIVIDE([Breached closed], [Closed tickets])
+		formatString: 0.0%
+		lineageTag: 4990fec9-6956-58a7-b9e5-dd056e55138e
+
+	/// Median elapsed hours from ticket creation to first response.
+	measure 'Median first response (h)' = MEDIAN(Tickets[FirstResponseHours])
+		formatString: 0.0
+		lineageTag: c23ab838-92cc-58af-acf7-936558dcd7ae
+
+	/// Share of tickets that needed the 75 % reminder.
+	measure 'Reminded %' = DIVIDE(CALCULATE(COUNTROWS(Tickets), Tickets[Reminded] = TRUE()), [Ticket count])
+		formatString: 0.0%
+		lineageTag: 0729a17c-b73e-528c-9b8b-c4df7991a565
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: ac0f5c23-6a08-5509-b739-b1f8c66b3d86
+		summarizeBy: none
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column TicketId
+		dataType: string
+		lineageTag: 66359cb4-b1ba-59c2-94b3-ffcc0887ddca
+		summarizeBy: none
+		sourceColumn: TicketId
+
+		annotation SummarizationSetBy = Automatic
+
+	column Title
+		dataType: string
+		lineageTag: d1161b8a-f9af-5b78-ae1f-5d1c26378e37
+		summarizeBy: none
+		sourceColumn: Title
+
+		annotation SummarizationSetBy = Automatic
+
+	column Requester
+		dataType: string
+		lineageTag: d3942f49-b141-5c58-9e38-4f6fd6c6daac
+		summarizeBy: none
+		sourceColumn: Requester
+
+		annotation SummarizationSetBy = Automatic
+
+	column Channel
+		dataType: string
+		lineageTag: ea01e76b-b0de-5846-acb7-7cb5c8ee82fe
+		summarizeBy: none
+		sourceColumn: Channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: 27485e2e-39b8-57dd-9498-45eae5a9d139
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Priority
+		dataType: string
+		lineageTag: 2d2baec0-8ff9-52c0-93b3-ea69d0b68332
+		summarizeBy: none
+		sourceColumn: Priority
+
+		annotation SummarizationSetBy = Automatic
+
+	column OwnerEmail
+		dataType: string
+		lineageTag: 94a81d86-6635-5c6a-8925-db3283703903
+		summarizeBy: none
+		sourceColumn: OwnerEmail
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status
+		dataType: string
+		lineageTag: 7355d2d5-e8e8-5eda-b520-c730eda9af61
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreatedAt
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn
+		lineageTag: 35aaac7e-02a7-5fd8-9af4-69c0d55fcdfe
+		summarizeBy: none
+		sourceColumn: CreatedAt
+
+		annotation SummarizationSetBy = Automatic
+
+	column DueAt
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn
+		lineageTag: 855e98ce-7fee-594b-bf8b-13b263a55fbf
+		summarizeBy: none
+		sourceColumn: DueAt
+
+		annotation SummarizationSetBy = Automatic
+
+	column FirstResponseAt
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn
+		lineageTag: c0a89f8f-60ce-54ba-9532-b2f64f43b9d8
+		summarizeBy: none
+		sourceColumn: FirstResponseAt
+
+		annotation SummarizationSetBy = Automatic
+
+	column ClosedAt
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn
+		lineageTag: c60712e9-a770-583f-8fbf-43da8eaabc66
+		summarizeBy: none
+		sourceColumn: ClosedAt
+
+		annotation SummarizationSetBy = Automatic
+
+	column Breached
+		dataType: boolean
+		lineageTag: b9307f11-e3dd-52e8-97be-9690baecea27
+		summarizeBy: none
+		sourceColumn: Breached
+
+		annotation SummarizationSetBy = Automatic
+
+	column Reminded
+		dataType: boolean
+		lineageTag: 30d06301-dc11-5e7c-bf07-44190e2d23c9
+		summarizeBy: none
+		sourceColumn: Reminded
+
+		annotation SummarizationSetBy = Automatic
+
+	column Escalated
+		dataType: boolean
+		lineageTag: 03786b22-835f-5776-a89e-10c6ecf9a1f5
+		summarizeBy: none
+		sourceColumn: Escalated
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreatedWeek
+		dataType: dateTime
+		formatString: dd mmm
+		lineageTag: fa1be316-f971-5b37-b247-9cf801f796f5
+		summarizeBy: none
+		sourceColumn: CreatedWeek
+
+		annotation SummarizationSetBy = Automatic
+
+	column FirstResponseHours
+		dataType: double
+		formatString: 0.0
+		lineageTag: fa69d542-8c0b-5ec9-9c06-257697f8da66
+		summarizeBy: none
+		sourceColumn: FirstResponseHours
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Tickets = m
+		mode: import
+		source =
+				let
+				    Source = SharePoint.Tables(SiteUrl, [Implementation = "2.0", ViewMode = "All"]),
+				    Items = Source{[Title = "Tickets"]}[Items],
+				    Keep = Table.SelectColumns(Items, {"ID", "TicketId", "Title", "Requester", "Channel", "Category", "Priority",
+				        "OwnerEmail", "Status", "CreatedAt", "DueAt", "FirstResponseAt", "ClosedAt", "Breached", "Reminded", "Escalated"}),
+				    // SharePoint stores UTC; the model keeps UTC so refresh on the service gives the same numbers
+				    ToUtc = (v) => if v = null then null else DateTimeZone.RemoveZone(DateTimeZone.SwitchZone(DateTimeZone.From(v), 0)),
+				    Times = Table.TransformColumns(Keep, {{"CreatedAt", ToUtc}, {"DueAt", ToUtc}, {"FirstResponseAt", ToUtc}, {"ClosedAt", ToUtc}}),
+				    Typed = Table.TransformColumnTypes(Times, {{"ID", Int64.Type}, {"TicketId", type text}, {"Title", type text},
+				        {"Requester", type text}, {"Channel", type text}, {"Category", type text}, {"Priority", type text},
+				        {"OwnerEmail", type text}, {"Status", type text}, {"CreatedAt", type datetime}, {"DueAt", type datetime},
+				        {"FirstResponseAt", type datetime}, {"ClosedAt", type datetime}, {"Breached", type logical},
+				        {"Reminded", type logical}, {"Escalated", type logical}}),
+				    Week = Table.AddColumn(Typed, "CreatedWeek", each DateTime.From(Date.StartOfWeek(Date.From([CreatedAt]), Day.Monday)), type datetime),
+				    // elapsed (calendar) hours from ticket creation to first response
+				    FirstResp = Table.AddColumn(Week, "FirstResponseHours", each if [FirstResponseAt] = null then null
+				        else Duration.TotalHours([FirstResponseAt] - [CreatedAt]), type number)
+				in
+				    FirstResp
+
+	annotation PBI_ResultType = Table
+
