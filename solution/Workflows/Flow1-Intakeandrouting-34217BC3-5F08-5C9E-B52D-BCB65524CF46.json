@@ -1,0 +1,472 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_office365": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "sla_SalesSupportOutlook"
+        },
+        "api": {
+          "name": "shared_office365"
+        }
+      },
+      "shared_sharepointonline": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "sla_SalesSupportSharePoint"
+        },
+        "api": {
+          "name": "shared_sharepointonline"
+        }
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "parameters": {
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        },
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        }
+      },
+      "triggers": {
+        "When_a_support_email_arrives": {
+          "type": "OpenApiConnectionNotification",
+          "splitOn": "@triggerOutputs()?['body/value']",
+          "inputs": {
+            "host": {
+              "connectionName": "shared_office365",
+              "operationId": "OnNewEmailV3",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365"
+            },
+            "parameters": {
+              "folderPath": "Inbox",
+              "subjectFilter": "[Support]",
+              "importance": "Any",
+              "fetchOnlyWithAttachment": false,
+              "includeAttachments": false
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        }
+      },
+      "actions": {
+        "Get_settings": {
+          "type": "OpenApiConnection",
+          "runAfter": {},
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "GetItems",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+              "table": "b3fd259a-6a59-4a94-8deb-ab55ca3ea7d4",
+              "$top": 100
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "Select_settings": {
+          "type": "Select",
+          "runAfter": {
+            "Get_settings": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "from": "@body('Get_settings')?['value']",
+            "select": "@concat('\"', item()?['Title'], '\":\"', item()?['Value'], '\"')"
+          }
+        },
+        "Settings": {
+          "type": "Compose",
+          "runAfter": {
+            "Select_settings": [
+              "Succeeded"
+            ]
+          },
+          "inputs": "@json(concat('{', join(body('Select_settings'), ','), '}'))"
+        },
+        "Init_Cur": {
+          "type": "InitializeVariable",
+          "runAfter": {
+            "Settings": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "variables": [
+              {
+                "name": "Cur",
+                "type": "string",
+                "value": "@convertFromUtc(utcNow(), outputs('Settings')?['timezone'], 'yyyy-MM-ddTHH:mm:ss')"
+              }
+            ]
+          }
+        },
+        "Init_Rem": {
+          "type": "InitializeVariable",
+          "runAfter": {
+            "Init_Cur": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "variables": [
+              {
+                "name": "Rem",
+                "type": "float",
+                "value": 0
+              }
+            ]
+          }
+        },
+        "Text": {
+          "type": "Compose",
+          "runAfter": {
+            "Init_Rem": [
+              "Succeeded"
+            ]
+          },
+          "inputs": "@concat(' ', trim(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(toLower(concat(triggerOutputs()?['body/subject'], ' ', triggerOutputs()?['body/bodyPreview'])), '.', ' '), ',', ' '), '!', ' '), '?', ' '), ':', ' '), ';', ' '), '(', ' '), ')', ' '), '[', ' '), ']', ' '), '/', ' '), '-', ' '), '\"', ' '), '''', ' '), '#', ' '), '*', ' '), '&', ' '), '+', ' '), decodeUriComponent('%0A'), ' '), decodeUriComponent('%0D'), ' '), decodeUriComponent('%09'), ' '), '  ', ' '), '  ', ' '), '  ', ' '), '  ', ' ')), ' ')"
+        },
+        "Get_rules": {
+          "type": "OpenApiConnection",
+          "runAfter": {
+            "Text": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "GetItems",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+              "table": "e7f88d6d-a406-4fcc-a528-85546a854629",
+              "$filter": "Active eq 1",
+              "$orderby": "RuleOrder asc",
+              "$top": 500
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "Filter_category_rules": {
+          "type": "Query",
+          "runAfter": {
+            "Get_rules": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "from": "@body('Get_rules')?['value']",
+            "where": "@and(equals(item()?['RuleType']?['Value'], 'category'), contains(outputs('Text'), concat(' ', toLower(trim(item()?['Title'])))))"
+          }
+        },
+        "Filter_priority_rules": {
+          "type": "Query",
+          "runAfter": {
+            "Filter_category_rules": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "from": "@body('Get_rules')?['value']",
+            "where": "@and(equals(item()?['RuleType']?['Value'], 'priority'), contains(outputs('Text'), concat(' ', toLower(trim(item()?['Title'])))))"
+          }
+        },
+        "Category": {
+          "type": "Compose",
+          "runAfter": {
+            "Filter_priority_rules": [
+              "Succeeded"
+            ]
+          },
+          "inputs": "@if(empty(body('Filter_category_rules')), 'Other', first(body('Filter_category_rules'))?['Category'])"
+        },
+        "Priority": {
+          "type": "Compose",
+          "runAfter": {
+            "Category": [
+              "Succeeded"
+            ]
+          },
+          "inputs": "@if(empty(body('Filter_priority_rules')), 'Medium', first(body('Filter_priority_rules'))?['Priority'])"
+        },
+        "Get_SLA": {
+          "type": "OpenApiConnection",
+          "runAfter": {
+            "Priority": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "GetItems",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+              "table": "a8c6dffa-f487-421c-a3ae-354d89080686",
+              "$filter": "Title eq '@{outputs('Priority')}'",
+              "$top": 1
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "Get_owner": {
+          "type": "OpenApiConnection",
+          "runAfter": {
+            "Get_SLA": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "GetItems",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+              "table": "f34c9c87-85c8-4c19-888d-bfaea8593489",
+              "$filter": "Title eq '@{outputs('Category')}'",
+              "$top": 1
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "SLA_hours": {
+          "type": "Compose",
+          "runAfter": {
+            "Get_owner": [
+              "Succeeded"
+            ]
+          },
+          "inputs": "@float(first(body('Get_SLA')?['value'])?['SlaBusinessHours'])"
+        },
+        "Reminder_share": {
+          "type": "Compose",
+          "runAfter": {
+            "SLA_hours": [
+              "Succeeded"
+            ]
+          },
+          "inputs": "@div(float(first(body('Get_SLA')?['value'])?['ReminderPct']), 100)"
+        },
+        "Set_Rem_to_reminder": {
+          "type": "SetVariable",
+          "runAfter": {
+            "Reminder_share": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "name": "Rem",
+            "value": "@mul(outputs('SLA_hours'), outputs('Reminder_share'))"
+          }
+        },
+        "Walk_to_reminder": {
+          "type": "Until",
+          "runAfter": {
+            "Set_Rem_to_reminder": [
+              "Succeeded"
+            ]
+          },
+          "expression": "@lessOrEquals(variables('Rem'), 0)",
+          "limit": {
+            "count": 200,
+            "timeout": "PT1H"
+          },
+          "actions": {
+            "Walk_to_reminder_next_cur": {
+              "type": "Compose",
+              "runAfter": {},
+              "inputs": "@if(or(equals(dayOfWeek(variables('Cur')),0), equals(dayOfWeek(variables('Cur')),6)), formatDateTime(addHours(startOfDay(addDays(variables('Cur'), if(equals(dayOfWeek(variables('Cur')),6),2,1))), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(less(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_start_hour'])), formatDateTime(addHours(startOfDay(variables('Cur')), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(greaterOrEquals(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_end_hour'])), formatDateTime(addHours(startOfDay(addDays(variables('Cur'),1)), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(lessOrEquals(variables('Rem'), sub(int(outputs('Settings')?['day_end_hour']), add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)))), formatDateTime(addSeconds(variables('Cur'), int(formatNumber(mul(variables('Rem'), 3600), '0', 'en-US'))), 'yyyy-MM-ddTHH:mm:ss'), formatDateTime(addHours(startOfDay(addDays(variables('Cur'),1)), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss')))))"
+            },
+            "Walk_to_reminder_next_rem": {
+              "type": "Compose",
+              "runAfter": {
+                "Walk_to_reminder_next_cur": [
+                  "Succeeded"
+                ]
+              },
+              "inputs": "@if(or(or(equals(dayOfWeek(variables('Cur')),0), equals(dayOfWeek(variables('Cur')),6)), less(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_start_hour'])), greaterOrEquals(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_end_hour']))), variables('Rem'), max(float('0'), sub(variables('Rem'), sub(int(outputs('Settings')?['day_end_hour']), add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60))))))"
+            },
+            "Walk_to_reminder_set_cur": {
+              "type": "SetVariable",
+              "runAfter": {
+                "Walk_to_reminder_next_rem": [
+                  "Succeeded"
+                ]
+              },
+              "inputs": {
+                "name": "Cur",
+                "value": "@outputs('Walk_to_reminder_next_cur')"
+              }
+            },
+            "Walk_to_reminder_set_rem": {
+              "type": "SetVariable",
+              "runAfter": {
+                "Walk_to_reminder_set_cur": [
+                  "Succeeded"
+                ]
+              },
+              "inputs": {
+                "name": "Rem",
+                "value": "@outputs('Walk_to_reminder_next_rem')"
+              }
+            }
+          }
+        },
+        "Remind_at_local": {
+          "type": "Compose",
+          "runAfter": {
+            "Walk_to_reminder": [
+              "Succeeded"
+            ]
+          },
+          "inputs": "@variables('Cur')"
+        },
+        "Set_Rem_to_due": {
+          "type": "SetVariable",
+          "runAfter": {
+            "Remind_at_local": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "name": "Rem",
+            "value": "@sub(outputs('SLA_hours'), mul(outputs('SLA_hours'), outputs('Reminder_share')))"
+          }
+        },
+        "Walk_to_due": {
+          "type": "Until",
+          "runAfter": {
+            "Set_Rem_to_due": [
+              "Succeeded"
+            ]
+          },
+          "expression": "@lessOrEquals(variables('Rem'), 0)",
+          "limit": {
+            "count": 200,
+            "timeout": "PT1H"
+          },
+          "actions": {
+            "Walk_to_due_next_cur": {
+              "type": "Compose",
+              "runAfter": {},
+              "inputs": "@if(or(equals(dayOfWeek(variables('Cur')),0), equals(dayOfWeek(variables('Cur')),6)), formatDateTime(addHours(startOfDay(addDays(variables('Cur'), if(equals(dayOfWeek(variables('Cur')),6),2,1))), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(less(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_start_hour'])), formatDateTime(addHours(startOfDay(variables('Cur')), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(greaterOrEquals(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_end_hour'])), formatDateTime(addHours(startOfDay(addDays(variables('Cur'),1)), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss'), if(lessOrEquals(variables('Rem'), sub(int(outputs('Settings')?['day_end_hour']), add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)))), formatDateTime(addSeconds(variables('Cur'), int(formatNumber(mul(variables('Rem'), 3600), '0', 'en-US'))), 'yyyy-MM-ddTHH:mm:ss'), formatDateTime(addHours(startOfDay(addDays(variables('Cur'),1)), int(outputs('Settings')?['day_start_hour'])), 'yyyy-MM-ddTHH:mm:ss')))))"
+            },
+            "Walk_to_due_next_rem": {
+              "type": "Compose",
+              "runAfter": {
+                "Walk_to_due_next_cur": [
+                  "Succeeded"
+                ]
+              },
+              "inputs": "@if(or(or(equals(dayOfWeek(variables('Cur')),0), equals(dayOfWeek(variables('Cur')),6)), less(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_start_hour'])), greaterOrEquals(add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60)), int(outputs('Settings')?['day_end_hour']))), variables('Rem'), max(float('0'), sub(variables('Rem'), sub(int(outputs('Settings')?['day_end_hour']), add(float(formatDateTime(variables('Cur'),'HH')), div(float(formatDateTime(variables('Cur'),'mm')), 60))))))"
+            },
+            "Walk_to_due_set_cur": {
+              "type": "SetVariable",
+              "runAfter": {
+                "Walk_to_due_next_rem": [
+                  "Succeeded"
+                ]
+              },
+              "inputs": {
+                "name": "Cur",
+                "value": "@outputs('Walk_to_due_next_cur')"
+              }
+            },
+            "Walk_to_due_set_rem": {
+              "type": "SetVariable",
+              "runAfter": {
+                "Walk_to_due_set_cur": [
+                  "Succeeded"
+                ]
+              },
+              "inputs": {
+                "name": "Rem",
+                "value": "@outputs('Walk_to_due_next_rem')"
+              }
+            }
+          }
+        },
+        "Create_ticket": {
+          "type": "OpenApiConnection",
+          "runAfter": {
+            "Walk_to_due": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "PostItem",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+              "table": "1a15d934-54e7-4ffb-8539-f15ea2cfbe79",
+              "item/Title": "@{trim(replace(triggerOutputs()?['body/subject'], '[Support]', ''))}",
+              "item/CreatedAt": "@utcNow()",
+              "item/Requester": "@triggerOutputs()?['body/from']",
+              "item/Channel/Value": "email",
+              "item/Body": "@triggerOutputs()?['body/bodyPreview']",
+              "item/Category/Value": "@outputs('Category')",
+              "item/Priority/Value": "@outputs('Priority')",
+              "item/OwnerEmail": "@first(body('Get_owner')?['value'])?['OwnerEmail']",
+              "item/Status/Value": "New",
+              "item/RemindAt": "@convertToUtc(outputs('Remind_at_local'), outputs('Settings')?['timezone'], 'o')",
+              "item/DueAt": "@convertToUtc(variables('Cur'), outputs('Settings')?['timezone'], 'o')",
+              "item/Breached": false,
+              "item/Reminded": false,
+              "item/Escalated": false
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "Set_ticket_id": {
+          "type": "OpenApiConnection",
+          "runAfter": {
+            "Create_ticket": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "HttpRequest",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+              "parameters/method": "POST",
+              "parameters/uri": "_api/web/lists(guid'1a15d934-54e7-4ffb-8539-f15ea2cfbe79')/items(@{body('Create_ticket')?['ID']})",
+              "parameters/headers": {
+                "Accept": "application/json;odata=nometadata",
+                "Content-Type": "application/json;odata=nometadata",
+                "IF-MATCH": "*",
+                "X-HTTP-Method": "MERGE"
+              },
+              "parameters/body": "{\"TicketId\": \"@{concat('TKT-', formatNumber(body('Create_ticket')?['ID'], '0000'))}\", \"ReceivedAt\": \"@{triggerOutputs()?['body/receivedDateTime']}\"}"
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        }
+      }
+    },
+    "templateName": ""
+  },
+  "schemaVersion": "1.0.0.0"
+}

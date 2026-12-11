@@ -1,0 +1,237 @@
+Screen1 As screen:
+    CopilotContext: |-
+        ={ ScreenName: Self.Name }
+    CopilotPromptSuggestions: =[]
+
+    rectHeader As rectangle:
+        BorderColor: =App.Theme.Colors.Darker40
+        Fill: =RGBA(0, 69, 120, 1)
+        Height: =64
+        Width: =Parent.Width
+        ZIndex: =1
+
+    lblHeader As label:
+        BorderColor: =App.Theme.Colors.Darker40
+        Color: =Color.White
+        DisabledColor: =RGBA(166, 166, 166, 1)
+        Font: =App.Theme.Font
+        FontWeight: =FontWeight.Semibold
+        Height: =64
+        Size: =20
+        Text: ="My tickets"
+        Width: =400
+        X: =24
+        ZIndex: =2
+
+    lblWho As label:
+        Align: =Align.Right
+        BorderColor: =App.Theme.Colors.Darker40
+        Color: =RGBA(220, 230, 240, 1)
+        DisabledColor: =RGBA(166, 166, 166, 1)
+        Font: =App.Theme.Font
+        Height: =64
+        Size: =12
+        Text: =User().FullName & "  ·  " & CountRows(galTickets.AllItems) & " open  ·  " & CountIf(galTickets.AllItems, DueAt < Now()) & " overdue"
+        Width: =700
+        X: =Parent.Width - 724
+        ZIndex: =3
+
+    "galTickets As gallery.'BrowseLayout_Vertical_TwoTextOneImageVariant_ver5.0'":
+        '#CopilotOverlayLabel': ="Filtered"
+        BorderColor: =RGBA(220, 220, 220, 1)
+        BorderThickness: =1
+        DelayItemLoading: =true
+        Height: =Parent.Height - 88
+        Items: =SortByColumns(Filter(Filter(Tickets, Status.Value = "New" || Status.Value = "In progress" || Status.Value = "Waiting"), Lower(OwnerEmail) = Lower(User().Email)), "DueAt", SortOrder.Ascending)
+        Layout: =Layout.Vertical
+        LoadingSpinner: =LoadingSpinner.Data
+        TemplateFill: =If(ThisItem.IsSelected, RGBA(230, 240, 250, 1), Color.White)
+        TemplatePadding: =0
+        TemplateSize: =84
+        Width: =600
+        X: =16
+        Y: =76
+        ZIndex: =4
+
+        rectPriority As rectangle:
+            BorderColor: =App.Theme.Colors.Darker40
+            Fill: =Switch(ThisItem.Priority.Value, "High", RGBA(196, 49, 75, 1), "Medium", RGBA(234, 163, 0, 1), RGBA(120, 144, 156, 1))
+            Height: =Parent.TemplateHeight - 16
+            OnSelect: =Select(Parent)
+            Width: =6
+            X: =8
+            Y: =8
+            ZIndex: =1
+
+        lblRowTitle As label:
+            BorderColor: =App.Theme.Colors.Darker40
+            Color: =RGBA(0, 0, 0, 1)
+            DisabledColor: =RGBA(166, 166, 166, 1)
+            Font: =App.Theme.Font
+            FontWeight: =FontWeight.Semibold
+            Height: =32
+            OnSelect: =Select(Parent)
+            Size: =13
+            Text: =ThisItem.TicketId & "   " & ThisItem.Title
+            Width: =Parent.TemplateWidth - 40
+            X: =24
+            Y: =8
+            ZIndex: =2
+
+        lblRowMeta As label:
+            BorderColor: =App.Theme.Colors.Darker40
+            Color: =If(ThisItem.DueAt < Now(), RGBA(196, 49, 75, 1), RGBA(90, 90, 90, 1))
+            DisabledColor: =RGBA(166, 166, 166, 1)
+            Font: =App.Theme.Font
+            Height: =28
+            OnSelect: =Select(Parent)
+            Size: =11
+            Text: |-
+                =ThisItem.Priority.Value & "  ·  " & ThisItem.Category.Value & "  ·  " & ThisItem.Status.Value & "  ·  due " & Text(ThisItem.DueAt, "ddd dd mmm hh:mm") & If(ThisItem.DueAt < Now(), "  (overdue)", "")
+            Width: =Parent.TemplateWidth - 40
+            X: =24
+            Y: =42
+            ZIndex: =3
+
+        sepRow As rectangle:
+            BorderColor: =App.Theme.Colors.Darker40
+            Fill: =RGBA(230, 230, 230, 1)
+            Height: =1
+            OnSelect: =Select(Parent)
+            Width: =Parent.TemplateWidth
+            Y: =Parent.TemplateHeight - 1
+            ZIndex: =4
+
+    lblDetail As label:
+        BorderColor: =RGBA(220, 220, 220, 1)
+        BorderThickness: =1
+        Color: =RGBA(0, 0, 0, 1)
+        DisabledColor: =RGBA(166, 166, 166, 1)
+        Font: =App.Theme.Font
+        Height: =300
+        PaddingLeft: =16
+        PaddingTop: =12
+        Size: =12
+        Text: |-
+            =If(IsBlank(galTickets.Selected), "Select a ticket on the left.",
+                galTickets.Selected.TicketId & "  —  " & galTickets.Selected.Title & Char(10) & Char(10) &
+                "Requester: " & galTickets.Selected.Requester & Char(10) &
+                "Category: " & galTickets.Selected.Category.Value & "    Priority: " & galTickets.Selected.Priority.Value & Char(10) &
+                "Received: " & Text(galTickets.Selected.CreatedAt, "ddd dd mmm hh:mm") & "    Due: " & Text(galTickets.Selected.DueAt, "ddd dd mmm hh:mm") & Char(10) & Char(10) &
+                galTickets.Selected.Body & Char(10) & Char(10) &
+                "Notes:" & Char(10) & Coalesce(galTickets.Selected.Notes, "-"))
+        VerticalAlign: =VerticalAlign.Top
+        Width: =Parent.Width - 664
+        X: =640
+        Y: =76
+        ZIndex: =5
+
+    lblStatus As label:
+        BorderColor: =App.Theme.Colors.Darker40
+        Color: =RGBA(0, 0, 0, 1)
+        DisabledColor: =RGBA(166, 166, 166, 1)
+        Font: =App.Theme.Font
+        FontWeight: =FontWeight.Semibold
+        Height: =32
+        Size: =13
+        Text: ="Status"
+        Width: =200
+        X: =640
+        Y: =392
+        ZIndex: =6
+
+    ddStatus As dropdown:
+        BorderColor: =App.Theme.Colors.Darker40
+        ChevronBackground: =App.Theme.Colors.Primary
+        ChevronDisabledBackground: =RGBA(166, 166, 166, 1)
+        ChevronDisabledFill: =RGBA(244, 244, 244, 1)
+        ChevronFill: =App.Theme.Colors.PrimaryForeground
+        ChevronHoverBackground: =App.Theme.Colors.Darker10
+        ChevronHoverFill: =App.Theme.Colors.PrimaryForeground
+        Default: =galTickets.Selected.Status.Value
+        DisabledBorderColor: =RGBA(166, 166, 166, 1)
+        DisabledColor: =RGBA(166, 166, 166, 1)
+        DisabledFill: =RGBA(244, 244, 244, 1)
+        DisplayMode: =If(IsBlank(galTickets.Selected), DisplayMode.Disabled, DisplayMode.Edit)
+        Font: =App.Theme.Font
+        HoverColor: =RGBA(0, 0, 0, 1)
+        HoverFill: =App.Theme.Colors.Lighter70
+        Items: =["New", "In progress", "Waiting", "Closed"]
+        PressedColor: =App.Theme.Colors.PrimaryForeground
+        PressedFill: =App.Theme.Colors.Darker30
+        SelectionColor: =App.Theme.Colors.PrimaryForeground
+        SelectionFill: =App.Theme.Colors.Primary
+        Size: =13
+        Width: =300
+        X: =640
+        Y: =428
+        ZIndex: =7
+
+    lblNote As label:
+        BorderColor: =App.Theme.Colors.Darker40
+        Color: =RGBA(0, 0, 0, 1)
+        DisabledColor: =RGBA(166, 166, 166, 1)
+        Font: =App.Theme.Font
+        FontWeight: =FontWeight.Semibold
+        Height: =32
+        Size: =13
+        Text: ="Add a note"
+        Width: =200
+        X: =640
+        Y: =484
+        ZIndex: =8
+
+    txtNote As text:
+        BorderColor: =App.Theme.Colors.Darker40
+        BorderThickness: =2
+        Color: =RGBA(0, 0, 0, 1)
+        Default: =""
+        DisabledBorderColor: =RGBA(166, 166, 166, 1)
+        DisabledColor: =RGBA(166, 166, 166, 1)
+        DisabledFill: =RGBA(244, 244, 244, 1)
+        DisplayMode: =If(IsBlank(galTickets.Selected), DisplayMode.Disabled, DisplayMode.Edit)
+        FocusedBorderThickness: =4
+        Font: =App.Theme.Font
+        Height: =90
+        HintText: ="What did you do or promise the customer?"
+        HoverBorderColor: =App.Theme.Colors.Darker40
+        HoverColor: =RGBA(0, 0, 0, 1)
+        HoverFill: =App.Theme.Colors.Lighter70
+        Mode: =TextMode.MultiLine
+        Size: =13
+        Width: =Parent.Width - 664
+        X: =640
+        Y: =520
+        ZIndex: =9
+
+    btnSave As button:
+        BorderColor: =App.Theme.Colors.Primary
+        Color: =App.Theme.Colors.PrimaryForeground
+        DisabledBorderColor: =RGBA(244, 244, 244, 1)
+        DisabledColor: =RGBA(166, 166, 166, 1)
+        DisabledFill: =RGBA(244, 244, 244, 1)
+        DisplayMode: =If(IsBlank(galTickets.Selected), DisplayMode.Disabled, DisplayMode.Edit)
+        Fill: =RGBA(0, 69, 120, 1)
+        Font: =App.Theme.Font
+        FontWeight: =FontWeight.Semibold
+        Height: =44
+        HoverBorderColor: =App.Theme.Colors.Darker10
+        HoverColor: =App.Theme.Colors.PrimaryForeground
+        HoverFill: =App.Theme.Colors.Darker10
+        OnSelect: |-
+            =Patch(Tickets, galTickets.Selected, {
+                Status: {Value: ddStatus.Selected.Value},
+                Notes: If(IsBlank(txtNote.Text), galTickets.Selected.Notes,
+                    Coalesce(galTickets.Selected.Notes & Char(10), "") & Text(Now(), "dd.mm. hh:mm") & " " & User().FullName & ": " & txtNote.Text)
+            });
+            Reset(txtNote);
+            Notify("Saved " & galTickets.Selected.TicketId, NotificationType.Success)
+        PressedBorderColor: =App.Theme.Colors.Darker40
+        PressedColor: =Self.Color
+        PressedFill: =App.Theme.Colors.Darker40
+        Size: =15
+        Text: ="Save"
+        X: =640
+        Y: =628
+        ZIndex: =10
+

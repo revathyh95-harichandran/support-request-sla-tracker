@@ -1,0 +1,273 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_sharepointonline": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "sla_SalesSupportSharePoint"
+        },
+        "api": {
+          "name": "shared_sharepointonline"
+        }
+      },
+      "shared_office365": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "sla_SalesSupportOutlook"
+        },
+        "api": {
+          "name": "shared_office365"
+        }
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "parameters": {
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        },
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        }
+      },
+      "triggers": {
+        "Every_hour_on_workdays": {
+          "type": "Recurrence",
+          "recurrence": {
+            "frequency": "Week",
+            "interval": 1,
+            "timeZone": "W. Europe Standard Time",
+            "schedule": {
+              "weekDays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+              ],
+              "hours": [
+                "8",
+                "9",
+                "10",
+                "11",
+                "12",
+                "13",
+                "14",
+                "15",
+                "16",
+                "17",
+                "18"
+              ],
+              "minutes": [
+                0
+              ]
+            }
+          }
+        }
+      },
+      "actions": {
+        "Get_settings": {
+          "type": "OpenApiConnection",
+          "runAfter": {},
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "GetItems",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+              "table": "b3fd259a-6a59-4a94-8deb-ab55ca3ea7d4",
+              "$top": 100
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "Select_settings": {
+          "type": "Select",
+          "runAfter": {
+            "Get_settings": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "from": "@body('Get_settings')?['value']",
+            "select": "@concat('\"', item()?['Title'], '\":\"', item()?['Value'], '\"')"
+          }
+        },
+        "Settings": {
+          "type": "Compose",
+          "runAfter": {
+            "Select_settings": [
+              "Succeeded"
+            ]
+          },
+          "inputs": "@json(concat('{', join(body('Select_settings'), ','), '}'))"
+        },
+        "Now": {
+          "type": "Compose",
+          "runAfter": {
+            "Settings": [
+              "Succeeded"
+            ]
+          },
+          "inputs": "@utcNow('yyyy-MM-ddTHH:mm:ssZ')"
+        },
+        "Get_due_for_reminder": {
+          "type": "OpenApiConnection",
+          "runAfter": {
+            "Now": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "GetItems",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+              "table": "1a15d934-54e7-4ffb-8539-f15ea2cfbe79",
+              "$top": 500,
+              "$filter": "Status ne 'Closed' and Reminded eq 0 and RemindAt le '@{outputs('Now')}'"
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "Send_reminders": {
+          "type": "Foreach",
+          "runAfter": {
+            "Get_due_for_reminder": [
+              "Succeeded"
+            ]
+          },
+          "foreach": "@body('Get_due_for_reminder')?['value']",
+          "actions": {
+            "Reminder_mail": {
+              "type": "OpenApiConnection",
+              "runAfter": {},
+              "inputs": {
+                "host": {
+                  "connectionName": "shared_office365",
+                  "operationId": "SendEmailV2",
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365"
+                },
+                "parameters": {
+                  "emailMessage/To": "@items('Send_reminders')?['OwnerEmail']",
+                  "emailMessage/Subject": "@{concat('Reminder: ', items('Send_reminders')?['TicketId'], ' is due ', convertFromUtc(items('Send_reminders')?['DueAt'], outputs('Settings')?['timezone'], 'ddd HH:mm'))}",
+                  "emailMessage/Body": "<p>75 % of the SLA for <b>@{items('Send_reminders')?['TicketId']}</b> has passed and it is still <b>@{items('Send_reminders')?['Status']?['Value']}</b>.</p><p>@{items('Send_reminders')?['Title']}</p><p>Due: @{convertFromUtc(items('Send_reminders')?['DueAt'], outputs('Settings')?['timezone'], 'ddd dd MMM HH:mm')}</p><p><a href=\"@{items('Send_reminders')?['{Link}']}\">Open the ticket</a></p>",
+                  "emailMessage/Importance": "Normal"
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            },
+            "Mark_reminded": {
+              "type": "OpenApiConnection",
+              "runAfter": {
+                "Reminder_mail": [
+                  "Succeeded"
+                ]
+              },
+              "inputs": {
+                "host": {
+                  "connectionName": "shared_sharepointonline",
+                  "operationId": "PatchItem",
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+                },
+                "parameters": {
+                  "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+                  "table": "1a15d934-54e7-4ffb-8539-f15ea2cfbe79",
+                  "id": "@items('Send_reminders')?['ID']",
+                  "item/Title": "@items('Send_reminders')?['Title']",
+                  "item/Reminded": true
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            }
+          }
+        },
+        "Get_breached": {
+          "type": "OpenApiConnection",
+          "runAfter": {
+            "Send_reminders": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "GetItems",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+              "table": "1a15d934-54e7-4ffb-8539-f15ea2cfbe79",
+              "$top": 500,
+              "$filter": "Status ne 'Closed' and Escalated eq 0 and DueAt le '@{outputs('Now')}'"
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "Escalate": {
+          "type": "Foreach",
+          "runAfter": {
+            "Get_breached": [
+              "Succeeded"
+            ]
+          },
+          "foreach": "@body('Get_breached')?['value']",
+          "actions": {
+            "Escalation_mail": {
+              "type": "OpenApiConnection",
+              "runAfter": {},
+              "inputs": {
+                "host": {
+                  "connectionName": "shared_office365",
+                  "operationId": "SendEmailV2",
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365"
+                },
+                "parameters": {
+                  "emailMessage/To": "@{concat(items('Escalate')?['OwnerEmail'], ';', outputs('Settings')?['team_lead_email'])}",
+                  "emailMessage/Subject": "@{concat('SLA breached: ', items('Escalate')?['TicketId'], ' (', items('Escalate')?['Priority']?['Value'], ')')}",
+                  "emailMessage/Body": "<p><b>@{items('Escalate')?['TicketId']}</b> passed its due time (@{convertFromUtc(items('Escalate')?['DueAt'], outputs('Settings')?['timezone'], 'ddd dd MMM HH:mm')}) and is still <b>@{items('Escalate')?['Status']?['Value']}</b>.</p><p>@{items('Escalate')?['Title']}</p><p>Owner: @{items('Escalate')?['OwnerEmail']}</p><p><a href=\"@{items('Escalate')?['{Link}']}\">Open the ticket</a></p>",
+                  "emailMessage/Importance": "Normal"
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            },
+            "Mark_escalated": {
+              "type": "OpenApiConnection",
+              "runAfter": {
+                "Escalation_mail": [
+                  "Succeeded"
+                ]
+              },
+              "inputs": {
+                "host": {
+                  "connectionName": "shared_sharepointonline",
+                  "operationId": "PatchItem",
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+                },
+                "parameters": {
+                  "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+                  "table": "1a15d934-54e7-4ffb-8539-f15ea2cfbe79",
+                  "id": "@items('Escalate')?['ID']",
+                  "item/Title": "@items('Escalate')?['Title']",
+                  "item/Escalated": true,
+                  "item/Breached": true
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            }
+          }
+        }
+      }
+    },
+    "templateName": ""
+  },
+  "schemaVersion": "1.0.0.0"
+}

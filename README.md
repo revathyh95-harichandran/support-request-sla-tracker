@@ -76,9 +76,9 @@ them without editing a flow (test TC19 adds a keyword and the next email routes 
 ## Repo contents
 
 ```
-├── solution/        Power Platform solution, exported and unpacked with `pac solution unpack`
+├── solution/        Power Platform solution (4 flows + connection references), exported and unpacked with `pac solution unpack`
 ├── flows/           flow definitions (JSON) + one screenshot per flow
-├── app/             canvas app source + screenshot
+├── app/             canvas app: unpacked source (src/, `pac canvas unpack`), screen YAML, screenshot
 ├── powerbi/         Power BI project (.pbip, TMDL) + measures.md
 ├── data/            generator, labelled requests, routing rules, SLA matrix, evaluation scripts
 ├── results/         outputs of the evaluation runs
@@ -120,8 +120,8 @@ Python 3.11+; Power Platform CLI (`pac`); Power BI Desktop.
    ```
    `build/deploymentSettings.json` maps the two connection references (SharePoint, Office 365
    Outlook) to connections in your environment; create it with `pac solution create-settings`.
-4. **App**: import the solution from `solution/` or paste `app/MyTickets.pa.yaml` into a new
-   canvas screen and add the *Tickets* list as a data source.
+4. **App**: `pac canvas pack --sources app/src --msapp MyTickets.msapp` and import the `.msapp`, or
+   paste `app/MyTickets.pa.yaml` into a new canvas screen and add the *Tickets* list as a data source.
 5. **Power BI**: `python tools/build_powerbi.py --site <site url>`, open
    `powerbi/SupportTracker.pbip`, sign in to SharePoint, refresh, publish, then set OAuth2
    credentials and a daily refresh in the service.

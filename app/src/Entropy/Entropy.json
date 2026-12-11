@@ -1,0 +1,113 @@
+{
+  "AppTestsMissingStepsMetadata": [],
+  "ComponentIndexes": {},
+  "ControlUniqueGuids": {},
+  "ControlUniqueIds": {
+    "94f9b597-e005-49a0-986d-54710cc2ab74": 20,
+    "App": 1,
+    "btnSave": 30,
+    "ddStatus": 27,
+    "galTickets": 19,
+    "Host": 3,
+    "lblDetail": 25,
+    "lblHeader": 17,
+    "lblNote": 28,
+    "lblRowMeta": 23,
+    "lblRowTitle": 22,
+    "lblStatus": 26,
+    "lblWho": 18,
+    "rectHeader": 16,
+    "rectPriority": 21,
+    "Screen1": 4,
+    "sepRow": 24,
+    "txtNote": 29
+  },
+  "FunctionParamsInvariantScripts": {},
+  "FunctionParamsInvariantScriptsOnInstances": {},
+  "HeaderLastSavedDateTimeUTC": "12/11/2026 11:54:06",
+  "IsLegacyComponentAllowGlobalScopeCase": false,
+  "LocalConnectionIDReferences": {
+    "f648964d-7151-44a9-babc-927e318f0507": "\"/providers/microsoft.powerapps/apis/shared_sharepointonline/connections/e1af35da03694be08ed7078cba599310\""
+  },
+  "LocalDatabaseReferencesAsEmpty": true,
+  "LocalResourceFileNames": {},
+  "LocalResourceRootPaths": {},
+  "OrderComponentMetadata": {},
+  "OrderComponentTemplate": {},
+  "OrderDataSource": {
+    "CustomGallerySample": 1,
+    "DropDownSample": 2,
+    "Tickets": 0
+  },
+  "OrderGroupControls": {},
+  "OrderPcfTemplate": {},
+  "OrderTemplate": {},
+  "OrderXMLTemplate": {
+    "button": 5,
+    "dropdown": 3,
+    "gallery": 2,
+    "label": 1,
+    "rectangle": 0,
+    "text": 4
+  },
+  "OverridablePropertiesEntry": {
+    "94f9b597-e005-49a0-986d-54710cc2ab74": {},
+    "App": {},
+    "btnSave": {},
+    "ddStatus": {},
+    "galTickets": {},
+    "Host": {},
+    "lblDetail": {},
+    "lblHeader": {},
+    "lblNote": {},
+    "lblRowMeta": {},
+    "lblRowTitle": {},
+    "lblStatus": {},
+    "lblWho": {},
+    "rectHeader": {},
+    "rectPriority": {},
+    "Screen1": {},
+    "sepRow": {},
+    "txtNote": {}
+  },
+  "PCFDynamicSchemaForIRRetrievalEntry": {},
+  "PCFTemplateEntry": {},
+  "PublishOrderIndices": {
+    "94f9b597-e005-49a0-986d-54710cc2ab74": 4,
+    "App": 0,
+    "btnSave": 14,
+    "ddStatus": 11,
+    "galTickets": 3,
+    "Host": 0,
+    "lblDetail": 9,
+    "lblHeader": 1,
+    "lblNote": 12,
+    "lblRowMeta": 7,
+    "lblRowTitle": 6,
+    "lblStatus": 10,
+    "lblWho": 2,
+    "rectHeader": 0,
+    "rectPriority": 5,
+    "Screen1": 0,
+    "sepRow": 8,
+    "txtNote": 13
+  },
+  "ResourcesJsonIndices": {
+    "Image-SampleImage": 0
+  },
+  "RuleScreenIdWithoutScreen": {},
+  "TemplateVersions": {},
+  "VolatileProperties": {
+    "AnalysisLoadTime": 0.093766799999999997,
+    "ControlCount": {
+      "button": 1,
+      "dropdown": 1,
+      "gallery": 1,
+      "galleryTemplate": 1,
+      "label": 7,
+      "rectangle": 3,
+      "text": 1
+    }
+  },
+  "WasLocalDatabaseReferencesEmpty": true
+}

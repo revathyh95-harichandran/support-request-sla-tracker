@@ -1,0 +1,24 @@
+{
+  "f648964d-7151-44a9-babc-927e318f0507": {
+    "connectionRef": {
+      "displayName": "SharePoint",
+      "iconUri": "https://static.powerapps.com/resource/ppcr/releases/v1.0.1834/1.0.1834.5089/sharepointonline/icon.png",
+      "id": "/providers/microsoft.powerapps/apis/shared_sharepointonline"
+    },
+    "datasets": {
+      "https://htwtw.sharepoint.com/sites/SalesSupport": {
+        "dataSources": {
+          "Tickets": {
+            "tableName": "1a15d934-54e7-4ffb-8539-f15ea2cfbe79"
+          }
+        }
+      }
+    },
+    "dataSources": [
+      "Tickets"
+    ],
+    "dependencies": {},
+    "dependents": [],
+    "id": "f648964d-7151-44a9-babc-927e318f0507"
+  }
+}

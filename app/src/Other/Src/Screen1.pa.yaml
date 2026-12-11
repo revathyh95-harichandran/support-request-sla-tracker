@@ -1,0 +1,168 @@
+# ************************************************************************************************
+# Warning: YAML source code for Canvas Apps should only be used to review changes made within Power Apps Studio and for minor edits (Preview).
+# Use the maker portal to create and edit your Power Apps.
+# 
+# The schema file for Canvas Apps is available at https://go.microsoft.com/fwlink/?linkid=2304907
+# 
+# For more information, visit https://go.microsoft.com/fwlink/?linkid=2292623
+# ************************************************************************************************
+Screens:
+  Screen1:
+    Properties:
+      LoadingSpinnerColor: =RGBA(56, 96, 178, 1)
+    Children:
+      - rectHeader:
+          Control: Rectangle@2.3.0
+          Properties:
+            Fill: =RGBA(0, 69, 120, 1)
+            Height: =64
+            Width: =Parent.Width
+      - lblHeader:
+          Control: Label@2.5.1
+          Properties:
+            Color: =Color.White
+            FontWeight: =FontWeight.Semibold
+            Height: =64
+            Size: =20
+            Text: ="My tickets"
+            Width: =400
+            X: =24
+      - lblWho:
+          Control: Label@2.5.1
+          Properties:
+            Align: =Align.Right
+            Color: =RGBA(220, 230, 240, 1)
+            Height: =64
+            Size: =12
+            Text: =User().FullName & "  ·  " & CountRows(galTickets.AllItems) & " open  ·  " & CountIf(galTickets.AllItems, DueAt < Now()) & " overdue"
+            Width: =700
+            X: =Parent.Width - 724
+      - galTickets:
+          Control: Gallery@2.15.0
+          Variant: BrowseLayout_Vertical_TwoTextOneImageVariant_ver5.0
+          Properties:
+            BorderColor: =RGBA(220, 220, 220, 1)
+            BorderThickness: =1
+            Height: =Parent.Height - 88
+            Items: =SortByColumns(Filter(Filter(Tickets, Status.Value = "New" || Status.Value = "In progress" || Status.Value = "Waiting"), Lower(OwnerEmail) = Lower(User().Email)), "DueAt", SortOrder.Ascending)
+            TemplateFill: =If(ThisItem.IsSelected, RGBA(230, 240, 250, 1), Color.White)
+            TemplateSize: =84
+            Width: =600
+            X: =16
+            Y: =76
+          Children:
+            - rectPriority:
+                Control: Rectangle@2.3.0
+                Properties:
+                  Fill: =Switch(ThisItem.Priority.Value, "High", RGBA(196, 49, 75, 1), "Medium", RGBA(234, 163, 0, 1), RGBA(120, 144, 156, 1))
+                  Height: =Parent.TemplateHeight - 16
+                  OnSelect: =Select(Parent)
+                  Width: =6
+                  X: =8
+                  Y: =8
+            - lblRowTitle:
+                Control: Label@2.5.1
+                Properties:
+                  FontWeight: =FontWeight.Semibold
+                  Height: =32
+                  OnSelect: =Select(Parent)
+                  Text: =ThisItem.TicketId & "   " & ThisItem.Title
+                  Width: =Parent.TemplateWidth - 40
+                  X: =24
+                  Y: =8
+            - lblRowMeta:
+                Control: Label@2.5.1
+                Properties:
+                  Color: =If(ThisItem.DueAt < Now(), RGBA(196, 49, 75, 1), RGBA(90, 90, 90, 1))
+                  Height: =28
+                  OnSelect: =Select(Parent)
+                  Size: =11
+                  Text: =ThisItem.Priority.Value & "  ·  " & ThisItem.Category.Value & "  ·  " & ThisItem.Status.Value & "  ·  due " & Text(ThisItem.DueAt, "ddd dd mmm hh:mm") & If(ThisItem.DueAt < Now(), "  (overdue)", "")
+                  Width: =Parent.TemplateWidth - 40
+                  X: =24
+                  Y: =42
+            - sepRow:
+                Control: Rectangle@2.3.0
+                Properties:
+                  Fill: =RGBA(230, 230, 230, 1)
+                  Height: =1
+                  OnSelect: =Select(Parent)
+                  Width: =Parent.TemplateWidth
+                  Y: =Parent.TemplateHeight - 1
+      - lblDetail:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(220, 220, 220, 1)
+            BorderThickness: =1
+            Height: =300
+            PaddingLeft: =16
+            PaddingTop: =12
+            Size: =12
+            Text: |-
+              =If(IsBlank(galTickets.Selected), "Select a ticket on the left.",
+                  galTickets.Selected.TicketId & "  —  " & galTickets.Selected.Title & Char(10) & Char(10) &
+                  "Requester: " & galTickets.Selected.Requester & Char(10) &
+                  "Category: " & galTickets.Selected.Category.Value & "    Priority: " & galTickets.Selected.Priority.Value & Char(10) &
+                  "Received: " & Text(galTickets.Selected.CreatedAt, "ddd dd mmm hh:mm") & "    Due: " & Text(galTickets.Selected.DueAt, "ddd dd mmm hh:mm") & Char(10) & Char(10) &
+                  galTickets.Selected.Body & Char(10) & Char(10) &
+                  "Notes:" & Char(10) & Coalesce(galTickets.Selected.Notes, "-"))
+            VerticalAlign: =VerticalAlign.Top
+            Width: =Parent.Width - 664
+            X: =640
+            Y: =76
+      - lblStatus:
+          Control: Label@2.5.1
+          Properties:
+            FontWeight: =FontWeight.Semibold
+            Height: =32
+            Text: ="Status"
+            Width: =200
+            X: =640
+            Y: =392
+      - ddStatus:
+          Control: Classic/DropDown@2.3.1
+          Properties:
+            Default: =galTickets.Selected.Status.Value
+            DisplayMode: =If(IsBlank(galTickets.Selected), DisplayMode.Disabled, DisplayMode.Edit)
+            Items: =["New", "In progress", "Waiting", "Closed"]
+            Items.Value: =Value
+            Width: =300
+            X: =640
+            Y: =428
+      - lblNote:
+          Control: Label@2.5.1
+          Properties:
+            FontWeight: =FontWeight.Semibold
+            Height: =32
+            Text: ="Add a note"
+            Width: =200
+            X: =640
+            Y: =484
+      - txtNote:
+          Control: Classic/TextInput@2.3.2
+          Properties:
+            Default: =""
+            DisplayMode: =If(IsBlank(galTickets.Selected), DisplayMode.Disabled, DisplayMode.Edit)
+            Height: =90
+            HintText: ="What did you do or promise the customer?"
+            Mode: =TextMode.MultiLine
+            Width: =Parent.Width - 664
+            X: =640
+            Y: =520
+      - btnSave:
+          Control: Classic/Button@2.2.0
+          Properties:
+            DisplayMode: =If(IsBlank(galTickets.Selected), DisplayMode.Disabled, DisplayMode.Edit)
+            Fill: =RGBA(0, 69, 120, 1)
+            Height: =44
+            OnSelect: |-
+              =Patch(Tickets, galTickets.Selected, {
+                  Status: {Value: ddStatus.Selected.Value},
+                  Notes: If(IsBlank(txtNote.Text), galTickets.Selected.Notes,
+                      Coalesce(galTickets.Selected.Notes & Char(10), "") & Text(Now(), "dd.mm. hh:mm") & " " & User().FullName & ": " & txtNote.Text)
+              });
+              Reset(txtNote);
+              Notify("Saved " & galTickets.Selected.TicketId, NotificationType.Success)
+            Text: ="Save"
+            X: =640
+            Y: =628

@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ImportExportXml version="9.2.26111.159" SolutionPackageVersion="9.2" languagecode="1033" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26111.159" OrganizationSchemaType="Standard" CRMServerServiceabilityVersion="9.2.26112.00162">
+  <SolutionManifest>
+    <UniqueName>SupportSlaTracker</UniqueName>
+    <LocalizedNames>
+      <LocalizedName description="Support SLA Tracker" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Support request intake, routing, SLA reminders and close-out on SharePoint lists." languagecode="1033" />
+    </Descriptions>
+    <Version>1.0.0.5</Version>
+    <Managed>0</Managed>
+    <Publisher>
+      <UniqueName>slatracker</UniqueName>
+      <LocalizedNames>
+        <LocalizedName description="SLA Tracker" languagecode="1033" />
+      </LocalizedNames>
+      <Descriptions />
+      <EMailAddress xsi:nil="true"></EMailAddress>
+      <SupportingWebsiteUrl xsi:nil="true"></SupportingWebsiteUrl>
+      <CustomizationPrefix>sla</CustomizationPrefix>
+      <CustomizationOptionValuePrefix>14725</CustomizationOptionValuePrefix>
+      <Addresses />
+    </Publisher>
+    <RootComponents>
+      <RootComponent type="29" id="{34217bc3-5f08-5c9e-b52d-bcb65524cf46}" behavior="0" />
+      <RootComponent type="29" id="{957c4098-92f8-5e3b-98c0-21aa8b8f9091}" behavior="0" />
+      <RootComponent type="29" id="{c4e2d055-dec2-53a2-b5f4-3075520f1b0d}" behavior="0" />
+      <RootComponent type="29" id="{e123ff1f-1974-517b-9fe2-0569df113c0a}" behavior="0" />
+    </RootComponents>
+    <MissingDependencies />
+  </SolutionManifest>
+</ImportExportXml>
