@@ -28,8 +28,8 @@ How a sales support team runs the tracker day to day, and how to change it witho
 |---|---|---|
 | a keyword, its category or priority | a row in **RoutingRules** (`Title` = keyword, `RuleOrder`, `RuleType` = category/priority, `Active`) | next email (test TC19) |
 | the order rules are checked in | `RuleOrder` (lowest first; first match wins) | next email |
-| SLA hours or the reminder point | **SlaMatrix** (`SlaBusinessHours`, `ReminderPct` per priority) | next new ticket |
-| who owns a category | **CategoryOwners** (`Category`, `OwnerEmail`) | next new ticket |
+| SLA hours or the reminder point | **SlaMatrix** (priority in `Title`, `SlaBusinessHours`, `ReminderPct`) | next new ticket |
+| who owns a category | **CategoryOwners** (category in `Title`, `OwnerEmail`) | next new ticket |
 | business hours, time zone, team lead | **Settings** (key in `Title`, value in `Value`: `timezone`, `day_start_hour`, `day_end_hour`, `team_lead_email`) | next run of Flow 1 / Flow 3 |
 
 Rules match whole-word starts on the lower-cased subject + body, so `eta` matches "ETA?" but not
@@ -56,7 +56,20 @@ Low 24 business hours; reminder at 75 %.
 1. `python tools/build_solution.py --version X.Y.Z.W` builds `build/SupportSlaTracker.zip`.
 2. `pac auth create`, then `pac solution import --path build/SupportSlaTracker.zip --settings-file build/deploymentSettings.json`
    (the settings file maps the two connection references to connections in the target environment).
-3. Create the SharePoint lists (column list in the README) and change the site and list ids at the
+3. Create the SharePoint lists (see *Lists and columns* below) and change the site and list ids at the
    top of `tools/build_solution.py` before building.
 4. `python tools/build_powerbi.py --site <site url>`, open the `.pbip`, refresh, publish, set the
    refresh schedule and OAuth2 credentials in the service.
+
+## Lists and columns
+
+| list | columns |
+|---|---|
+| **Tickets** | `Title`, `TicketId`, `CreatedAt`, `ReceivedAt`, `Requester`, `Channel` (email/form), `Body`, `Category`, `Priority` (High/Medium/Low), `OwnerEmail`, `Status` (New/In progress/Waiting/Closed), `RemindAt`, `DueAt`, `FirstResponseAt`, `ClosedAt`, `Breached`, `Reminded`, `Escalated` (yes/no), `Notes` |
+| **RoutingRules** | `Title` (keyword), `RuleOrder`, `RuleType` (category/priority), `Category`, `Priority`, `Active` |
+| **SlaMatrix** | `Title` (priority), `SlaBusinessHours`, `ReminderPct` |
+| **CategoryOwners** | `Title` (category), `OwnerEmail` |
+| **Settings** | `Title` (key), `Value` |
+
+The CSV files in `data/` (`routing_rules.csv`, `sla_matrix.csv`, `category_owners.csv`,
+`business_hours.csv`) hold the same content as the config lists.
