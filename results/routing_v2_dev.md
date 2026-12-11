@@ -1,6 +1,6 @@
 # Routing evaluation
 
-Synthetic data: 500 labelled requests (`data/requests.csv`), 51 active rules (`data/routing_rules.csv`). Reproduce with `python data/evaluate_routing.py`.
+Synthetic data: 500 labelled requests (`data/requests.csv`), 51 active rules (`data/routing_rules.csv`). Reproduce with `python data/evaluate_routing.py --requests data/requests.csv --rules data/routing_rules.csv --out results/routing_v2_dev.md`.
 
 | metric | value |
 |---|---|

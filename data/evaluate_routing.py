@@ -37,6 +37,10 @@ def confusion(pairs, labels):
     return head + "\n".join(lines) + "\n"
 
 
+def rel(p: Path) -> str:
+    return Path(p).resolve().relative_to(ROOT).as_posix()
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--requests", type=Path, default=ROOT / "data" / "requests.csv")
@@ -70,8 +74,9 @@ def main() -> None:
     a.out.with_suffix(".json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
 
     md = [f"# Routing evaluation\n",
-          f"Synthetic data: {n} labelled requests (`data/requests.csv`), {len(rules)} active rules "
-          f"(`data/routing_rules.csv`). Reproduce with `python data/evaluate_routing.py`.\n",
+          f"Synthetic data: {n} labelled requests (`{rel(a.requests)}`), {len(rules)} active rules "
+          f"(`{rel(a.rules)}`). Reproduce with `python data/evaluate_routing.py --requests {rel(a.requests)} "
+          f"--rules {rel(a.rules)} --out {rel(a.out)}`.\n",
           "| metric | value |", "|---|---|",
           f"| category accuracy | {cat_ok}/{n} = {cat_ok / n:.1%} |",
           f"| priority accuracy | {pri_ok}/{n} = {pri_ok / n:.1%} |",
