@@ -1,0 +1,181 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_sharepointonline": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "sla_SalesSupportSharePoint"
+        },
+        "api": {
+          "name": "shared_sharepointonline"
+        }
+      },
+      "shared_office365": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "sla_SalesSupportOutlook"
+        },
+        "api": {
+          "name": "shared_office365"
+        }
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "parameters": {
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        },
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        }
+      },
+      "triggers": {
+        "When_a_ticket_is_changed": {
+          "type": "OpenApiConnection",
+          "recurrence": {
+            "interval": 1,
+            "frequency": "Minute"
+          },
+          "splitOn": "@triggerOutputs()?['body/value']",
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "GetOnUpdatedItems",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+              "table": "1a15d934-54e7-4ffb-8539-f15ea2cfbe79"
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        }
+      },
+      "actions": {
+        "Is_first_response": {
+          "type": "If",
+          "runAfter": {},
+          "expression": {
+            "and": [
+              {
+                "not": {
+                  "equals": [
+                    "@triggerOutputs()?['body/Status/Value']",
+                    "New"
+                  ]
+                }
+              },
+              {
+                "equals": [
+                  "@empty(triggerOutputs()?['body/FirstResponseAt'])",
+                  true
+                ]
+              }
+            ]
+          },
+          "actions": {
+            "Stamp_first_response": {
+              "type": "OpenApiConnection",
+              "runAfter": {},
+              "inputs": {
+                "host": {
+                  "connectionName": "shared_sharepointonline",
+                  "operationId": "PatchItem",
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+                },
+                "parameters": {
+                  "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+                  "table": "1a15d934-54e7-4ffb-8539-f15ea2cfbe79",
+                  "id": "@triggerOutputs()?['body/ID']",
+                  "item/Title": "@triggerOutputs()?['body/Title']",
+                  "item/FirstResponseAt": "@utcNow()"
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            }
+          },
+          "else": {
+            "actions": {}
+          }
+        },
+        "Is_newly_closed": {
+          "type": "If",
+          "runAfter": {
+            "Is_first_response": [
+              "Succeeded"
+            ]
+          },
+          "expression": {
+            "and": [
+              {
+                "equals": [
+                  "@triggerOutputs()?['body/Status/Value']",
+                  "Closed"
+                ]
+              },
+              {
+                "equals": [
+                  "@empty(triggerOutputs()?['body/ClosedAt'])",
+                  true
+                ]
+              }
+            ]
+          },
+          "actions": {
+            "Stamp_closed": {
+              "type": "OpenApiConnection",
+              "runAfter": {},
+              "inputs": {
+                "host": {
+                  "connectionName": "shared_sharepointonline",
+                  "operationId": "PatchItem",
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+                },
+                "parameters": {
+                  "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+                  "table": "1a15d934-54e7-4ffb-8539-f15ea2cfbe79",
+                  "id": "@triggerOutputs()?['body/ID']",
+                  "item/Title": "@triggerOutputs()?['body/Title']",
+                  "item/ClosedAt": "@utcNow()",
+                  "item/Breached": "@or(equals(triggerOutputs()?['body/Breached'], true), greater(ticks(utcNow()), ticks(triggerOutputs()?['body/DueAt'])))"
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            },
+            "Tell_requester": {
+              "type": "OpenApiConnection",
+              "runAfter": {
+                "Stamp_closed": [
+                  "Succeeded"
+                ]
+              },
+              "inputs": {
+                "host": {
+                  "connectionName": "shared_office365",
+                  "operationId": "SendEmailV2",
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365"
+                },
+                "parameters": {
+                  "emailMessage/To": "@triggerOutputs()?['body/Requester']",
+                  "emailMessage/Subject": "@{concat('Your request ', concat('TKT-', formatNumber(triggerOutputs()?['body/ID'], '0000')), ' is closed')}",
+                  "emailMessage/Body": "<p>Hello,</p><p>your request has been completed and closed.</p><p><b>Ticket:</b> @{concat('TKT-', formatNumber(triggerOutputs()?['body/ID'], '0000'))}<br><b>Subject:</b> @{triggerOutputs()?['body/Title']}</p><p>If something is still open, reply to this email.</p><p>Sales Support</p>",
+                  "emailMessage/Importance": "Normal"
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            }
+          },
+          "else": {
+            "actions": {}
+          }
+        }
+      }
+    },
+    "templateName": ""
+  },
+  "schemaVersion": "1.0.0.0"
+}

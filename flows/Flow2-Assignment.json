@@ -1,0 +1,124 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_sharepointonline": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "sla_SalesSupportSharePoint"
+        },
+        "api": {
+          "name": "shared_sharepointonline"
+        }
+      },
+      "shared_office365": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "sla_SalesSupportOutlook"
+        },
+        "api": {
+          "name": "shared_office365"
+        }
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "parameters": {
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        },
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        }
+      },
+      "triggers": {
+        "When_a_ticket_is_created": {
+          "type": "OpenApiConnection",
+          "recurrence": {
+            "interval": 1,
+            "frequency": "Minute"
+          },
+          "splitOn": "@triggerOutputs()?['body/value']",
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "GetOnNewItems",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+              "table": "1a15d934-54e7-4ffb-8539-f15ea2cfbe79"
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        }
+      },
+      "actions": {
+        "Get_settings": {
+          "type": "OpenApiConnection",
+          "runAfter": {},
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "GetItems",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "https://htwtw.sharepoint.com/sites/SalesSupport",
+              "table": "b3fd259a-6a59-4a94-8deb-ab55ca3ea7d4",
+              "$top": 100
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "Select_settings": {
+          "type": "Select",
+          "runAfter": {
+            "Get_settings": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "from": "@body('Get_settings')?['value']",
+            "select": "@concat('\"', item()?['Title'], '\":\"', item()?['Value'], '\"')"
+          }
+        },
+        "Settings": {
+          "type": "Compose",
+          "runAfter": {
+            "Select_settings": [
+              "Succeeded"
+            ]
+          },
+          "inputs": "@json(concat('{', join(body('Select_settings'), ','), '}'))"
+        },
+        "Notify_owner": {
+          "type": "OpenApiConnection",
+          "runAfter": {
+            "Settings": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "host": {
+              "connectionName": "shared_office365",
+              "operationId": "SendEmailV2",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365"
+            },
+            "parameters": {
+              "emailMessage/To": "@triggerOutputs()?['body/OwnerEmail']",
+              "emailMessage/Subject": "@{concat('New ticket ', concat('TKT-', formatNumber(triggerOutputs()?['body/ID'], '0000')), ' (', triggerOutputs()?['body/Priority/Value'], '): ', triggerOutputs()?['body/Title'])}",
+              "emailMessage/Body": "<p>A new support request was assigned to you.</p><p><b>Ticket:</b> @{concat('TKT-', formatNumber(triggerOutputs()?['body/ID'], '0000'))}<br><b>Category:</b> @{triggerOutputs()?['body/Category/Value']}<br><b>Priority:</b> @{triggerOutputs()?['body/Priority/Value']}<br><b>Requester:</b> @{triggerOutputs()?['body/Requester']}<br><b>Due:</b> @{convertFromUtc(triggerOutputs()?['body/DueAt'], outputs('Settings')?['timezone'], 'ddd dd MMM HH:mm')}</p><p>@{triggerOutputs()?['body/Body']}</p><p><a href=\"@{triggerOutputs()?['body/{Link}']}\">Open the ticket</a></p>",
+              "emailMessage/Importance": "Normal"
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        }
+      }
+    },
+    "templateName": ""
+  },
+  "schemaVersion": "1.0.0.0"
+}
