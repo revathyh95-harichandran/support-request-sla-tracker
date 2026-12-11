@@ -1,10 +1,30 @@
 # Support Request SLA Tracker
 
-Turns a shared support inbox into tracked tickets with owners, deadlines and reminders, on Microsoft Power Platform.
+![Power Automate](https://img.shields.io/badge/Power%20Automate-4%20flows-0066FF) ![Power Apps](https://img.shields.io/badge/Power%20Apps-canvas%20app-742774) ![SharePoint](https://img.shields.io/badge/SharePoint-lists-038387) ![Power BI](https://img.shields.io/badge/Power%20BI-daily%20refresh-F2C811) ![Tests](https://img.shields.io/badge/live%20tests-22%2F22%20pass-2ea44f)
 
-![Power BI weekly status dashboard](docs/screenshots/powerbi-dashboard.png)
+**A sales support team kept requests in a shared inbox. The weekly status was built in Excel by hand.
+I turned every email into a ticket with an owner and a deadline. A ticket appears in 22 seconds.**
 
-![Before: shared inbox and a weekly Excel report built by hand. After: ticket list with owners and due times, plus a live dashboard](docs/screenshots/before-after.png)
+| Power BI: weekly status that refreshes itself | Before → After: shared inbox vs. tracked tickets |
+|---|---|
+| ![Power BI weekly status dashboard](docs/screenshots/powerbi-dashboard.png) | ![Before and after](docs/screenshots/before-after.png) |
+
+| | Before (shared inbox + Excel) | After (this tracker) |
+|---|---|---|
+| Who owns a request | Nobody can see it | Owner set by routing rules, assignment email sent |
+| Deadline | Not tracked | Due time in business hours (High 4 h, Medium 8 h, Low 24 h) |
+| Weekly status | **11** manual Excel steps | **0** steps, refreshes every morning at 07:00 |
+| SLA breaches (simulated, 200 runs) | **32.5 %** without reminders | **22.6 %** with a reminder at 75 % of the SLA |
+| Email to ticket | – | median **22 s**, all 50 test emails under 1 minute |
+
+Synthetic data only. No real company or customer is named.
+
+**Stack:** Power Automate (4 flows) · Power Apps (canvas app) · SharePoint lists · Office 365 Outlook ·
+Power BI (DAX, TMDL, scheduled refresh) · Python (data generator, routing reference, SLA simulation, unit tests) · `pac` CLI
+
+Built by **Revathy Harichandran** · [LinkedIn](https://www.linkedin.com/in/revathy-harichandran) · [GitHub](https://github.com/revathyh95-harichandran)
+
+---
 
 ## The problem
 
@@ -39,7 +59,7 @@ so 99.8 % there says little. The held-out set uses phrasings the rules never saw
 rules get 61.2 % of categories right. Most misses are *Order change* and *Delivery status* requests
 worded without any keyword, which fall through to *Other* (the confusion table is in
 `results/routing_v2_holdout.md`). Every rule that fires is right (100 % precision for each named
-category); the problem is coverage. That gap is the case for the AI step under *What I'd do next*.
+category); the problem is coverage. That gap is the first item under *What I'd do next*.
 
 The breach numbers are a simulation, not a field measurement: owner behaviour (pickup delay, how
 often a request gets buried, how people react to a reminder) is modelled with stated assumptions at
@@ -132,7 +152,7 @@ Day-to-day operation and how to change rules, SLAs and owners: `docs/runbook.md`
 ## What I'd do next
 
 - **Better coverage than keywords.** 39 % of held-out categories are missed, and every one of
-  those misses lands in *Other*. Next step: an AI Builder prompt or Copilot Studio agent that suggests a category for
+  those misses lands in *Other*. Next step: a text classifier that suggests a category for
   emails the rules send to *Other*, measured on the same held-out set, with the rules kept as the
   fallback.
 - **Public holidays** in the business-hours calculation (a holiday list in SharePoint).
