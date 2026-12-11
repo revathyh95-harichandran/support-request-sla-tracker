@@ -76,7 +76,7 @@ them without editing a flow (test TC19 adds a keyword and the next email routes 
 ## Repo contents
 
 ```
-├── solution/        Power Platform solution (4 flows + connection references), exported and unpacked with `pac solution unpack`
+├── solution/        Power Platform solution (4 flows, canvas app, connection references), exported and unpacked with `pac solution unpack`
 ├── flows/           flow definitions (JSON) + one screenshot per flow
 ├── app/             canvas app: unpacked source (src/, `pac canvas unpack`), screen YAML, screenshot
 ├── powerbi/         Power BI project (.pbip, TMDL) + measures.md
@@ -91,8 +91,8 @@ them without editing a flow (test TC19 adds a keyword and the next email routes 
 
 Built on a **university Microsoft 365 account** in the tenant's default Power Platform
 environment, with **standard connectors only** (SharePoint, Office 365 Outlook). Tickets and
-config are SharePoint lists, not Dataverse tables. The flows are packed into a solution so they
-can be exported and imported with `pac`; the solution itself lives in the default environment's
+config are SharePoint lists, not Dataverse tables. The flows and the app are packed into one solution so
+they can be exported and imported with `pac`; the solution itself lives in the default environment's
 Dataverse, which every tenant has. I did not use the Power Apps Developer Plan, premium
 connectors or Copilot Studio. The Power BI report is published to *My workspace*.
 
@@ -120,8 +120,8 @@ Python 3.11+; Power Platform CLI (`pac`); Power BI Desktop.
    ```
    `build/deploymentSettings.json` maps the two connection references (SharePoint, Office 365
    Outlook) to connections in your environment; create it with `pac solution create-settings`.
-4. **App**: `pac canvas pack --sources app/src --msapp MyTickets.msapp` and import the `.msapp`, or
-   paste `app/MyTickets.pa.yaml` into a new canvas screen and add the *Tickets* list as a data source.
+4. **App**: it is part of the solution, so step 3 imports it too (`pac solution pack --folder solution`
+   rebuilds the zip from source). `app/src` holds the same app unpacked for reading.
 5. **Power BI**: `python tools/build_powerbi.py --site <site url>`, open
    `powerbi/SupportTracker.pbip`, sign in to SharePoint, refresh, publish, then set OAuth2
    credentials and a daily refresh in the service.

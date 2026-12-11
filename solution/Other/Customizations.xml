@@ -11,6 +11,7 @@
   <optionsets />
   <CustomControls />
   <EntityDataProviders />
+  <CanvasApps />
   <connectionreferences>
     <connectionreference connectionreferencelogicalname="sla_SalesSupportOutlook">
       <connectionreferencedisplayname>SalesSupportOutlook</connectionreferencedisplayname>

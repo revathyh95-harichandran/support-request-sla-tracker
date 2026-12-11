@@ -27,6 +27,7 @@
       <RootComponent type="29" id="{957c4098-92f8-5e3b-98c0-21aa8b8f9091}" behavior="0" />
       <RootComponent type="29" id="{c4e2d055-dec2-53a2-b5f4-3075520f1b0d}" behavior="0" />
       <RootComponent type="29" id="{e123ff1f-1974-517b-9fe2-0569df113c0a}" behavior="0" />
+      <RootComponent type="300" schemaName="sla_supporttrackermytickets_430ff" behavior="0" />
     </RootComponents>
     <MissingDependencies />
   </SolutionManifest>
